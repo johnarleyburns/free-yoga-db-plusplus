@@ -104,13 +104,26 @@ final class DatabaseTests: XCTestCase {
         XCTAssertTrue(folds.allSatisfy { $0.movementPatterns.contains("forward_fold") })
     }
 
-    func testFallsBackToEnglishTextWithoutCatalogs() throws {
+    func testFallsBackToEnglishTextForMissingLocale() throws {
         let pose = try db.pose("mountain")
-        XCTAssertEqual(pose.preferredName(locale: "es"), pose.source.string("name"))
+        XCTAssertEqual(pose.preferredName(locale: "ja"), pose.source.string("name"))
         XCTAssertEqual(pose.description(locale: "ja"), pose.source.string("description"))
-        XCTAssertEqual(pose.alignmentCues(locale: "de"), pose.source.strings("alignmentCues"))
+        XCTAssertEqual(pose.alignmentCues(locale: "ja"), pose.source.strings("alignmentCues"))
         let routine = try db.routine("sunrise-salute")
-        XCTAssertEqual(routine.localizedTitle(locale: "es"), routine.title)
+        XCTAssertEqual(routine.localizedTitle(locale: "ja"), routine.title)
+    }
+
+    func testLoadsPilotLocalizations() throws {
+        let mountain = try db.pose("mountain")
+        XCTAssertEqual(mountain.preferredName(locale: "es"), "Montaña")
+        XCTAssertEqual(mountain.preferredName(locale: "es-MX"), "Montaña")
+        XCTAssertEqual(mountain.preferredName(locale: "de"), "Berg")
+        XCTAssertEqual(mountain.preferredName(locale: "ja"), mountain.source.string("name"))
+        XCTAssertTrue(mountain.aliases(locale: "es").contains("Tadasana"))
+        let routine = try db.routine("sunrise-salute")
+        XCTAssertEqual(routine.localizedTitle(locale: "es"), "Saludo al Sol")
+        XCTAssertTrue(routine.localizedSummary(locale: "de").hasPrefix("Zehn Minut"))
+        XCTAssertEqual(routine.localizedTitle(locale: "ja"), routine.title)
     }
 
     func testEvidenceLookupAndRoutineReferences() throws {

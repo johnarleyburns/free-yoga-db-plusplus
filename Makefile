@@ -10,6 +10,7 @@ build:
 validate:
 	python3 tools/validate_authored_content.py
 	python3 tools/validate_database.py
+	python3 tools/validate_translations.py
 	python3 tools/validate_schema.py
 
 test:

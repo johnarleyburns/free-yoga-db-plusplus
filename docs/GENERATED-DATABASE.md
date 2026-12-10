@@ -15,6 +15,8 @@ The preview merges:
 - 8 full-length routines
 - 23 evidence references
 - the 15-locale manifest
+- 90 provisional translation entries (50 pose names, 40 routine titles and
+  summaries)
 
 ## Counts
 
@@ -24,6 +26,7 @@ routines: 8
 flows: 3
 evidence references: 23
 locales: 15
+translation entries: 90 (5 locales, names/titles only)
 ```
 
 ## Build
@@ -47,6 +50,9 @@ The builder reads:
 - `resources/muscle-map.json`
 - `resources/evidence.json`
 - `translations/locale-manifest.json`
+- `translations/*.json`
+- `translations/instructions/*.json`
+- `translations/routines/*.json`
 
 ## Validate
 
@@ -58,13 +64,16 @@ or directly:
 
 ```sh
 python3 tools/validate_database.py
+python3 tools/validate_translations.py
 python3 tools/validate_schema.py
 ```
 
 `validate_database.py` checks counts, IDs, licenses, source references, pose
 classification values, movement patterns, muscle ontology, safety flags, flow
 references, routine references, routine durations, evidence IDs, and the locale
-manifest. `validate_schema.py` checks the entire artifact against
+manifest. `validate_translations.py` checks source catalogs against the merged
+records, review status, source refs, and NFC normalization.
+`validate_schema.py` checks the entire artifact against
 `schemas/free-yoga-db-plusplus.schema.json` (requires `jsonschema`).
 
 ## What is provisional
@@ -75,7 +84,9 @@ manifest. `validate_schema.py` checks the entire artifact against
   They are not EMG evidence. Unmapped labels are retained in
   `annotation.unmappedSourceLabels`.
 - **Media** is empty; every record is `no-media`.
-- **Translations** are not populated; the manifest and schema are ready.
+- **Translations** are a five-locale pilot: 10 pose names and all 8 routine
+  titles/summaries. All entries are `provisional`. Instructions and safety text
+  are not translated.
 - **Teacher review** of authored cues is still required.
 
 ## Why commit a preview
@@ -88,7 +99,7 @@ It is not the shipping database: it is explicitly marked
 
 1. Review and refine OYP movement classification.
 2. Review muscle mappings and evidence claims.
-3. Populate media and translations.
+3. Expand the translation pilot to all poses and locales; populate media.
 4. Freeze a schema version.
 5. Generate the release JSON, checksums, and packages.
 6. Publish with attribution and license files.

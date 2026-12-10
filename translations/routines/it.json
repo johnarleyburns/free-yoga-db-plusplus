@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "it",
+  "entries": {
+    "sunrise-salute": {"title": "Saluto al Sole", "summary": "Dieci minuti di Surya Namaskar classico per iniziare la giornata.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "evening-yin": {"title": "Yin della Sera", "summary": "Trenta minuti di Yin delicato per rilassarsi la sera.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "power-vinyasa": {"title": "Power Vinyasa", "summary": "Quarantacinque minuti di Vinyasa energico con transizioni fluide.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "ashtanga-primary": {"title": "Prima Serie di Ashtanga", "summary": "La prima serie completa di Ashtanga, 90 minuti.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "hot-26": {"title": "Hot 26", "summary": "La sequenza completa di 26 posizioni in una stanza riscaldata, 90 minuti.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "restorative-sleep": {"title": "Sonno Rigenerante", "summary": "Quarantacinque minuti di posizioni rigeneranti per il sonno.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "spine-breath-reset": {"title": "Reset Schiena e Respiro", "summary": "Venti minuti per colonna e respiro.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "chair-yoga": {"title": "Yoga sulla Sedia", "summary": "Trenta minuti di yoga sulla sedia per mobilità ed equilibrio.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"}
+  }
+}

@@ -104,11 +104,25 @@ test("muscle and pattern filters", () => {
   assert.ok(folds.every((pose) => pose.movementPatterns.includes("forward_fold")));
 });
 
-test("falls back to English text without catalogs", () => {
+test("falls back to English text for a missing locale", () => {
   const pose = db.pose("mountain");
-  assert.equal(pose.preferredName("es"), pose.source.name);
+  assert.equal(pose.preferredName("ja"), pose.source.name);
   assert.equal(pose.description("ja"), pose.source.description);
-  assert.deepEqual(pose.alignmentCues("de"), pose.source.alignmentCues);
+  assert.deepEqual(pose.alignmentCues("ja"), pose.source.alignmentCues);
+});
+
+test("loads pilot localizations", () => {
+  const mountain = db.pose("mountain");
+  assert.equal(mountain.preferredName("es"), "Montaña");
+  assert.equal(mountain.preferredName("es-MX"), "Montaña");
+  assert.equal(mountain.preferredName("de"), "Berg");
+  assert.equal(mountain.preferredName("ja"), mountain.source.name);
+  assert.ok(mountain.aliases("es").includes("Tadasana"));
+  const routine = db.routine("sunrise-salute");
+  assert.equal(routine.localizedTitle("es"), "Saludo al Sol");
+  assert.ok(routine.localizedSummary("de").startsWith("Zehn Minut"));
+  assert.equal(routine.localizedTitle("ja"), routine.title);
+  assert.ok(db.translations.catalogs.es);
 });
 
 test("uses localized fields with per-field fallback", () => {

@@ -49,14 +49,15 @@
       ],
       "fallbackPolicy": "locale -> base language -> en",
       "catalogVersion": "0.1.0",
-      "status": "schema-ready; translations pending"
+      "status": "pilot catalogs loaded; review pending"
     },
     "notes": [
       "Preview only, not a v0.1 release.",
       "OYP pose descriptions and cues remain CC BY-SA 4.0.",
       "Movement classification is keyword-derived and provisional.",
       "Muscle annotations are low-confidence mappings of OYP free-text labels, not EMG evidence.",
-      "Media is not populated."
+      "Media is not populated.",
+      "Translation catalogs are pilot data and are not native-reviewed."
     ]
   },
   "muscleOntology": [
@@ -4349,7 +4350,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Puente",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Brücke",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Ponte",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Pont",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Ponte",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "camel": {
@@ -5946,7 +5998,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Postura del Niño",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Kindhaltung",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Postura da Criança",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Posture de l'Enfant",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Posizione del Bambino",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "childs-extended": {
@@ -6432,7 +6535,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Kobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "corpse": {
@@ -6511,7 +6665,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Postura del Cadáver"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Totenstellung"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Postura do Cadáver"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Posture du Cadavre"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Posizione del Cadavere"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "cow": {
@@ -7402,7 +7607,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Perro boca abajo",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Herabschauender Hund",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Cachorro olhando para baixo",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Chien tête en bas",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Cane a testa in giù",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "dragonfly": {
@@ -15705,7 +15961,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Montaña",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Berg",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Montanha",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Montagne",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Montagna",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "neck-rolls": {
@@ -21828,7 +22135,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Pinza sentada I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Sitzende Vorwärtsbeuge I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Pinça sentada I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Pince assise I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Pinza seduta I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "seated-forward-bend-ii": {
@@ -28247,7 +28605,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Árbol",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Baum",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Árvore",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Arbre",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Albero",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "trianga-mukhaikapada-paschimottanasana": {
@@ -28425,7 +28834,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Triángulo",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Dreieck",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Triângulo",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Triangle",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Triangolo",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "tripod-headstand": {
@@ -30532,7 +30992,58 @@
         "status": "no-media",
         "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
-      "localizedNames": {},
+      "localizedNames": {
+        "es": {
+          "preferred": "Guerrero II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "preferred": "Krieger II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "preferred": "Guerreiro II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "preferred": "Guerrier II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "preferred": "Guerriero II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
       "localizedInstructions": {}
     },
     "warrior-iii": {
@@ -32811,7 +33322,49 @@
           "side": "none",
           "cue": "Savasana: rest."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Serie Primaria de Ashtanga",
+          "summary": "La serie primaria completa de Ashtanga, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Ashtanga-Primärserie",
+          "summary": "Die vollständige Ashtanga-Primärserie, 90 Minuten.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Série Primária de Ashtanga",
+          "summary": "A série primária completa de Ashtanga, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Première Série d'Ashtanga",
+          "summary": "La première série complète d'Ashtanga, 90 minutes.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Prima Serie di Ashtanga",
+          "summary": "La prima serie completa di Ashtanga, 90 minuti.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "chair-yoga": {
       "routineId": "chair-yoga",
@@ -33020,7 +33573,49 @@
           "side": "none",
           "cue": "Savasana."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Yoga en Silla",
+          "summary": "Treinta minutos de yoga con silla para movilidad y equilibrio.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Stuhlyoga",
+          "summary": "Dreißig Minuten Stuhlyoga für Mobilität und Gleichgewicht.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Yoga na Cadeira",
+          "summary": "Trinta minutos de yoga na cadeira para mobilidade e equilíbrio.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Yoga sur Chaise",
+          "summary": "Trente minutes de yoga sur chaise pour la mobilité et l'équilibre.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Yoga sulla Sedia",
+          "summary": "Trenta minuti di yoga sulla sedia per mobilità ed equilibrio.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "evening-yin": {
       "routineId": "evening-yin",
@@ -33097,7 +33692,49 @@
           "side": "none",
           "cue": "Let the whole body settle."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Yin de la Tarde",
+          "summary": "Treinta minutos de Yin suave para relajar el cuerpo por la noche.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Abend-Yin",
+          "summary": "Dreißig Minuten sanftes Yin zur Entspannung am Abend.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Yin da Noite",
+          "summary": "Trinta minutos de Yin suave para relaxar à noite.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Yin du Soir",
+          "summary": "Trente minutes de Yin doux pour se détendre le soir.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Yin della Sera",
+          "summary": "Trenta minuti di Yin delicato per rilassarsi la sera.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "hot-26": {
       "routineId": "hot-26",
@@ -33631,7 +34268,49 @@
           "side": "none",
           "cue": "Final Savasana."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Hot 26",
+          "summary": "La secuencia completa de 26 posturas en una sala caliente, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Hot 26",
+          "summary": "Die vollständige 26-Posen-Sequenz in einem beheizten Raum, 90 Minuten.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Hot 26",
+          "summary": "A sequência completa de 26 posturas em uma sala aquecida, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Hot 26",
+          "summary": "La séquence complète de 26 postures dans une salle chauffée, 90 minutes.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Hot 26",
+          "summary": "La sequenza completa di 26 posizioni in una stanza riscaldata, 90 minuti.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "power-vinyasa": {
       "routineId": "power-vinyasa",
@@ -34095,7 +34774,49 @@
           "side": "none",
           "cue": "Let the whole body settle."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Vinyasa de Potencia",
+          "summary": "Cuarenta y cinco minutos de Vinyasa enérgico con transiciones fluidas.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Power-Vinyasa",
+          "summary": "Fünfundvierzig Minuten kraftvoller Vinyasa mit fließenden Übergängen.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Vinyasa Power",
+          "summary": "Quarenta e cinco minutos de Vinyasa enérgico com transições fluidas.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Vinyasa Dynamique",
+          "summary": "Quarante-cinq minutes de Vinyasa dynamique avec des transitions fluides.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Power Vinyasa",
+          "summary": "Quarantacinque minuti di Vinyasa energico con transizioni fluide.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "restorative-sleep": {
       "routineId": "restorative-sleep",
@@ -34317,7 +35038,49 @@
           "side": "none",
           "cue": "Savasana."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Sueño Restaurativo",
+          "summary": "Cuarenta y cinco minutos de posturas restaurativas para dormir.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Erholsamer Schlaf",
+          "summary": "Fünfundvierzig Minuten restorative Haltungen für den Schlaf.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Sono Restaurador",
+          "summary": "Quarenta e cinco minutos de posturas restaurativas para dormir.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Sommeil Réparateur",
+          "summary": "Quarante-cinq minutes de postures restauratives pour le sommeil.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Sonno Rigenerante",
+          "summary": "Quarantacinque minuti di posizioni rigeneranti per il sonno.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "spine-breath-reset": {
       "routineId": "spine-breath-reset",
@@ -34408,7 +35171,49 @@
           "side": "none",
           "cue": "Inhale for four, exhale for eight; no retention."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Reinicio de Columna y Respiración",
+          "summary": "Veinte minutos para mover la columna y calmar la respiración.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Wirbelsäulen- und Atem-Reset",
+          "summary": "Zwanzig Minuten für Wirbelsäule und ruhigen Atem.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Reset de Coluna e Respiração",
+          "summary": "Vinte minutos para coluna e respiração.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Réinitialisation Colonne et Souffle",
+          "summary": "Vingt minutes pour la colonne et le souffle.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Reset Schiena e Respiro",
+          "summary": "Venti minuti per colonna e respiro.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     },
     "sunrise-salute": {
       "routineId": "sunrise-salute",
@@ -34450,14 +35255,56 @@
           "side": "none",
           "cue": "Move through five slow rounds, one breath per transition."
         }
-      ]
+      ],
+      "localizedRoutines": {
+        "es": {
+          "title": "Saludo al Sol",
+          "summary": "Diez minutos de Surya Namaskar clásico para empezar el día.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "de": {
+          "title": "Sonnengruß",
+          "summary": "Zehn Minuten klassischer Surya Namaskar für den Morgen.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "pt-BR": {
+          "title": "Saudação ao Sol",
+          "summary": "Dez minutos de Surya Namaskar clássico para começar o dia.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "fr": {
+          "title": "Salutation au Soleil",
+          "summary": "Dix minutes de Surya Namaskar classique pour commencer la journée.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "it": {
+          "title": "Saluto al Sole",
+          "summary": "Dieci minuti di Surya Namaskar classico per iniziare la giornata.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
     }
   },
   "media": {},
   "translations": {
     "manifest": {
       "schemaVersion": "0.1.0",
-      "status": "schema-ready",
+      "status": "pilot",
       "defaultLocale": "en",
       "supportedLocales": [
         "en",
@@ -34481,13 +35328,863 @@
         "BCP-47 tags; use zh-Hans and zh-Hant, not bare zh.",
         "Use he, not the deprecated iw.",
         "Arabic and Hebrew are right-to-left and require RTL layout tests.",
-        "English remains the canonical source name and the stable identity fallback."
+        "English remains the canonical source name and the stable identity fallback.",
+        "Pilot catalogs contain pose names and routine titles/summaries only; all pilot entries are provisional and not native-reviewed."
       ],
-      "catalogs": {},
+      "catalogs": {
+        "es": "pilot",
+        "de": "pilot",
+        "fr": "pilot",
+        "it": "pilot",
+        "pt-BR": "pilot"
+      },
       "instructionCatalogs": {},
       "releasePolicy": "Provisional and machineTranslated pose names are allowed when marked. Safety and contraindication text must be reviewed by a native speaker with domain knowledge before release."
     },
-    "catalogs": {},
-    "instructionCatalogs": {}
+    "catalogs": {
+      "es": {
+        "mountain": {
+          "preferred": "Montaña",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "warrior-ii": {
+          "preferred": "Guerrero II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "downward-facing-dog": {
+          "preferred": "Perro boca abajo",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "tree": {
+          "preferred": "Árbol",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "childs": {
+          "preferred": "Postura del Niño",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "corpse": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Postura del Cadáver"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "cobra": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "triangle": {
+          "preferred": "Triángulo",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "bridge": {
+          "preferred": "Puente",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "seated-forward-bend-i": {
+          "preferred": "Pinza sentada I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "de": {
+        "mountain": {
+          "preferred": "Berg",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "warrior-ii": {
+          "preferred": "Krieger II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "downward-facing-dog": {
+          "preferred": "Herabschauender Hund",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "tree": {
+          "preferred": "Baum",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "childs": {
+          "preferred": "Kindhaltung",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "corpse": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Totenstellung"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "cobra": {
+          "preferred": "Kobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "triangle": {
+          "preferred": "Dreieck",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "bridge": {
+          "preferred": "Brücke",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "seated-forward-bend-i": {
+          "preferred": "Sitzende Vorwärtsbeuge I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "pt-BR": {
+        "mountain": {
+          "preferred": "Montanha",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "warrior-ii": {
+          "preferred": "Guerreiro II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "downward-facing-dog": {
+          "preferred": "Cachorro olhando para baixo",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "tree": {
+          "preferred": "Árvore",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "childs": {
+          "preferred": "Postura da Criança",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "corpse": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Postura do Cadáver"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "cobra": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "triangle": {
+          "preferred": "Triângulo",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "bridge": {
+          "preferred": "Ponte",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "seated-forward-bend-i": {
+          "preferred": "Pinça sentada I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "fr": {
+        "mountain": {
+          "preferred": "Montagne",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "warrior-ii": {
+          "preferred": "Guerrier II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "downward-facing-dog": {
+          "preferred": "Chien tête en bas",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "tree": {
+          "preferred": "Arbre",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "childs": {
+          "preferred": "Posture de l'Enfant",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "corpse": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Posture du Cadavre"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "cobra": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "triangle": {
+          "preferred": "Triangle",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "bridge": {
+          "preferred": "Pont",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "seated-forward-bend-i": {
+          "preferred": "Pince assise I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "it": {
+        "mountain": {
+          "preferred": "Montagna",
+          "aliases": [
+            "Tadasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "warrior-ii": {
+          "preferred": "Guerriero II",
+          "aliases": [
+            "Virabhadrasana II"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "downward-facing-dog": {
+          "preferred": "Cane a testa in giù",
+          "aliases": [
+            "Adho Mukha Svanasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "tree": {
+          "preferred": "Albero",
+          "aliases": [
+            "Vrksasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "childs": {
+          "preferred": "Posizione del Bambino",
+          "aliases": [
+            "Balasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "corpse": {
+          "preferred": "Savasana",
+          "aliases": [
+            "Posizione del Cadavere"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "cobra": {
+          "preferred": "Cobra",
+          "aliases": [
+            "Bhujangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "triangle": {
+          "preferred": "Triangolo",
+          "aliases": [
+            "Trikonasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "bridge": {
+          "preferred": "Ponte",
+          "aliases": [
+            "Setu Bandha Sarvangasana"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "seated-forward-bend-i": {
+          "preferred": "Pinza seduta I",
+          "aliases": [
+            "Paschimottanasana I"
+          ],
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
+    },
+    "instructionCatalogs": {},
+    "routineCatalogs": {
+      "es": {
+        "sunrise-salute": {
+          "title": "Saludo al Sol",
+          "summary": "Diez minutos de Surya Namaskar clásico para empezar el día.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "evening-yin": {
+          "title": "Yin de la Tarde",
+          "summary": "Treinta minutos de Yin suave para relajar el cuerpo por la noche.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "power-vinyasa": {
+          "title": "Vinyasa de Potencia",
+          "summary": "Cuarenta y cinco minutos de Vinyasa enérgico con transiciones fluidas.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "ashtanga-primary": {
+          "title": "Serie Primaria de Ashtanga",
+          "summary": "La serie primaria completa de Ashtanga, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "hot-26": {
+          "title": "Hot 26",
+          "summary": "La secuencia completa de 26 posturas en una sala caliente, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "restorative-sleep": {
+          "title": "Sueño Restaurativo",
+          "summary": "Cuarenta y cinco minutos de posturas restaurativas para dormir.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "spine-breath-reset": {
+          "title": "Reinicio de Columna y Respiración",
+          "summary": "Veinte minutos para mover la columna y calmar la respiración.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "chair-yoga": {
+          "title": "Yoga en Silla",
+          "summary": "Treinta minutos de yoga con silla para movilidad y equilibrio.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "de": {
+        "sunrise-salute": {
+          "title": "Sonnengruß",
+          "summary": "Zehn Minuten klassischer Surya Namaskar für den Morgen.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "evening-yin": {
+          "title": "Abend-Yin",
+          "summary": "Dreißig Minuten sanftes Yin zur Entspannung am Abend.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "power-vinyasa": {
+          "title": "Power-Vinyasa",
+          "summary": "Fünfundvierzig Minuten kraftvoller Vinyasa mit fließenden Übergängen.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "ashtanga-primary": {
+          "title": "Ashtanga-Primärserie",
+          "summary": "Die vollständige Ashtanga-Primärserie, 90 Minuten.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "hot-26": {
+          "title": "Hot 26",
+          "summary": "Die vollständige 26-Posen-Sequenz in einem beheizten Raum, 90 Minuten.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "restorative-sleep": {
+          "title": "Erholsamer Schlaf",
+          "summary": "Fünfundvierzig Minuten restorative Haltungen für den Schlaf.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "spine-breath-reset": {
+          "title": "Wirbelsäulen- und Atem-Reset",
+          "summary": "Zwanzig Minuten für Wirbelsäule und ruhigen Atem.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "chair-yoga": {
+          "title": "Stuhlyoga",
+          "summary": "Dreißig Minuten Stuhlyoga für Mobilität und Gleichgewicht.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "pt-BR": {
+        "sunrise-salute": {
+          "title": "Saudação ao Sol",
+          "summary": "Dez minutos de Surya Namaskar clássico para começar o dia.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "evening-yin": {
+          "title": "Yin da Noite",
+          "summary": "Trinta minutos de Yin suave para relaxar à noite.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "power-vinyasa": {
+          "title": "Vinyasa Power",
+          "summary": "Quarenta e cinco minutos de Vinyasa enérgico com transições fluidas.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "ashtanga-primary": {
+          "title": "Série Primária de Ashtanga",
+          "summary": "A série primária completa de Ashtanga, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "hot-26": {
+          "title": "Hot 26",
+          "summary": "A sequência completa de 26 posturas em uma sala aquecida, 90 minutos.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "restorative-sleep": {
+          "title": "Sono Restaurador",
+          "summary": "Quarenta e cinco minutos de posturas restaurativas para dormir.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "spine-breath-reset": {
+          "title": "Reset de Coluna e Respiração",
+          "summary": "Vinte minutos para coluna e respiração.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "chair-yoga": {
+          "title": "Yoga na Cadeira",
+          "summary": "Trinta minutos de yoga na cadeira para mobilidade e equilíbrio.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "fr": {
+        "sunrise-salute": {
+          "title": "Salutation au Soleil",
+          "summary": "Dix minutes de Surya Namaskar classique pour commencer la journée.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "evening-yin": {
+          "title": "Yin du Soir",
+          "summary": "Trente minutes de Yin doux pour se détendre le soir.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "power-vinyasa": {
+          "title": "Vinyasa Dynamique",
+          "summary": "Quarante-cinq minutes de Vinyasa dynamique avec des transitions fluides.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "ashtanga-primary": {
+          "title": "Première Série d'Ashtanga",
+          "summary": "La première série complète d'Ashtanga, 90 minutes.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "hot-26": {
+          "title": "Hot 26",
+          "summary": "La séquence complète de 26 postures dans une salle chauffée, 90 minutes.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "restorative-sleep": {
+          "title": "Sommeil Réparateur",
+          "summary": "Quarante-cinq minutes de postures restauratives pour le sommeil.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "spine-breath-reset": {
+          "title": "Réinitialisation Colonne et Souffle",
+          "summary": "Vingt minutes pour la colonne et le souffle.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "chair-yoga": {
+          "title": "Yoga sur Chaise",
+          "summary": "Trente minutes de yoga sur chaise pour la mobilité et l'équilibre.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      },
+      "it": {
+        "sunrise-salute": {
+          "title": "Saluto al Sole",
+          "summary": "Dieci minuti di Surya Namaskar classico per iniziare la giornata.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "evening-yin": {
+          "title": "Yin della Sera",
+          "summary": "Trenta minuti di Yin delicato per rilassarsi la sera.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "power-vinyasa": {
+          "title": "Power Vinyasa",
+          "summary": "Quarantacinque minuti di Vinyasa energico con transizioni fluide.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "ashtanga-primary": {
+          "title": "Prima Serie di Ashtanga",
+          "summary": "La prima serie completa di Ashtanga, 90 minuti.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "hot-26": {
+          "title": "Hot 26",
+          "summary": "La sequenza completa di 26 posizioni in una stanza riscaldata, 90 minuti.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "restorative-sleep": {
+          "title": "Sonno Rigenerante",
+          "summary": "Quarantacinque minuti di posizioni rigeneranti per il sonno.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "spine-breath-reset": {
+          "title": "Reset Schiena e Respiro",
+          "summary": "Venti minuti per colonna e respiro.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        },
+        "chair-yoga": {
+          "title": "Yoga sulla Sedia",
+          "summary": "Trenta minuti di yoga sulla sedia per mobilità ed equilibrio.",
+          "sourceRefs": [
+            "fydb:translation:pilot:2026-12-10"
+          ],
+          "reviewStatus": "provisional"
+        }
+      }
+    }
   }
 }

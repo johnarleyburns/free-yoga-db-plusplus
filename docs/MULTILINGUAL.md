@@ -1,6 +1,8 @@
 # Multilingual support
 
-Status: schema-ready, 2026-12-10. Translation catalogs are not populated yet.
+Status: pilot catalogs, 2026-12-10. Five locales have provisional pose names
+and routine titles/summaries; instructions and safety text are not translated
+yet.
 
 ## 1. Goal
 
@@ -192,10 +194,11 @@ translations/
   evidence.json
   es.json
   de.json
-  zh-Hans.json
-  zh-Hant.json
-  pt-BR.json
   fr.json
+  it.json
+  pt-BR.json
+  zh-Hans.json          # created as translations land
+  zh-Hant.json
   ja.json
   ko.json
   hi.json
@@ -203,11 +206,15 @@ translations/
   he.json
   ru.json
   nl.json
-  it.json
   instructions/
+    es.json             # created when instruction review starts
+    ...
+  routines/
     es.json
     de.json
-    ...
+    fr.json
+    it.json
+    pt-BR.json
 ```
 
 `evidence.json` stores the source, reviewer, date, and notes for each
@@ -230,11 +237,11 @@ consumers do not fetch translation sidecars.
 
 | Package | Localization behavior |
 |---|---|
-| Python | `preferred_name(pose_id, locale)`, `aliases(pose_id, locale)`, `search(query, locale)` |
-| Swift | `preferredName(locale:)`, `aliases(locale:)`, `findPoses(containing:locale:)` |
-| Kotlin | `preferredName(locale)`, `aliases(locale)`, `findPoses(query, locale)` |
-| TS/JS | `preferredName(poseId, locale)`, `aliases(poseId, locale)`, `search(query, locale)` |
-| R | `preferred_name(db, pose_id, locale)`, `search_poses(db, query, locale)` |
+| Python | `db.pose(id).preferred_name(locale)`, `.aliases(locale)`, `db.search_poses(query, locale)` |
+| Swift | `db.pose(id).preferredName(locale:)`, `.aliases(locale:)`, `db.searchPoses(query, locale:)` |
+| Kotlin | `db.pose(id).preferredName(locale)`, `.aliases(locale)`, `db.searchPoses(query, locale)` |
+| TS/JS | `db.pose(id).preferredName(locale)`, `.aliases(locale)`, `db.searchPoses(query, locale)` |
+| R | `pose_name(pose, locale)`, `pose_aliases(pose, locale)`, `search_poses(db, query, locale)` |
 
 All packages implement the same fallback. Missing locales fall back to English,
 not to an unrelated language.
@@ -257,17 +264,19 @@ not to an unrelated language.
 
 ### Phase 1 — schema and scaffolding
 
-- Locale manifest.
-- Schema fields for names and instructions.
-- Fallback and review-status rules.
-- Validation hooks.
+- Locale manifest. **Done.**
+- Schema fields for names and instructions. **Done.**
+- Fallback and review-status rules. **Done.**
+- Validation hooks. **Done:** `tools/validate_translations.py`.
 
 ### Phase 2 — pilot
 
-- Approximately 100 representative poses across all eight routines.
-- Full locale coverage for those poses.
-- Native review of names and safety text.
-- Establish terminology conventions per language.
+- Approximately 100 representative poses across all eight routines. **Partial:**
+  10 common poses in `es`, `de`, `fr`, `it`, and `pt-BR`.
+- Full locale coverage for those poses. **Pending.**
+- Native review of names and safety text. **Pending.**
+- Establish terminology conventions per language. **Started with the pilot
+  catalog.**
 
 ### Phase 3 — complete catalog
 

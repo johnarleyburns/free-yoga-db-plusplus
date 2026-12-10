@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "es",
+  "entries": {
+    "mountain": {
+      "preferred": "Montaña",
+      "aliases": ["Tadasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "warrior-ii": {
+      "preferred": "Guerrero II",
+      "aliases": ["Virabhadrasana II"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "downward-facing-dog": {
+      "preferred": "Perro boca abajo",
+      "aliases": ["Adho Mukha Svanasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "tree": {
+      "preferred": "Árbol",
+      "aliases": ["Vrksasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "childs": {
+      "preferred": "Postura del Niño",
+      "aliases": ["Balasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "corpse": {
+      "preferred": "Savasana",
+      "aliases": ["Postura del Cadáver"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "cobra": {
+      "preferred": "Cobra",
+      "aliases": ["Bhujangasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "triangle": {
+      "preferred": "Triángulo",
+      "aliases": ["Trikonasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "bridge": {
+      "preferred": "Puente",
+      "aliases": ["Setu Bandha Sarvangasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "seated-forward-bend-i": {
+      "preferred": "Pinza sentada I",
+      "aliases": ["Paschimottanasana I"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "status": "schema-ready",
+  "status": "pilot",
   "defaultLocale": "en",
   "supportedLocales": [
     "en",
@@ -24,9 +24,16 @@
     "BCP-47 tags; use zh-Hans and zh-Hant, not bare zh.",
     "Use he, not the deprecated iw.",
     "Arabic and Hebrew are right-to-left and require RTL layout tests.",
-    "English remains the canonical source name and the stable identity fallback."
+    "English remains the canonical source name and the stable identity fallback.",
+    "Pilot catalogs contain pose names and routine titles/summaries only; all pilot entries are provisional and not native-reviewed."
   ],
-  "catalogs": {},
+  "catalogs": {
+    "es": "pilot",
+    "de": "pilot",
+    "fr": "pilot",
+    "it": "pilot",
+    "pt-BR": "pilot"
+  },
   "instructionCatalogs": {},
   "releasePolicy": "Provisional and machineTranslated pose names are allowed when marked. Safety and contraindication text must be reviewed by a native speaker with domain knowledge before release."
 }

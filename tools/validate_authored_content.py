@@ -138,7 +138,6 @@ LOCALES = {
     "it",
 }
 
-REVIEW_STATUSES = {"reviewed", "provisional", "machineTranslated", "unresolved"}
 
 EVIDENCE_IDS = {
     "suryaNamaskarSystematicReview2026",
@@ -396,34 +395,7 @@ def main() -> None:
             err("translations: supportedLocales must match the 15 fydb++ locales")
         if manifest.get("fallbackPolicy") != "locale -> base language -> en":
             err("translations: fallbackPolicy must be locale -> base language -> en")
-        for locale, rel in manifest.get("catalogs", {}).items():
-            if locale not in LOCALES or locale == "en":
-                err(f"translations: invalid catalog locale {locale!r}")
-                continue
-            catalog_path = ROOT / "translations" / rel
-            if not catalog_path.exists():
-                err(f"translations: catalog {rel!r} is missing")
-                continue
-            entries = load_json(catalog_path)
-            if isinstance(entries, dict):
-                entries = entries.get("poses", entries)
-            if not isinstance(entries, list):
-                err(f"translations: catalog {rel!r} must be a list or a poses map")
-                continue
-            for entry in entries:
-                pid = entry.get("poseId")
-                if not pid:
-                    err(f"translations {rel}: entry missing poseId")
-                    continue
-                check_pose_ref(pid, f"translations {rel}")
-                if entry.get("locale") != locale:
-                    err(f"translations {rel}: locale mismatch for {pid}")
-                if not entry.get("preferred"):
-                    err(f"translations {rel}: {pid} missing preferred name")
-                if entry.get("reviewStatus") not in REVIEW_STATUSES:
-                    err(f"translations {rel}: {pid} has invalid reviewStatus")
-                if not entry.get("sourceRefs"):
-                    err(f"translations {rel}: {pid} missing sourceRefs")
+        # Catalog contents are validated by tools/validate_translations.py.
 
     print(f"Authored poses: {len(poses)} ({variant_count} variations)")
     print(f"Flows: {len(flows)}")

@@ -105,11 +105,24 @@ class DatabaseTests(unittest.TestCase):
         for pose in bends:
             self.assertIn("forward_fold", pose.movement_patterns)
 
-    def test_pose_fallback_without_catalogs(self) -> None:
+    def test_pose_fallback_for_missing_locale(self) -> None:
         pose = self.db.pose("mountain")
-        self.assertEqual(pose.preferred_name("es"), pose.source["name"])
+        self.assertEqual(pose.preferred_name("ja"), pose.source["name"])
         self.assertEqual(pose.description("ja"), pose.source["description"])
-        self.assertEqual(pose.alignment_cues("de"), pose.source["alignmentCues"])
+        self.assertEqual(pose.alignment_cues("ja"), pose.source["alignmentCues"])
+
+    def test_pilot_localizations(self) -> None:
+        mountain = self.db.pose("mountain")
+        self.assertEqual(mountain.preferred_name("es"), "Montaña")
+        self.assertEqual(mountain.preferred_name("es-MX"), "Montaña")
+        self.assertEqual(mountain.preferred_name("de"), "Berg")
+        self.assertEqual(mountain.preferred_name("ja"), mountain.source["name"])
+        self.assertIn("Tadasana", mountain.aliases("es"))
+        routine = self.db.routine("sunrise-salute")
+        self.assertEqual(routine.localized_title("es"), "Saludo al Sol")
+        self.assertEqual(routine.localized_summary("de")[:10], "Zehn Minut")
+        self.assertEqual(routine.localized_title("ja"), routine.title)
+        self.assertIn("es", self.db.translations["catalogs"])
 
     def test_localized_field_fallback(self) -> None:
         document = copy.deepcopy(self.db.document)

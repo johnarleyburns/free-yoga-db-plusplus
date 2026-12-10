@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "0.1.0",
+  "references": {
+    "fydb:translation:pilot:2026-12-10": {
+      "kind": "original",
+      "author": "Free Yoga DB++ contributors",
+      "date": "2026-12-10",
+      "license": "CC-BY-SA-4.0",
+      "languages": ["es", "de", "fr", "it", "pt-BR"],
+      "notes": "Pilot pose and routine names only. Provisional; not native-reviewed. No safety text is translated in this pilot."
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "pt-BR",
+  "entries": {
+    "mountain": {
+      "preferred": "Montanha",
+      "aliases": ["Tadasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "warrior-ii": {
+      "preferred": "Guerreiro II",
+      "aliases": ["Virabhadrasana II"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "downward-facing-dog": {
+      "preferred": "Cachorro olhando para baixo",
+      "aliases": ["Adho Mukha Svanasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "tree": {
+      "preferred": "Árvore",
+      "aliases": ["Vrksasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "childs": {
+      "preferred": "Postura da Criança",
+      "aliases": ["Balasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "corpse": {
+      "preferred": "Savasana",
+      "aliases": ["Postura do Cadáver"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "cobra": {
+      "preferred": "Cobra",
+      "aliases": ["Bhujangasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "triangle": {
+      "preferred": "Triângulo",
+      "aliases": ["Trikonasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "bridge": {
+      "preferred": "Ponte",
+      "aliases": ["Setu Bandha Sarvangasana"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    },
+    "seated-forward-bend-i": {
+      "preferred": "Pinça sentada I",
+      "aliases": ["Paschimottanasana I"],
+      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
+      "reviewStatus": "provisional"
+    }
+  }
+}

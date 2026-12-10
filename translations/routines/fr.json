@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "fr",
+  "entries": {
+    "sunrise-salute": {"title": "Salutation au Soleil", "summary": "Dix minutes de Surya Namaskar classique pour commencer la journée.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "evening-yin": {"title": "Yin du Soir", "summary": "Trente minutes de Yin doux pour se détendre le soir.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "power-vinyasa": {"title": "Vinyasa Dynamique", "summary": "Quarante-cinq minutes de Vinyasa dynamique avec des transitions fluides.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "ashtanga-primary": {"title": "Première Série d'Ashtanga", "summary": "La première série complète d'Ashtanga, 90 minutes.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "hot-26": {"title": "Hot 26", "summary": "La séquence complète de 26 postures dans une salle chauffée, 90 minutes.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "restorative-sleep": {"title": "Sommeil Réparateur", "summary": "Quarante-cinq minutes de postures restauratives pour le sommeil.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "spine-breath-reset": {"title": "Réinitialisation Colonne et Souffle", "summary": "Vingt minutes pour la colonne et le souffle.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "chair-yoga": {"title": "Yoga sur Chaise", "summary": "Trente minutes de yoga sur chaise pour la mobilité et l'équilibre.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"}
+  }
+}

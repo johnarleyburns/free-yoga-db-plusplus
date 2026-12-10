@@ -833,6 +833,7 @@ it from fydb++.
 - Routine-level evidence and safety IDs.
 - Validation that every step resolves and every routine totals its minutes.
 - Localization schema and 15-locale manifest. **Authored 2026-12-10.**
+- Translation catalogs and validator. **Five-locale pilot added 2026-12-10.**
 
 ### M3 — media
 

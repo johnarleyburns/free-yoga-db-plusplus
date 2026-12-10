@@ -7,8 +7,9 @@ Status: **planning, content authoring, preview build, and first package**. The
 repository contains the design plan, the 49 authored pose records, all eight
 routine records, the pinned Open Yoga Poses snapshot, validation tooling, a
 generated preview database, and the Python, TypeScript/JavaScript, Kotlin/JVM,
-Swift, and R reference packages. The release database, translations, and media
-are still pending.
+Swift, and R reference packages. The release database, full translation
+coverage, and media are still pending; a five-locale translation pilot is
+included.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,

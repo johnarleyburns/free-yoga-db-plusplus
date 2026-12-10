@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "de",
+  "entries": {
+    "sunrise-salute": {"title": "Sonnengruß", "summary": "Zehn Minuten klassischer Surya Namaskar für den Morgen.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "evening-yin": {"title": "Abend-Yin", "summary": "Dreißig Minuten sanftes Yin zur Entspannung am Abend.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "power-vinyasa": {"title": "Power-Vinyasa", "summary": "Fünfundvierzig Minuten kraftvoller Vinyasa mit fließenden Übergängen.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "ashtanga-primary": {"title": "Ashtanga-Primärserie", "summary": "Die vollständige Ashtanga-Primärserie, 90 Minuten.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "hot-26": {"title": "Hot 26", "summary": "Die vollständige 26-Posen-Sequenz in einem beheizten Raum, 90 Minuten.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "restorative-sleep": {"title": "Erholsamer Schlaf", "summary": "Fünfundvierzig Minuten restorative Haltungen für den Schlaf.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "spine-breath-reset": {"title": "Wirbelsäulen- und Atem-Reset", "summary": "Zwanzig Minuten für Wirbelsäule und ruhigen Atem.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
+    "chair-yoga": {"title": "Stuhlyoga", "summary": "Dreißig Minuten Stuhlyoga für Mobilität und Gleichgewicht.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"}
+  }
+}

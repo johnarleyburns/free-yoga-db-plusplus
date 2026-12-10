@@ -207,7 +207,27 @@ contract: tests, releases, schema migrations, and license audits.
 - Do not claim full semantic parity across all languages until the fixture suite
   proves it.
 
-## 8. Decision summary
+## 8. Implementation status
+
+As of 2026-12-10:
+
+| Package | Path | Status |
+|---|---|---|
+| Python | `packages/python` | Implemented: loader, search, expansion, validation, CSV/SQLite export, CLI; 26 tests pass |
+| TypeScript/JavaScript | `packages/typescript` | Implemented: browser-safe ESM loader, search, expansion, validation, types, Node file subpath; 15 tests pass |
+| Kotlin/JVM | `packages/kotlin/fydbpp` | Implemented: loader, search, expansion, validation; 14 tests pass |
+| Swift | `packages/swift/FreeYogaDBPlusPlus` | Implemented: Foundation-only loader, search, expansion, validation; 14 tests pass on Linux |
+| R | `packages/r/fydbpp` | Implemented: loader, search, expansion, validation, data frames; tests run when `Rscript`/`testthat` are installed |
+
+All packages use the same locale chain, stable IDs, flow-block scaling rule,
+and evidence/media lookup conventions. The Swift data package
+(`FreeYogaDBPlusPlusData`) is still a release-time artifact; the code package
+does not embed OYP-derived content.
+
+Cross-language fixture parity and package publishing are the remaining v0.1
+package work.
+
+## 9. Decision summary
 
 **Yes:** Swift, Kotlin, Python, R, and JavaScript/TypeScript are sufficient for
 Cladiron, app consumers, web users, and research groups.
@@ -218,7 +238,7 @@ package would.
 **Defer:** C ABI, Julia, Go, Rust, Java, WebAssembly, and Kotlin Multiplatform
 until there is real demand.
 
-## 9. References
+## 10. References
 
 - [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus)
   — Python, Swift, Kotlin/JVM, R, and C bridge precedent.

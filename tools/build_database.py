@@ -15,6 +15,8 @@ import json
 import re
 from pathlib import Path
 
+from build_translations import apply_translations
+
 ROOT = Path(__file__).resolve().parent.parent
 GENERATED = ROOT / "generated/free-yoga-db-plusplus.preview.json"
 
@@ -302,6 +304,13 @@ def main() -> None:
         if sum(s["holdSec"] for s in flow["steps"]) != flow["estimatedSec"]:
             raise SystemExit(f"{fid}: estimatedSec mismatch")
 
+    translation_catalogs = apply_translations(poses, routines)
+    translation_count = sum(
+        len(entries)
+        for group in translation_catalogs.values()
+        for entries in group.values()
+    )
+
     database = {
         "metadata": {
             "schemaVersion": "0.1.0",
@@ -346,7 +355,11 @@ def main() -> None:
                 "supportedLocales": locale_manifest["supportedLocales"],
                 "fallbackPolicy": locale_manifest["fallbackPolicy"],
                 "catalogVersion": locale_manifest["schemaVersion"],
-                "status": "schema-ready; translations pending",
+                "status": (
+                    "pilot catalogs loaded; review pending"
+                    if translation_count
+                    else "schema-ready; translations pending"
+                ),
             },
             "notes": [
                 "Preview only, not a v0.1 release.",
@@ -354,6 +367,7 @@ def main() -> None:
                 "Movement classification is keyword-derived and provisional.",
                 "Muscle annotations are low-confidence mappings of OYP free-text labels, not EMG evidence.",
                 "Media is not populated.",
+                "Translation catalogs are pilot data and are not native-reviewed.",
             ],
         },
         "muscleOntology": MUSCLES,
@@ -365,15 +379,19 @@ def main() -> None:
         "media": {},
         "translations": {
             "manifest": locale_manifest,
-            "catalogs": {},
-            "instructionCatalogs": {},
+            "catalogs": translation_catalogs["names"],
+            "instructionCatalogs": translation_catalogs["instructions"],
+            "routineCatalogs": translation_catalogs["routines"],
         },
     }
 
     GENERATED.parent.mkdir(parents=True, exist_ok=True)
     GENERATED.write_text(json.dumps(database, indent=2, ensure_ascii=False) + "\n")
     print(f"wrote {GENERATED}")
-    print(f"poses={len(poses)} routines={len(routines)} flows={len(flows)}")
+    print(
+        f"poses={len(poses)} routines={len(routines)} flows={len(flows)} "
+        f"translationEntries={translation_count}"
+    )
 
 
 if __name__ == "__main__":
