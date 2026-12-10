@@ -79,8 +79,8 @@ Keyed by `mediaId`. Each record has:
 |---|---|---|
 | `mediaId` | string | yes |
 | `poseId` | string | yes |
-| `type` | enum | yes | photo/illustration/render |
-| `source` | enum | yes | wikimedia-commons/yoga-for-all/original/open-yoga-poses |
+| `type` | enum | yes |
+| `source` | enum | yes |
 | `filePageUrl` | string | yes |
 | `sourceUrl` | string | yes |
 | `author` | string | yes |
@@ -92,8 +92,8 @@ Keyed by `mediaId`. Each record has:
 | `height` | integer | yes |
 | `mimeType` | string | yes |
 | `altText` | string | yes |
-| `modelReleaseStatus` | enum | yes | not-applicable/unknown/reviewed |
-| `reviewStatus` | enum | yes | candidate/approved/rejected |
+| `modelReleaseStatus` | enum | yes |
+| `reviewStatus` | enum | yes |
 
 ## Validation invariants
 
