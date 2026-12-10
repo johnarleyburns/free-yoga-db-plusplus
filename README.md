@@ -1,5 +1,7 @@
 # Free Yoga DB++
 
+[![validate](https://github.com/johnarleyburns/free-yoga-db-plusplus/actions/workflows/validate.yml/badge.svg)](https://github.com/johnarleyburns/free-yoga-db-plusplus/actions/workflows/validate.yml)
+
 An open, evidence-audited yoga database for apps, teachers, researchers, and
 software.
 

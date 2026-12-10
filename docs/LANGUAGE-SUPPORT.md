@@ -217,7 +217,7 @@ As of 2026-12-10:
 | TypeScript/JavaScript | `packages/typescript` | Implemented: browser-safe ESM loader, search, expansion, validation, types, Node file subpath; 16 tests pass |
 | Kotlin/JVM | `packages/kotlin/fydbpp` | Implemented: loader, search, expansion, validation; 15 tests pass |
 | Swift | `packages/swift/FreeYogaDBPlusPlus` | Implemented: Foundation-only loader, search, expansion, validation; 15 tests pass on Linux |
-| R | `packages/r/fydbpp` | Implemented: loader, search, expansion, validation, data frames; tests run when `Rscript`/`testthat` are installed |
+| R | `packages/r/fydbpp` | Implemented: loader, search, expansion, validation, data frames; package and parity tests pass in CI |
 
 All packages use the same locale chain, stable IDs, flow-block scaling rule,
 and evidence/media lookup conventions. The Swift data package
