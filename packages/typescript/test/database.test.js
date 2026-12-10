@@ -15,6 +15,7 @@ import { loadDatabaseFromFile } from "../src/node.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const preview = join(here, "../../../generated/free-yoga-db-plusplus.preview.json");
+const parity = join(here, "../../../fixtures/parity.json");
 
 let db;
 
@@ -164,6 +165,40 @@ test("validation detects broken references and durations", () => {
   const wrongDuration = structuredClone(db.document);
   wrongDuration.routines["sunrise-salute"].minutes = 11;
   assert.ok(Database.fromDocument(wrongDuration).validate().some((error) => error.includes("step total")));
+});
+
+test("matches the cross-language parity fixture", async () => {
+  const fixture = JSON.parse(await readFile(parity, "utf8"));
+  assert.equal(fixture.counts.poses, db.poses.size);
+  assert.equal(fixture.counts.routines, db.routines.size);
+  assert.equal(fixture.counts.flows, db.flows.size);
+  for (const [poseId, expected] of Object.entries(fixture.poses)) {
+    const pose = db.pose(poseId);
+    for (const [locale, name] of Object.entries(expected.preferred)) {
+      assert.equal(pose.preferredName(locale), name);
+    }
+    assert.deepEqual(pose.movementPatterns, expected.movementPatterns);
+    assert.deepEqual(pose.directMuscles, expected.directMuscles);
+  }
+  for (const [routineId, expected] of Object.entries(fixture.routines)) {
+    const routine = db.routine(routineId);
+    assert.equal(routine.minutes, expected.minutes);
+    assert.equal(routine.totalSec, expected.totalSec);
+    const expanded = routine.expand(db);
+    assert.equal(expanded.length, expected.expandedSteps);
+    assert.equal(expanded.reduce((sum, step) => sum + step.holdSec, 0), expected.expandedSec);
+    assert.equal(expanded.filter((step) => step.scaled).length, expected.scaledSteps);
+    for (const [locale, title] of Object.entries(expected.title)) {
+      assert.equal(routine.localizedTitle(locale), title);
+    }
+  }
+  for (const [locale, chain] of Object.entries(fixture.localeChains)) {
+    assert.deepEqual(localeCandidates(locale), chain);
+  }
+  for (const [referenceId, expected] of Object.entries(fixture.evidence)) {
+    assert.equal(db.evidence(referenceId).year, expected.year);
+    assert.equal(db.evidence(referenceId).type, expected.type);
+  }
 });
 
 test("loadDatabase accepts objects, JSON, text, and fetch", async () => {

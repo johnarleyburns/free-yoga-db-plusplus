@@ -11,6 +11,19 @@ preview_path <- function() {
   normalizePath(existing[1])
 }
 
+parity_path <- function() {
+  candidates <- c(
+    Sys.getenv("FYDBPP_PARITY", unset = ""),
+    "../../../fixtures/parity.json",
+    "../../../../fixtures/parity.json",
+    "fixtures/parity.json"
+  )
+  candidates <- candidates[nzchar(candidates)]
+  existing <- candidates[file.exists(candidates)]
+  if (length(existing) == 0) testthat::skip("parity fixture not found")
+  normalizePath(existing[1])
+}
+
 test_that("loads the preview database", {
   db <- load_database(preview_path())
   expect_equal(length(db$poses), 340)
@@ -150,6 +163,42 @@ test_that("validation detects broken references and durations", {
   wrong <- db
   wrong$routines[["sunrise-salute"]]$minutes <- 11
   expect_true(any(grepl("step total", validate_database(wrong))))
+})
+
+test_that("matches the cross-language parity fixture", {
+  db <- load_database(preview_path())
+  fixture <- jsonlite::fromJSON(parity_path(), simplifyVector = FALSE)
+  expect_equal(fixture$counts$poses, length(db$poses))
+  expect_equal(fixture$counts$routines, length(db$routines))
+  expect_equal(fixture$counts$flows, length(db$flows))
+
+  for (pose_id in names(fixture$poses)) {
+    expected <- fixture$poses[[pose_id]]
+    pose <- fydb_pose(db, pose_id)
+    for (locale in names(expected$preferred)) {
+      expect_equal(pose_name(pose, locale), expected$preferred[[locale]], info = pose_id)
+    }
+    expect_equal(
+      as.character(unlist(pose$classification$movementPatterns)),
+      as.character(unlist(expected$movementPatterns)),
+      info = pose_id
+    )
+  }
+
+  for (routine_id in names(fixture$routines)) {
+    expected <- fixture$routines[[routine_id]]
+    routine <- fydb_routine(db, routine_id)
+    expect_equal(routine$minutes, expected$minutes, info = routine_id)
+    expect_equal(routine_total_sec(routine), expected$totalSec, info = routine_id)
+    expanded <- routine_expand(routine, db)
+    expect_equal(nrow(expanded), expected$expandedSteps, info = routine_id)
+    expect_equal(sum(expanded$holdSec), expected$expandedSec, info = routine_id)
+    expect_equal(sum(expanded$scaled), expected$scaledSteps, info = routine_id)
+  }
+
+  expect_equal(locale_candidates("es-MX"), fixture$localeChains[["es-MX"]])
+  expect_equal(locale_candidates("zh-TW"), fixture$localeChains[["zh-TW"]])
+  expect_equal(fydb_evidence(db, "mustian2013YogasSleep")$year, fixture$evidence$mustian2013YogasSleep$year)
 })
 
 test_that("data-frame helpers preserve stable IDs", {

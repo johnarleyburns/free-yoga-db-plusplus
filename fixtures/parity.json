@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "0.1.0",
+  "databaseSchemaVersion": "0.1.0",
+  "releaseStatus": "preview",
+  "counts": {
+    "poses": 340,
+    "routines": 8,
+    "flows": 3,
+    "evidenceReferences": 23,
+    "media": 0
+  },
+  "localeChains": {
+    "es-MX": [
+      "es-MX",
+      "es",
+      "en"
+    ],
+    "zh-TW": [
+      "zh-TW",
+      "zh-Hant",
+      "zh",
+      "en"
+    ],
+    "en-GB": [
+      "en-GB",
+      "en"
+    ],
+    "fr-CA": [
+      "fr-CA",
+      "fr",
+      "en"
+    ]
+  },
+  "poses": {
+    "mountain": {
+      "preferred": {
+        "en": "Mountain Pose",
+        "es": "Montaña",
+        "de": "Berg",
+        "ja": "Mountain Pose"
+      },
+      "aliases": {
+        "es": [
+          "Tadasana"
+        ],
+        "ja": []
+      },
+      "movementPatterns": [],
+      "directMuscles": [
+        "abdominals",
+        "calves",
+        "lower_back",
+        "middle_back",
+        "quadriceps"
+      ],
+      "safetyFlags": [
+        "knee_tracking"
+      ]
+    },
+    "warrior-ii": {
+      "preferred": {
+        "en": "Warrior II Pose",
+        "es": "Guerrero II",
+        "de": "Krieger II",
+        "ja": "Warrior II Pose"
+      },
+      "aliases": {
+        "es": [
+          "Virabhadrasana II"
+        ],
+        "ja": []
+      },
+      "movementPatterns": [
+        "lunge"
+      ],
+      "directMuscles": [
+        "abdominals",
+        "calves",
+        "hamstrings",
+        "lower_back",
+        "quadriceps"
+      ],
+      "safetyFlags": [
+        "knee_tracking"
+      ]
+    },
+    "triangle": {
+      "preferred": {
+        "en": "Triangle Pose",
+        "es": "Triángulo",
+        "de": "Dreieck",
+        "ja": "Triangle Pose"
+      },
+      "aliases": {
+        "es": [
+          "Trikonasana"
+        ],
+        "ja": []
+      },
+      "movementPatterns": [],
+      "directMuscles": [
+        "abdominals",
+        "adductors",
+        "hamstrings",
+        "shoulders"
+      ],
+      "safetyFlags": [
+        "knee_tracking",
+        "neck_extension"
+      ]
+    },
+    "childs": {
+      "preferred": {
+        "en": "Child's Pose",
+        "es": "Postura del Niño",
+        "de": "Kindhaltung",
+        "ja": "Child's Pose"
+      },
+      "aliases": {
+        "es": [
+          "Balasana"
+        ],
+        "ja": []
+      },
+      "movementPatterns": [
+        "forward_fold"
+      ],
+      "directMuscles": [
+        "adductors",
+        "glutes",
+        "lower_back",
+        "shoulders",
+        "hip_flexors"
+      ],
+      "safetyFlags": [
+        "knee_tracking"
+      ]
+    },
+    "corpse": {
+      "preferred": {
+        "en": "Corpse Pose",
+        "es": "Savasana",
+        "de": "Savasana",
+        "ja": "Corpse Pose"
+      },
+      "aliases": {
+        "es": [
+          "Postura del Cadáver"
+        ],
+        "ja": []
+      },
+      "movementPatterns": [
+        "rest"
+      ],
+      "directMuscles": [],
+      "safetyFlags": []
+    }
+  },
+  "routines": {
+    "ashtanga-primary": {
+      "title": {
+        "en": "Ashtanga Primary Series",
+        "es": "Serie Primaria de Ashtanga",
+        "de": "Ashtanga-Primärserie",
+        "ja": "Ashtanga Primary Series"
+      },
+      "minutes": 90,
+      "totalSec": 5400,
+      "expandedSteps": 241,
+      "expandedSec": 5400,
+      "scaledSteps": 150
+    },
+    "chair-yoga": {
+      "title": {
+        "en": "Chair Yoga",
+        "es": "Yoga en Silla",
+        "de": "Stuhlyoga",
+        "ja": "Chair Yoga"
+      },
+      "minutes": 30,
+      "totalSec": 1800,
+      "expandedSteps": 25,
+      "expandedSec": 1800,
+      "scaledSteps": 0
+    },
+    "evening-yin": {
+      "title": {
+        "en": "Evening Yin",
+        "es": "Yin de la Tarde",
+        "de": "Abend-Yin",
+        "ja": "Evening Yin"
+      },
+      "minutes": 30,
+      "totalSec": 1800,
+      "expandedSteps": 6,
+      "expandedSec": 1800,
+      "scaledSteps": 0
+    },
+    "hot-26": {
+      "title": {
+        "en": "Hot 26",
+        "es": "Hot 26",
+        "de": "Hot 26",
+        "ja": "Hot 26"
+      },
+      "minutes": 90,
+      "totalSec": 5400,
+      "expandedSteps": 71,
+      "expandedSec": 5400,
+      "scaledSteps": 0
+    },
+    "power-vinyasa": {
+      "title": {
+        "en": "Power Vinyasa",
+        "es": "Vinyasa de Potencia",
+        "de": "Power-Vinyasa",
+        "ja": "Power Vinyasa"
+      },
+      "minutes": 45,
+      "totalSec": 2700,
+      "expandedSteps": 130,
+      "expandedSec": 2700,
+      "scaledSteps": 0
+    },
+    "restorative-sleep": {
+      "title": {
+        "en": "Restorative Sleep",
+        "es": "Sueño Restaurativo",
+        "de": "Erholsamer Schlaf",
+        "ja": "Restorative Sleep"
+      },
+      "minutes": 45,
+      "totalSec": 2700,
+      "expandedSteps": 27,
+      "expandedSec": 2700,
+      "scaledSteps": 0
+    },
+    "spine-breath-reset": {
+      "title": {
+        "en": "Spine & Breath Reset",
+        "es": "Reinicio de Columna y Respiración",
+        "de": "Wirbelsäulen- und Atem-Reset",
+        "ja": "Spine & Breath Reset"
+      },
+      "minutes": 20,
+      "totalSec": 1200,
+      "expandedSteps": 8,
+      "expandedSec": 1200,
+      "scaledSteps": 0
+    },
+    "sunrise-salute": {
+      "title": {
+        "en": "Sunrise Salute",
+        "es": "Saludo al Sol",
+        "de": "Sonnengruß",
+        "ja": "Sunrise Salute"
+      },
+      "minutes": 10,
+      "totalSec": 600,
+      "expandedSteps": 60,
+      "expandedSec": 600,
+      "scaledSteps": 0
+    }
+  },
+  "evidence": {
+    "mustian2013YogasSleep": {
+      "year": 2013,
+      "type": "rct"
+    },
+    "suryaNamaskarSystematicReview2026": {
+      "year": 2026,
+      "type": "systematic_review"
+    },
+    "yao2023ChairYogaOA": {
+      "year": 2023,
+      "type": "quasi_experimental"
+    }
+  }
+}

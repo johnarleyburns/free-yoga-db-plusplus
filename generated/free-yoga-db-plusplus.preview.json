@@ -571,11 +571,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "balance",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -584,7 +580,7 @@
           "yoga strap",
           "wall for balance"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -593,7 +589,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension"
         ],
@@ -660,9 +655,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "hip_opening",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -753,11 +746,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "twist",
-          "breathwork"
+          "backbend"
         ],
-        "plane": "transverse",
+        "plane": "sagittal",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -853,8 +844,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "forward_fold",
-          "backbend",
-          "balance"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -878,7 +868,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -951,9 +940,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "forward_fold",
-          "side_bend",
-          "balance",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -978,7 +965,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "wrist_load"
         ],
@@ -1050,9 +1036,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "twist",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -1140,13 +1124,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "breathwork",
-          "rest",
           "core"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -1162,7 +1142,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension",
           "pregnancy_caution"
@@ -1234,10 +1213,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "hip_opening",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -1419,8 +1395,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -1590,10 +1565,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -1601,7 +1573,7 @@
         "props": [
           "wall or sturdy chair nearby for balance"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -1610,7 +1582,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "unreviewed",
@@ -1963,9 +1934,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -1974,7 +1943,7 @@
           "strap",
           "yoga block"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -1989,7 +1958,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -2158,9 +2126,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -2169,7 +2135,7 @@
           "folded blanket under the head",
           "bolster under the knees"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -2249,8 +2215,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "twist",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -2523,10 +2488,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -2534,7 +2496,7 @@
         "props": [
           "folded blanket under the knee"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -2549,7 +2511,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension",
           "wrist_load"
@@ -2620,10 +2581,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -2631,7 +2589,7 @@
         "props": [
           "wall"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -2646,7 +2604,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -2810,9 +2767,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "balance",
-          "breathwork",
-          "rest",
           "core"
         ],
         "plane": "multi",
@@ -2834,7 +2788,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -2900,11 +2853,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -2912,7 +2861,7 @@
         "props": [
           "Folded blanket under the sit bones"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -2928,7 +2877,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking",
           "neck_extension",
           "pregnancy_caution"
@@ -2994,17 +2942,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "balance",
-          "inversion",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -3019,8 +2963,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
-          "inversion",
           "knee_tracking",
           "neck_extension",
           "pregnancy_caution"
@@ -3179,7 +3121,6 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "squat",
-          "backbend",
           "twist"
         ],
         "plane": "transverse",
@@ -3272,10 +3213,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -3283,7 +3221,7 @@
         "props": [
           "yoga strap to bridge the hands"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -3299,7 +3237,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension",
           "wrist_load"
@@ -3367,10 +3304,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "breathwork",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -3393,7 +3327,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension"
         ],
@@ -3454,8 +3387,7 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -3542,8 +3474,7 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -3627,11 +3558,9 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
@@ -3709,8 +3638,7 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -3801,8 +3729,7 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -3892,8 +3819,7 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -3976,10 +3902,9 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "backbend",
           "breathwork"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
@@ -4060,8 +3985,7 @@
       "classification": {
         "bodyPosition": "breath",
         "movementPatterns": [
-          "breathwork",
-          "rest"
+          "breathwork"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -4452,8 +4376,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "breathwork"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -4540,15 +4463,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -4626,8 +4547,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "squat",
-          "breathwork"
+          "squat"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -4995,12 +4915,10 @@
       "classification": {
         "bodyPosition": "chair",
         "movementPatterns": [
-          "backbend",
           "shoulder_opening",
-          "balance",
-          "breathwork"
+          "balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "chair_supported",
@@ -5085,9 +5003,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -5095,7 +5011,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -5171,8 +5087,7 @@
       "classification": {
         "bodyPosition": "chair",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -5343,11 +5258,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "arm_balance",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -5355,7 +5266,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -5521,9 +5432,7 @@
       "classification": {
         "bodyPosition": "chair",
         "movementPatterns": [
-          "hip_opening",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -5698,9 +5607,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -5708,7 +5615,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -5786,9 +5693,7 @@
       "classification": {
         "bodyPosition": "chair",
         "movementPatterns": [
-          "twist",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -5868,9 +5773,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -5878,7 +5781,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -5961,9 +5864,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -6402,11 +6303,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "backbend",
-          "balance",
           "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -6433,7 +6332,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "inversion",
           "neck_extension",
           "pregnancy_caution",
@@ -6503,8 +6401,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "backbend",
-          "shoulder_opening",
-          "breathwork"
+          "shoulder_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -6636,7 +6533,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "breathwork",
           "rest"
         ],
         "plane": "multi",
@@ -6770,8 +6666,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "shoulder_opening",
-          "breathwork"
+          "shoulder_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -6865,12 +6760,10 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
           "hip_opening",
-          "shoulder_opening",
-          "rest"
+          "shoulder_opening"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -6955,12 +6848,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "balance",
-          "arm_balance",
-          "rest"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -6981,7 +6871,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "wrist_load"
         ],
@@ -7128,13 +7017,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "backbend",
-          "balance",
-          "arm_balance",
-          "breathwork"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -7157,7 +7042,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "wrist_load"
@@ -7203,11 +7087,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "balance",
           "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -7221,7 +7103,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "unreviewed",
@@ -7394,9 +7275,7 @@
         "bodyPosition": "inverted",
         "movementPatterns": [
           "forward_fold",
-          "inversion",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -7487,11 +7366,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "backbend",
-          "inversion",
-          "breathwork"
+          "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -7572,8 +7449,10 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [],
-        "plane": "multi",
+        "movementPatterns": [
+          "forward_fold"
+        ],
+        "plane": "sagittal",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
@@ -7581,7 +7460,7 @@
           "blocks under hands",
           "blanket under heels"
         ],
-        "status": "pending"
+        "status": "provisional"
       },
       "annotation": {
         "directMuscles": [
@@ -7715,12 +7594,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "arm_balance",
-          "rest"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -7740,7 +7616,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "wrist_load"
@@ -7809,11 +7684,9 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "breathwork"
+          "balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -7898,10 +7771,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -7909,7 +7779,7 @@
         "props": [
           "cushion"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -7989,13 +7859,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "backbend",
-          "twist",
-          "balance",
-          "arm_balance",
-          "breathwork"
+          "arm_balance"
         ],
-        "plane": "transverse",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -8015,7 +7881,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "recent_surgery_caution",
@@ -8088,12 +7953,9 @@
       "classification": {
         "bodyPosition": "transition",
         "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "transition",
-          "core"
+          "transition"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -8185,8 +8047,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "side_bend",
-          "rest"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -8373,9 +8234,7 @@
         "movementPatterns": [
           "backbend",
           "hip_opening",
-          "balance",
-          "breathwork",
-          "rest"
+          "balance"
         ],
         "plane": "sagittal",
         "symmetry": "unilateral",
@@ -8468,9 +8327,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "backbend",
-          "balance",
-          "breathwork",
-          "rest"
+          "balance"
         ],
         "plane": "sagittal",
         "symmetry": "unilateral",
@@ -8567,9 +8424,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "squat",
-          "balance",
-          "breathwork"
+          "squat"
         ],
         "plane": "sagittal",
         "symmetry": "unilateral",
@@ -8596,7 +8451,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "recent_surgery_caution"
         ],
@@ -8669,8 +8523,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "squat",
-          "balance",
-          "breathwork"
+          "balance"
         ],
         "plane": "sagittal",
         "symmetry": "unilateral",
@@ -8846,7 +8699,6 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "balance",
           "arm_balance",
           "core"
         ],
@@ -8866,7 +8718,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "wrist_load"
         ],
         "reviewStatus": "unreviewed",
@@ -8934,12 +8785,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "arm_balance",
-          "rest"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -8960,7 +8808,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension"
         ],
@@ -9032,7 +8879,6 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "balance",
           "arm_balance"
         ],
         "plane": "multi",
@@ -9058,7 +8904,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "pregnancy_caution",
           "recent_surgery_caution",
           "wrist_load"
@@ -9127,10 +8972,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -9138,7 +8980,7 @@
         "props": [
           "folded blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -9310,9 +9152,7 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "balance",
           "arm_balance",
-          "breathwork",
           "core"
         ],
         "plane": "multi",
@@ -9334,7 +9174,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "wrist_load"
         ],
         "reviewStatus": "provisional",
@@ -9504,10 +9343,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -9516,7 +9352,7 @@
           "yoga strap",
           "folded blanket under the head"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -9687,9 +9523,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -9698,7 +9532,7 @@
           "Block",
           "Blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -9778,11 +9612,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "balance",
           "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -9804,7 +9636,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "wrist_load"
@@ -9871,11 +9702,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -10068,9 +9895,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "balance",
-          "arm_balance",
-          "breathwork"
+          "arm_balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -10094,7 +9919,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "wrist_load"
         ],
         "reviewStatus": "provisional",
@@ -10167,13 +9991,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "backbend",
-          "balance",
-          "arm_balance",
-          "breathwork"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "unilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -10195,7 +10015,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "wrist_load"
@@ -10271,9 +10090,7 @@
         "bodyPosition": "arm_balance",
         "movementPatterns": [
           "forward_fold",
-          "backbend",
           "hip_opening",
-          "balance",
           "arm_balance"
         ],
         "plane": "sagittal",
@@ -10300,7 +10117,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "wrist_load"
         ],
@@ -10367,7 +10183,6 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "balance",
           "arm_balance"
         ],
         "plane": "multi",
@@ -10392,7 +10207,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "wrist_load"
         ],
@@ -10465,11 +10279,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "unilateral",
         "intensity": "moderate",
@@ -10478,7 +10288,7 @@
           "folded blanket",
           "strap"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -10494,7 +10304,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking",
           "neck_extension"
         ],
@@ -10564,11 +10373,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "unilateral",
         "intensity": "moderate",
@@ -10576,7 +10381,7 @@
         "props": [
           "Folded blanket under the sit bones"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -10592,7 +10397,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking",
           "neck_extension"
         ],
@@ -10671,14 +10475,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "inversion",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -10701,7 +10500,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "inversion",
           "knee_tracking",
           "neck_extension",
@@ -10764,11 +10562,10 @@
       "classification": {
         "bodyPosition": "transition",
         "movementPatterns": [
-          "backbend",
           "transition",
           "core"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -10855,11 +10652,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "hip_opening",
-          "breathwork"
+          "hip_opening"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -10946,15 +10741,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -11133,7 +10926,6 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "squat",
-          "backbend",
           "hip_opening"
         ],
         "plane": "sagittal",
@@ -11225,8 +11017,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -11314,11 +11105,8 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "backbend",
-          "breathwork"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -11326,7 +11114,7 @@
           "yoga strap",
           "folded blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -11491,10 +11279,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -11503,7 +11288,7 @@
           "folded blanket under the hips",
           "blocks under the knees"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -11580,10 +11365,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -11672,8 +11454,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "breathwork"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -11769,11 +11550,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "forward_fold",
-          "inversion",
-          "rest"
+          "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -11862,7 +11641,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "lunge",
           "forward_fold",
           "backbend",
           "hip_opening"
@@ -12155,18 +11933,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "lunge",
-          "breathwork"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "yoga blocks under the hands"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -12248,8 +12023,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -12443,10 +12217,11 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
+          "forward_fold",
           "balance",
           "inversion"
         ],
-        "plane": "multi",
+        "plane": "sagittal",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -12627,9 +12402,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "backbend",
-          "twist",
-          "balance",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -12645,7 +12418,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "unreviewed",
@@ -12718,8 +12490,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "inversion"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -12743,7 +12514,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -12816,8 +12586,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "inversion"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -12841,7 +12610,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -12914,10 +12682,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "inversion",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -12939,7 +12704,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -13012,10 +12776,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "inversion",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -13037,7 +12798,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -13108,10 +12868,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "inversion",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -13210,10 +12967,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -13223,7 +12977,7 @@
           "blanket",
           "towel"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -13392,8 +13146,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "lunge",
-          "side_bend",
-          "balance"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -13415,7 +13168,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "recent_surgery_caution"
         ],
@@ -13482,17 +13234,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "backbend"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "folded blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -13565,10 +13315,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "hip_opening",
-          "balance",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -13596,7 +13343,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "recent_surgery_caution"
         ],
@@ -13665,10 +13411,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -13677,7 +13420,7 @@
           "yoga blocks under the hands",
           "wall nearby for support"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -13693,7 +13436,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "wrist_load"
         ],
@@ -13761,8 +13503,7 @@
         "movementPatterns": [
           "lunge",
           "backbend",
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -13844,13 +13585,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "backbend",
-          "inversion",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -13948,9 +13685,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "forward_fold",
-          "backbend",
-          "balance",
-          "breathwork"
+          "balance"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -14037,17 +13772,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "twist"
-        ],
-        "plane": "transverse",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "block"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -14122,16 +13855,13 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "squat",
-          "backbend"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -14209,10 +13939,8 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
           "backbend",
-          "hip_opening",
-          "rest"
+          "hip_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -14294,18 +14022,15 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "squat",
-          "breathwork"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "yoga block"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -14357,16 +14082,13 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -14379,7 +14101,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension"
         ],
@@ -14448,8 +14169,6 @@
       "classification": {
         "bodyPosition": "transition",
         "movementPatterns": [
-          "breathwork",
-          "rest",
           "transition"
         ],
         "plane": "multi",
@@ -14538,8 +14257,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -14619,19 +14337,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "backbend",
-          "arm_balance",
-          "breathwork"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "Blanket under the head"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -14719,9 +14433,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -14813,12 +14525,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "lunge",
-          "backbend",
-          "hip_opening",
-          "breathwork"
+          "hip_opening"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -14910,9 +14619,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -15004,8 +14711,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -15092,10 +14798,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -15186,9 +14889,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "hip_opening",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -15274,10 +14975,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "lunge",
-          "backbend",
-          "breathwork",
-          "rest"
+          "lunge"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -15372,10 +15070,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "lunge",
-          "balance",
-          "breathwork",
-          "rest"
+          "lunge"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -15402,7 +15097,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -15470,9 +15164,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "lunge",
-          "breathwork",
-          "transition"
+          "lunge"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -15566,12 +15258,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "rest",
           "core"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -15663,17 +15352,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "rest"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -15749,12 +15434,10 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
           "shoulder_opening",
-          "balance",
-          "breathwork"
+          "balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -15841,10 +15524,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -15853,7 +15533,7 @@
           "Folded blanket under the head",
           "Bolster under the knees"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -15923,11 +15603,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "arm_balance",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -15935,7 +15611,7 @@
         "props": [
           "Mat"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -16164,9 +15840,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "balance",
-          "inversion",
-          "rest"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -16184,7 +15858,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "inversion",
           "neck_extension",
           "pregnancy_caution"
@@ -16255,18 +15928,15 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "backbend",
-          "balance"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "Folded blanket under the knee"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -16275,7 +15945,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "wrist_load"
         ],
@@ -16345,18 +16014,15 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "squat",
-          "twist"
-        ],
-        "plane": "transverse",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "Blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -16542,8 +16208,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -16635,9 +16300,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -16703,10 +16366,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "twist",
-          "hip_opening",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -16789,8 +16449,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "balance",
-          "rest",
           "core"
         ],
         "plane": "multi",
@@ -16807,7 +16465,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution"
         ],
@@ -16879,9 +16536,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "lunge",
-          "backbend",
-          "twist",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -16974,10 +16629,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "twist",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17067,9 +16719,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "forward_fold",
-          "twist",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17161,9 +16811,7 @@
         "movementPatterns": [
           "forward_fold",
           "twist",
-          "side_bend",
-          "breathwork",
-          "rest"
+          "side_bend"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17259,9 +16907,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "twist",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17352,8 +16998,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "twist",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17441,9 +17086,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "twist",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17528,9 +17171,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "twist",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -17708,8 +17349,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "lunge",
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -17798,9 +17438,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -17892,14 +17530,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "twist",
-          "hip_opening",
-          "balance",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "arm_balance"
         ],
-        "plane": "transverse",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -17915,7 +17548,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "wrist_load"
@@ -17987,9 +17619,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "side_bend",
-          "breathwork",
-          "rest"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -18077,8 +17707,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -18165,8 +17794,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "side_bend",
-          "balance",
-          "rest"
+          "balance"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -18253,8 +17881,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -18439,8 +18066,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "balance",
-          "breathwork"
+          "balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -18527,13 +18153,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "backbend",
-          "balance",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -18561,7 +18183,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension",
           "pregnancy_caution",
@@ -18630,9 +18251,7 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "balance",
-          "arm_balance",
-          "breathwork"
+          "arm_balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -18654,7 +18273,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension",
           "pregnancy_caution",
@@ -18727,12 +18345,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "hip_opening",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "unilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -18913,8 +18528,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "arm_balance",
-          "breathwork",
           "core"
         ],
         "plane": "multi",
@@ -19005,8 +18618,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "inversion",
-          "breathwork"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -19100,8 +18712,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "squat",
-          "balance"
+          "squat"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -19119,7 +18730,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "unreviewed",
@@ -19189,10 +18799,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "squat",
-          "backbend",
-          "balance",
-          "breathwork"
+          "squat"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -19217,7 +18824,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -19378,19 +18984,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "forward_fold",
-          "breathwork",
-          "rest"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
         "props": [
           "forehead on a block"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -19477,9 +19079,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -19488,7 +19088,7 @@
           "Blocks",
           "Mat"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -19573,10 +19173,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "backbend",
-          "hip_opening",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "hip_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -19657,10 +19254,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -19668,7 +19262,7 @@
         "props": [
           "belt"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -19754,7 +19348,6 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "hip_opening",
-          "breathwork",
           "rest"
         ],
         "plane": "multi",
@@ -19847,7 +19440,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "breathwork",
           "rest"
         ],
         "plane": "multi",
@@ -20115,9 +19707,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "squat",
-          "backbend",
-          "twist",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -20209,8 +19799,7 @@
         "movementPatterns": [
           "forward_fold",
           "twist",
-          "side_bend",
-          "balance"
+          "side_bend"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -20233,7 +19822,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution"
         ],
@@ -20307,9 +19895,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "twist",
-          "balance",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -20334,7 +19920,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -20401,8 +19986,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "twist",
-          "breathwork"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -20588,10 +20172,7 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "hip_opening",
-          "balance",
-          "arm_balance",
-          "rest"
+          "arm_balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -20615,7 +20196,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "pregnancy_caution",
           "wrist_load"
@@ -20686,10 +20266,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -20698,7 +20275,7 @@
           "yoga strap",
           "folded blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -20788,8 +20365,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -20885,8 +20461,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "forward_fold",
-          "hip_opening",
-          "breathwork"
+          "hip_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -20974,15 +20549,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "twist"
-        ],
-        "plane": "transverse",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -21069,19 +20642,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "twist",
-          "hip_opening",
-          "breathwork"
-        ],
-        "plane": "transverse",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [
           "Mat"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -21168,9 +20737,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -21257,9 +20824,7 @@
         "bodyPosition": "inverted",
         "movementPatterns": [
           "forward_fold",
-          "inversion",
-          "arm_balance",
-          "rest"
+          "inversion"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -21444,14 +21009,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "balance",
-          "arm_balance",
-          "rest",
-          "core"
+          "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -21467,7 +21027,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "neck_extension",
           "pregnancy_caution"
@@ -21539,9 +21098,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "inversion",
-          "arm_balance",
-          "breathwork"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -21736,11 +21293,8 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "backbend",
-          "breathwork"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -21748,7 +21302,7 @@
           "Folded blanket under the hips",
           "Wall for back support"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -21826,10 +21380,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -21837,7 +21388,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -22005,9 +21556,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -22015,7 +21564,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -22100,8 +21649,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -22245,10 +21793,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -22342,8 +21887,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -22433,8 +21977,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -22534,8 +22077,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "forward_fold",
-          "hip_opening",
-          "breathwork"
+          "hip_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -22913,10 +22455,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -22925,7 +22464,7 @@
           "sturdy chair",
           "optional cushion"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -23083,11 +22622,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "twist",
-          "breathwork"
+          "forward_fold"
         ],
-        "plane": "transverse",
+        "plane": "sagittal",
         "symmetry": "unilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -23174,7 +22711,6 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
           "twist"
         ],
         "plane": "transverse",
@@ -23267,8 +22803,7 @@
       "classification": {
         "bodyPosition": "chair",
         "movementPatterns": [
-          "lunge",
-          "breathwork"
+          "lunge"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -23555,8 +23090,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -23638,11 +23172,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "balance",
           "arm_balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -23666,7 +23198,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -23828,13 +23359,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "squat",
-          "twist",
-          "balance",
-          "arm_balance",
-          "breathwork"
+          "arm_balance"
         ],
-        "plane": "transverse",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -23853,7 +23380,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "pregnancy_caution",
           "recent_surgery_caution",
           "wrist_load"
@@ -24013,7 +23539,6 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "arm_balance",
-          "breathwork",
           "core"
         ],
         "plane": "multi",
@@ -24105,8 +23630,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -24291,9 +23815,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -24387,8 +23909,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "shoulder_opening",
-          "rest"
+          "shoulder_opening"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -24478,8 +23999,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -24754,15 +24274,13 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -25125,10 +24643,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "inversion",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -25136,7 +24651,7 @@
         "props": [
           "wall"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -25151,7 +24666,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -25222,10 +24736,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -25234,7 +24745,7 @@
           "yoga strap",
           "wall"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -25254,7 +24765,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -25312,9 +24822,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "breathwork"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -25407,8 +24915,7 @@
         "bodyPosition": "standing",
         "movementPatterns": [
           "forward_fold",
-          "hip_opening",
-          "breathwork"
+          "hip_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -25504,10 +25011,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "balance",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -25516,7 +25020,7 @@
           "strap",
           "wall for balance"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -25531,7 +25035,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -25698,9 +25201,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -25708,7 +25209,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -25980,8 +25481,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "side_bend",
-          "breathwork"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -26068,8 +25568,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "unilateral",
@@ -26252,12 +25751,8 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "squat",
-          "twist",
-          "rest"
-        ],
-        "plane": "transverse",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -26265,7 +25760,7 @@
           "block",
           "chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -26339,9 +25834,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "balance",
-          "breathwork",
-          "rest"
+          "balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -26425,10 +25918,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "inversion",
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -26437,7 +25927,7 @@
           "strap",
           "folded blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -26452,7 +25942,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking",
           "neck_extension",
           "recent_surgery_caution"
@@ -26527,10 +26016,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -26538,7 +26024,7 @@
         "props": [
           "Strap"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -26624,9 +26110,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "twist",
-          "breathwork",
-          "rest"
+          "twist"
         ],
         "plane": "transverse",
         "symmetry": "bilateral",
@@ -26714,9 +26198,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -26725,7 +26207,7 @@
           "yoga strap",
           "wall"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -26802,9 +26284,7 @@
       },
       "classification": {
         "bodyPosition": "chair",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -26812,7 +26292,7 @@
         "props": [
           "sturdy chair"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -26889,13 +26369,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "backbend",
-          "inversion",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -26987,11 +26463,9 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "backbend",
-          "inversion",
-          "breathwork"
+          "inversion"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -27293,7 +26767,6 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "hip_opening",
-          "breathwork",
           "rest"
         ],
         "plane": "multi",
@@ -27382,12 +26855,8 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "backbend",
-          "breathwork",
-          "rest"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -27396,7 +26865,7 @@
           "folded blanket under the head",
           "block under the sit bones"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -27570,20 +27039,15 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "breathwork",
-          "rest"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
         "props": [
           "Folded blanket"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -27755,9 +27219,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -27765,7 +27227,7 @@
         "props": [
           "yoga strap"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -27841,14 +27303,9 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "backbend",
-          "twist",
-          "side_bend",
-          "balance",
-          "breathwork",
-          "rest"
+          "side_bend"
         ],
-        "plane": "transverse",
+        "plane": "frontal",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -27864,7 +27321,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking"
         ],
         "reviewStatus": "unreviewed",
@@ -27929,10 +27385,9 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "twist"
+          "forward_fold"
         ],
-        "plane": "transverse",
+        "plane": "sagittal",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
@@ -28023,10 +27478,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "arm_balance",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -28035,7 +27487,7 @@
           "block",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -28116,9 +27568,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -28127,7 +27577,7 @@
           "Mat",
           "Hand towel"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -28208,8 +27658,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "backbend"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -28298,9 +27747,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "balance",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -28318,9 +27765,7 @@
         "stabilizers": [],
         "confidence": "none",
         "evidenceRefs": [],
-        "safetyFlags": [
-          "balance_risk"
-        ],
+        "safetyFlags": [],
         "reviewStatus": "unreviewed",
         "unmappedSourceLabels": []
       },
@@ -28386,9 +27831,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "hip_opening",
-          "balance",
-          "rest"
+          "balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -28480,9 +27923,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -28713,9 +28154,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -28798,9 +28237,7 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -28808,7 +28245,7 @@
         "props": [
           "block under bottom hand"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -28946,10 +28383,7 @@
       "classification": {
         "bodyPosition": "inverted",
         "movementPatterns": [
-          "inversion",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -29048,8 +28482,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "hip_opening",
-          "balance",
-          "breathwork"
+          "balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -29235,13 +28668,8 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "squat",
-          "backbend",
-          "balance",
-          "rest"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -29249,7 +28677,7 @@
           "rolled blanket under the heels",
           "wall or chair nearby for balance"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [],
@@ -29258,7 +28686,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "knee_tracking",
           "recent_surgery_caution"
         ],
@@ -29418,16 +28845,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -29593,17 +29017,15 @@
       },
       "classification": {
         "bodyPosition": "standing",
-        "movementPatterns": [
-          "backbend"
-        ],
-        "plane": "sagittal",
+        "movementPatterns": [],
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
         "props": [
           "Wall"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -30238,8 +29660,7 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
-          "rest"
+          "backbend"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -30329,8 +29750,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "side_bend",
-          "rest"
+          "side_bend"
         ],
         "plane": "frontal",
         "symmetry": "bilateral",
@@ -30421,9 +29841,7 @@
         "bodyPosition": "inverted",
         "movementPatterns": [
           "forward_fold",
-          "inversion",
-          "breathwork",
-          "rest"
+          "inversion"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -30512,8 +29930,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "backbend",
-          "inversion",
-          "rest"
+          "inversion"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -30604,13 +30021,9 @@
       "classification": {
         "bodyPosition": "arm_balance",
         "movementPatterns": [
-          "twist",
-          "balance",
-          "arm_balance",
-          "breathwork",
-          "rest"
+          "arm_balance"
         ],
-        "plane": "transverse",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -30626,7 +30039,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "pregnancy_caution",
           "recent_surgery_caution",
           "wrist_load"
@@ -30702,9 +30114,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "backbend",
-          "balance",
-          "inversion",
-          "rest"
+          "inversion"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -30722,7 +30132,6 @@
         "confidence": "none",
         "evidenceRefs": [],
         "safetyFlags": [
-          "balance_risk",
           "inversion",
           "knee_tracking",
           "neck_extension",
@@ -30790,9 +30199,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "balance",
-          "breathwork",
-          "rest"
+          "balance"
         ],
         "plane": "multi",
         "symmetry": "bilateral",
@@ -30955,8 +30362,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "lunge",
-          "backbend"
+          "lunge"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -31097,11 +30503,9 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "lunge",
-          "balance",
-          "breathwork"
+          "balance"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "vigorous",
         "load": "bodyweight",
@@ -31188,11 +30592,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "inversion",
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
@@ -31201,7 +30601,7 @@
           "bolster under hips",
           "wall"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -31214,7 +30614,6 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [
-          "inversion",
           "knee_tracking"
         ],
         "reviewStatus": "provisional",
@@ -31288,8 +30687,7 @@
         "bodyPosition": "floor",
         "movementPatterns": [
           "backbend",
-          "shoulder_opening",
-          "breathwork"
+          "shoulder_opening"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -31386,9 +30784,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "breathwork",
-          "rest"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -31572,10 +30968,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "backbend",
-          "arm_balance",
-          "breathwork"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -31669,8 +31062,7 @@
       "classification": {
         "bodyPosition": "standing",
         "movementPatterns": [
-          "forward_fold",
-          "arm_balance"
+          "forward_fold"
         ],
         "plane": "sagittal",
         "symmetry": "bilateral",
@@ -31953,9 +31345,7 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
@@ -31964,7 +31354,7 @@
           "Folded blanket",
           "Yoga blocks"
         ],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [
@@ -32051,12 +31441,10 @@
       "classification": {
         "bodyPosition": "floor",
         "movementPatterns": [
-          "backbend",
           "arm_balance",
-          "breathwork",
           "core"
         ],
-        "plane": "sagittal",
+        "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "moderate",
         "load": "bodyweight",
@@ -32142,16 +31530,13 @@
       },
       "classification": {
         "bodyPosition": "floor",
-        "movementPatterns": [
-          "breathwork",
-          "rest"
-        ],
+        "movementPatterns": [],
         "plane": "multi",
         "symmetry": "bilateral",
         "intensity": "gentle",
         "load": "bodyweight",
         "props": [],
-        "status": "provisional"
+        "status": "pending"
       },
       "annotation": {
         "directMuscles": [

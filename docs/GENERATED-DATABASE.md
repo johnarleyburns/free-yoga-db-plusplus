@@ -83,7 +83,8 @@ artifact against
 ## What is provisional
 
 - **OYP movement classification** is keyword-derived. Records with no match are
-  `classification.status: "pending"`.
+  `classification.status: "pending"`. The current preview has 78 pending
+  records; classification coverage and review are release work.
 - **OYP muscle annotations** are low-confidence mappings of free-text labels.
   They are not EMG evidence. Unmapped labels are retained in
   `annotation.unmappedSourceLabels`.

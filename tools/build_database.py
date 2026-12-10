@@ -59,6 +59,8 @@ PATTERN_RULES = [
         "fold forward", "intense stretch", "seated forward", "standing forward",
         "wide-legged forward", "head to knee", "janu", "kurmasana", "tortoise",
         "child", "balasana", "west stretch", "pada hastasana",
+        "downward-facing dog", "downward facing dog", "downward dog",
+        "adho mukha shvanasana", "adho mukha svanasana",
     ]),
     ("backbend", [
         "backbend", "wheel", "cobra", "bhujangasana", "bow", "dhanurasana",
@@ -69,7 +71,7 @@ PATTERN_RULES = [
     ("twist", ["twist", "matsyendrasana", "parivritta", "revolved", "bharadvaja"]),
     ("side_bend", ["side bend", "parighasana", "chandrasana", "gate pose"]),
     ("balance", [
-        "balance", "tree", "vrksasana", "eagle", "garudasana", "warrior iii",
+        "balancing", "tree", "vrksasana", "eagle", "garudasana", "warrior iii",
         "virabhadrasana c", "toe stand", "utthita hasta padangusthasana",
         "dancer", "natarajasana", "one-legged",
     ]),
@@ -96,8 +98,11 @@ PATTERN_RULES = [
         "ashwa sanchalanasana",
     ]),
     ("squat", ["chair pose", "utkatasana", "squat", "malasana", "garland"]),
-    ("breathwork", ["pranayama", "breath", "kapalabhati", "bhramari", "ujjayi"]),
-    ("rest", ["savasana", "corpse", "rest", "reclining"]),
+    ("breathwork", [
+        "pranayama", "kapalabhati", "bhramari", "ujjayi", "alternate nostril",
+        "three-part breath", "box breathing",
+    ]),
+    ("rest", ["savasana", "corpse", "reclining", "restorative"]),
     ("core", ["boat", "navasana", "plank", "chaturanga", "side plank"]),
     ("transition", ["transition", "jump", "vinyasa"]),
 ]
@@ -107,12 +112,32 @@ def load(path: Path):
     return json.loads(path.read_text())
 
 
+def _keyword_match(needle: str, text: str) -> bool:
+    """Match a keyword/phrase without matching inside a longer word."""
+    pattern = r"(?<![a-z0-9])" + re.escape(needle) + r"(?![a-z0-9])"
+    return re.search(pattern, text) is not None
+
+
 def classify_patterns(pose: dict) -> list[str]:
-    text = " ".join(
-        str(pose.get(k, ""))
-        for k in ("name", "sanskrit", "description", "goodFor", "category")
+    # Prefer the stable name/Sanskrit/category fields. Description text is only
+    # used for multi-word phrases, so "crown" cannot match "crow" and
+    # "arms rest" cannot match the rest-pose pattern.
+    strong_text = " ".join(
+        str(pose.get(k, "")) for k in ("name", "sanskrit", "category")
     ).lower()
-    patterns = [name for name, needles in PATTERN_RULES if any(n in text for n in needles)]
+    strong_text += " " + " ".join(str(value) for value in pose.get("altNames", []))
+    detail_text = " ".join(
+        str(pose.get(k, "")) for k in ("description", "goodFor")
+    ).lower()
+    patterns = [
+        name
+        for name, needles in PATTERN_RULES
+        if any(
+            _keyword_match(needle, strong_text)
+            or (" " in needle and _keyword_match(needle, detail_text))
+            for needle in needles
+        )
+    ]
     if pose.get("category") == "arm-balance" and "arm_balance" not in patterns:
         patterns.append("arm_balance")
     if pose.get("category") == "inversion" and "inversion" not in patterns:

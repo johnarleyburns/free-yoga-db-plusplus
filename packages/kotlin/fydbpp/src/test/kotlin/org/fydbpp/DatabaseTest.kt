@@ -1,5 +1,7 @@
 package org.fydbpp
 
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.buildJsonArray
 import kotlinx.serialization.json.buildJsonObject
@@ -204,6 +206,54 @@ class DatabaseTest {
         wrongRoutines["sunrise-salute"] = JsonObject(wrongSunrise)
         wrong["routines"] = JsonObject(wrongRoutines)
         assertTrue(Database.fromJson(JsonObject(wrong).toString()).validate().any { "step total" in it })
+    }
+
+    @Test
+    fun matchesCrossLanguageParityFixture() {
+        val fixturePath = Path.of("../../../fixtures/parity.json").toAbsolutePath().normalize()
+        assertTrue(Files.isRegularFile(fixturePath), "missing parity fixture at $fixturePath")
+        val fixture = Json.parseToJsonElement(Files.readString(fixturePath)) as JsonObject
+        val counts = fixture.objectAt("counts")
+        assertEquals(db.poses.size, counts.intAt("poses"))
+        assertEquals(db.routines.size, counts.intAt("routines"))
+        assertEquals(db.flows.size, counts.intAt("flows"))
+
+        for ((poseId, element) in fixture.objectAt("poses")) {
+            val expected = element as JsonObject
+            val pose = db.pose(poseId)
+            val preferred = expected.objectAt("preferred")
+            for ((locale, name) in preferred) {
+                assertEquals((name as kotlinx.serialization.json.JsonPrimitive).content, pose.preferredName(locale))
+            }
+            assertEquals(expected.stringsAt("movementPatterns"), pose.movementPatterns)
+            assertEquals(expected.stringsAt("directMuscles"), pose.directMuscles)
+        }
+
+        for ((routineId, element) in fixture.objectAt("routines")) {
+            val expected = element as JsonObject
+            val routine = db.routine(routineId)
+            assertEquals(expected.intAt("minutes"), routine.minutes)
+            assertEquals(expected.intAt("totalSec"), routine.totalSec)
+            val expanded = routine.expand(db)
+            assertEquals(expected.intAt("expandedSteps"), expanded.size)
+            assertEquals(expected.intAt("expandedSec"), expanded.sumOf { it.holdSec })
+            assertEquals(expected.intAt("scaledSteps"), expanded.count { it.scaled })
+            val titles = expected.objectAt("title")
+            for ((locale, title) in titles) {
+                assertEquals((title as kotlinx.serialization.json.JsonPrimitive).content, routine.localizedTitle(locale))
+            }
+        }
+
+        for ((locale, element) in fixture.objectAt("localeChains")) {
+            assertEquals((element as JsonArray).stringValues(), Locales.candidates(locale))
+        }
+
+        for ((referenceId, element) in fixture.objectAt("evidence")) {
+            val expected = element as JsonObject
+            val reference = db.evidence(referenceId)
+            assertEquals(expected.intAt("year"), reference.intAt("year"))
+            assertEquals(expected.stringAt("type"), reference.stringAt("type"))
+        }
     }
 
     @Test

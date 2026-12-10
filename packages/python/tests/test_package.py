@@ -18,6 +18,7 @@ from fydbpp.database import default_database_path
 
 ROOT = Path(__file__).resolve().parents[3]
 PREVIEW = ROOT / "generated/free-yoga-db-plusplus.preview.json"
+PARITY = ROOT / "fixtures/parity.json"
 
 
 class DatabaseTests(unittest.TestCase):
@@ -169,6 +170,34 @@ class DatabaseTests(unittest.TestCase):
         broken = Database.from_dict(document)
         errors = broken.validate()
         self.assertTrue(any("minutes" in error and "step total" in error for error in errors))
+
+    def test_cross_language_parity_fixture(self) -> None:
+        fixture = json.loads(PARITY.read_text())
+        self.assertEqual(fixture["counts"]["poses"], len(self.db.poses))
+        self.assertEqual(fixture["counts"]["routines"], len(self.db.routines))
+        self.assertEqual(fixture["counts"]["flows"], len(self.db.flows))
+        for pose_id, expected in fixture["poses"].items():
+            pose = self.db.pose(pose_id)
+            for locale, name in expected["preferred"].items():
+                self.assertEqual(pose.preferred_name(locale), name)
+            self.assertEqual(pose.movement_patterns, expected["movementPatterns"])
+            self.assertEqual(pose.direct_muscles, expected["directMuscles"])
+        for routine_id, expected in fixture["routines"].items():
+            routine = self.db.routine(routine_id)
+            self.assertEqual(routine.minutes, expected["minutes"])
+            self.assertEqual(routine.total_sec, expected["totalSec"])
+            expanded = routine.expand(self.db)
+            self.assertEqual(len(expanded), expected["expandedSteps"])
+            self.assertEqual(sum(step.hold_sec for step in expanded), expected["expandedSec"])
+            self.assertEqual(sum(1 for step in expanded if step.scaled), expected["scaledSteps"])
+            for locale, title in expected["title"].items():
+                self.assertEqual(routine.localized_title(locale), title)
+        for locale, chain in fixture["localeChains"].items():
+            self.assertEqual(locale_candidates(locale), chain)
+        for reference_id, expected in fixture["evidence"].items():
+            reference = self.db.evidence(reference_id)
+            self.assertEqual(reference["year"], expected["year"])
+            self.assertEqual(reference["type"], expected["type"])
 
     def test_default_path_env(self) -> None:
         import os

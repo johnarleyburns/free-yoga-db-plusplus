@@ -13,6 +13,12 @@ final class DatabaseTests: XCTestCase {
             .appendingPathComponent("generated/free-yoga-db-plusplus.preview.json")
     }
 
+    private static var parityURL: URL {
+        previewURL.deletingLastPathComponent()
+            .deletingLastPathComponent()
+            .appendingPathComponent("fixtures/parity.json")
+    }
+
     private var db: Database!
 
     override func setUpWithError() throws {
@@ -156,6 +162,50 @@ final class DatabaseTests: XCTestCase {
         wrongRoutines["sunrise-salute"] = wrongSunrise
         wrong["routines"] = wrongRoutines
         XCTAssertTrue(try Database(document: wrong).validate().contains { $0.contains("step total") })
+    }
+
+    func testMatchesCrossLanguageParityFixture() throws {
+        let data = try Data(contentsOf: Self.parityURL)
+        let fixture = try JSONSerialization.jsonObject(with: data) as! [String: Any]
+        let counts = fixture.object("counts")
+        XCTAssertEqual(counts.int("poses"), db.poses.count)
+        XCTAssertEqual(counts.int("routines"), db.routines.count)
+        XCTAssertEqual(counts.int("flows"), db.flows.count)
+
+        for (poseId, value) in fixture.object("poses") {
+            let expected = value as! [String: Any]
+            let pose = try db.pose(poseId)
+            for (locale, name) in expected.object("preferred") {
+                XCTAssertEqual(pose.preferredName(locale: locale), name as? String, poseId)
+            }
+            XCTAssertEqual(pose.movementPatterns, expected.strings("movementPatterns"), poseId)
+            XCTAssertEqual(pose.directMuscles, expected.strings("directMuscles"), poseId)
+        }
+
+        for (routineId, value) in fixture.object("routines") {
+            let expected = value as! [String: Any]
+            let routine = try db.routine(routineId)
+            XCTAssertEqual(routine.minutes, expected.int("minutes"), routineId)
+            XCTAssertEqual(routine.totalSec, expected.int("totalSec"), routineId)
+            let expanded = try routine.expand(in: db)
+            XCTAssertEqual(expanded.count, expected.int("expandedSteps"), routineId)
+            XCTAssertEqual(expanded.reduce(0) { $0 + $1.holdSec }, expected.int("expandedSec"), routineId)
+            XCTAssertEqual(expanded.filter { $0.scaled }.count, expected.int("scaledSteps"), routineId)
+            for (locale, title) in expected.object("title") {
+                XCTAssertEqual(routine.localizedTitle(locale: locale), title as? String, routineId)
+            }
+        }
+
+        for (locale, chain) in fixture.object("localeChains") {
+            XCTAssertEqual(LocaleSupport.candidates(locale), chain as? [String], locale)
+        }
+
+        for (referenceId, value) in fixture.object("evidence") {
+            let expected = value as! [String: Any]
+            let reference = try db.evidence(referenceId)
+            XCTAssertEqual(reference.int("year"), expected.int("year"), referenceId)
+            XCTAssertEqual(reference.string("type"), expected.string("type"), referenceId)
+        }
     }
 
     func testRejectsUnknownIds() throws {
