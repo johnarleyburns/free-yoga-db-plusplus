@@ -7,8 +7,8 @@ Status: **planning, content authoring, preview build, and first package**. The
 repository contains the design plan, the 49 authored pose records, all eight
 routine records, the pinned Open Yoga Poses snapshot, validation tooling, a
 generated preview database, and the Python, TypeScript/JavaScript, Kotlin/JVM,
-and R reference packages. The release database, translations, media, and the
-Swift package are still pending.
+Swift, and R reference packages. The release database, translations, and media
+are still pending.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,
@@ -69,7 +69,7 @@ The first-class packages are:
 | Language | Role | Status |
 |---|---|---|
 | Python | Reference implementation, CLI, research | **Implemented:** [`packages/python`](packages/python) |
-| Swift | Cladiron and Apple platforms | Planned |
+| Swift | Cladiron and Apple platforms | **Implemented:** [`packages/swift/FreeYogaDBPlusPlus`](packages/swift/FreeYogaDBPlusPlus) |
 | Kotlin/JVM | Android and JVM | **Implemented:** [`packages/kotlin/fydbpp`](packages/kotlin/fydbpp) |
 | TypeScript / JavaScript | Web, Node/Deno/Bun, browser demos | **Implemented:** [`packages/typescript`](packages/typescript) |
 | R | Biostatistics and research | **Implemented:** [`packages/r/fydbpp`](packages/r/fydbpp) |

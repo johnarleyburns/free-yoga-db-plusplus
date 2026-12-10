@@ -9,6 +9,7 @@ dist/
 .pytest_cache/
 .gradle/
 .kotlin/
+.build/
 media/full/
 media/thumbs/
 generated/*

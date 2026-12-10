@@ -843,9 +843,8 @@ it from fydb++.
 
 ### M4 — packages and Cladiron
 
-- Python, Swift, Kotlin, TypeScript/JavaScript, and R packages. **Python
-  reference package/CLI, TypeScript/JavaScript core, Kotlin/JVM package, and R
-  package added 2026-12-10.**
+- Python, Swift, Kotlin, TypeScript/JavaScript, and R packages. **All five
+  reference packages added 2026-12-10.**
 - CSV and SQLite exports. **Python exporter added.**
 - 15-locale fallback APIs in every package.
 - Pinned release + checksums.

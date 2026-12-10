@@ -1,5 +1,7 @@
 .PHONY: build validate test
 
+SWIFT ?= $(shell command -v swift 2>/dev/null || { test -x "$$HOME/.local/share/swiftly/bin/swift" && echo "$$HOME/.local/share/swiftly/bin/swift"; })
+
 build:
 	python3 tools/build_authored_content.py
 	python3 tools/build_routines.py
@@ -18,4 +20,9 @@ test:
 		cd packages/r/fydbpp && Rscript -e 'testthat::test_local()'; \
 	else \
 		echo "Rscript not installed; skipping R tests"; \
+	fi
+	@if [ -n "$(SWIFT)" ]; then \
+		cd packages/swift/FreeYogaDBPlusPlus && "$(SWIFT)" test; \
+	else \
+		echo "swift not installed; skipping Swift tests"; \
 	fi
