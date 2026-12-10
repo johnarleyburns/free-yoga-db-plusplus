@@ -1,0 +1,102 @@
+# Licensing
+
+Free Yoga DB++ is **not** a single-license repository. Code is MIT; content
+keeps the license of its source.
+
+## 1. License map
+
+| Path / layer | License | Notes |
+|---|---|---|
+| `tools/`, `packages/`, `schemas/` | **MIT** | Code and schema tooling |
+| Original fydb++ annotations, evidence notes, movement taxonomy | **CC BY 4.0** | Authored by fydb++ contributors |
+| Content copied/adapted from Open Yoga Poses | **CC BY-SA 4.0** | Share-alike; attribution required |
+| Wikimedia Commons media | per-file CC/PD | Recorded in `media-manifest.json` |
+| Yoga For All media | **CC BY 4.0** | Only its 10 asanas |
+| Generated database containing OYP-derived content | **CC BY-SA 4.0** | The database as a whole |
+
+## 2. Why the database cannot be MIT-only
+
+Open Yoga Poses publishes its pose catalog and teaching fields under
+CC BY-SA 4.0. If fydb++ copies or adapts those fields, the adapted content must
+remain CC BY-SA 4.0.
+
+That means:
+
+- the code can be MIT;
+- original annotations can be CC BY 4.0;
+- the generated database is CC BY-SA 4.0 because it contains OYP-derived
+  content;
+- downstream users must attribute OYP and fydb++, link the license, and share
+  changes to the CC BY-SA content.
+
+If a permissive database is a hard requirement, do **not** copy OYP catalog
+fields. Run a clean-room rewrite (Track B): use OYP only as a reference and
+author new names, descriptions, cues, and classifications.
+
+## 3. Required attribution
+
+### Open Yoga Poses
+
+> Pose catalog and teaching metadata adapted from Open Yoga Poses
+> (https://github.com/syntithenai/open-yoga-poses), CC BY-SA 4.0. Changes:
+> normalized anatomy, movement classification, evidence annotations, 2D media,
+> and routine metadata added by Free Yoga DB++ contributors.
+
+### Wikimedia Commons
+
+Per file:
+
+> “<File name>” by <author>, <license>, via Wikimedia Commons. Source:
+> <file page URL>. Changes: cropped/resized.
+
+### Yoga For All
+
+> Image from “Yoga for all: A Comprehensive Collection of Yoga Images and
+> Videos dataset” (Suryawanshi et al., 2023), CC BY 4.0. Source:
+> https://data.mendeley.com/datasets/jc4mmnvcdk/1.
+
+## 4. Allowed and rejected licenses
+
+Allowed media:
+
+- Public domain
+- CC0 1.0
+- CC BY 2.0, 2.5, 3.0, 4.0
+- CC BY-SA 2.0, 2.5, 3.0, 4.0
+
+Rejected:
+
+- CC BY-NC
+- CC BY-ND
+- GFDL-only
+- fair use
+- no license / unclear license
+- copyrighted book scans
+- watermarked or logo-bearing images
+
+## 5. Per-file metadata
+
+Every content record and media file must carry:
+
+- `license`
+- `licenseUrl` where applicable
+- `sourceRefs`
+- `attributionText`
+- `changes` (for adapted content)
+- `sha256` (media)
+
+Use `REUSE.toml` and `LICENSES/` for repository-level defaults. The JSON
+database repeats the license metadata so consumers do not have to parse the
+repository.
+
+## 6. Legal review
+
+Before shipping:
+
+- confirm CC BY-SA 4.0 compatibility with the app’s GPLv3-or-later terms and
+  App Store exception;
+- confirm whether the generated database is a derivative/adaptation;
+- confirm model-release/publicity rights for Wikimedia and Yoga For All photos;
+- confirm trademark treatment for Hot 26 and any style names.
+
+This document is not legal advice.
