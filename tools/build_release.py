@@ -128,6 +128,7 @@ Status: **{version['releaseStatus']}**. This is not a v0.1 release.
 - `VERSION.json` — version, commit, counts, and locales
 - `REVIEWS.json` — owner attestations for legal, translation, safety, and media
 - `ATTRIBUTION.json` — source, evidence, and media attribution
+- `media/` — bundled 800 px thumbnails referenced by the database
 - `LICENSES/` — MIT, CC BY 4.0, CC BY-SA 4.0, and CC0 texts
 - `SHA256SUMS` — checksums for every other file
 
@@ -202,6 +203,14 @@ def main() -> None:
     (output / "free-yoga-db-plusplus.json").write_text(json.dumps(database, indent=2, ensure_ascii=False) + "\n")
     shutil.copy2(SCHEMA, output / "free-yoga-db-plusplus.schema.json")
     shutil.copy2(ROOT / "REVIEWS.json", output / "REVIEWS.json")
+    for entry in database.get("media", {}).values():
+        relative = entry.get("file")
+        if not relative:
+            continue
+        source_file = ROOT / "media" / relative
+        target_file = output / "media" / relative
+        target_file.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source_file, target_file)
     (output / "ATTRIBUTION.json").write_text(
         json.dumps(attribution(database), indent=2, ensure_ascii=False) + "\n"
     )

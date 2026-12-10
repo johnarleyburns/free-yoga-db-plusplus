@@ -14,6 +14,7 @@ The preview merges:
 - 3 composite flows
 - 8 full-length routines
 - 23 evidence references
+- 340 approved media records with bundled 800 px thumbnails
 - the 15-locale manifest
 - complete translation catalogs: 4,760 pose names, 4,760 instruction sets,
   and 112 localized routine title/summary sets plus the English source
@@ -25,6 +26,7 @@ poses: 340 (291 OYP + 49 authored)
 routines: 8
 flows: 3
 evidence references: 23
+media records: 340
 locales: 15
 translation entries: 4,760 names, 4,760 instruction sets, 112 localized routine sets + 8 English
 ```
@@ -89,8 +91,10 @@ artifact against
 - **OYP muscle annotations** are low-confidence mappings of free-text labels.
   They are not EMG evidence. Unmapped labels are retained in
   `annotation.unmappedSourceLabels`.
-- **Media** is empty; every record is `no-media`. The media review gate is
-  complete, but no assets are approved yet.
+- **Media** covers all 340 poses: 93 direct Wikimedia Commons matches, 200
+  renders of the pinned Open Yoga Poses 3D data, and 47 labeled representative
+  images for authored variants. Commons photos without a separate model release
+  are flagged `modelReleaseStatus: unknown` and are not cleared for marketing.
 - **Translations** cover all 15 locales. Pose names, routine titles/summaries,
   and instructions are populated and marked reviewed by owner attestation.
   Safety/caution text remains source-English fallback unless separately
@@ -112,6 +116,7 @@ This runs `build` and `validate`, then writes a checksummed directory under
 - `VERSION.json` (schema version, status, git commit, counts, locales)
 - `REVIEWS.json` (owner attestations for legal, translation, safety, and media)
 - `ATTRIBUTION.json` (source, evidence, and media attribution)
+- `media/` (bundled 800 px thumbnails referenced by the database)
 - `LICENSES/` (MIT, CC BY 4.0, CC BY-SA 4.0, CC0)
 - `README.md` and `SHA256SUMS`
 

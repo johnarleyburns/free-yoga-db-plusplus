@@ -27,6 +27,7 @@ USER_AGENT = (
     "media review tool)"
 )
 LICENSE_URLS = {
+    "Public domain": "https://creativecommons.org/publicdomain/mark/1.0/",
     "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
     "CC-BY-2.0": "https://creativecommons.org/licenses/by/2.0/",
     "CC-BY-2.5": "https://creativecommons.org/licenses/by/2.5/",

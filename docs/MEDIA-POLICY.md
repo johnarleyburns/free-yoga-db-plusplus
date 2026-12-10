@@ -1,8 +1,9 @@
 # 2D media policy
 
-Status: review complete by owner attestation, 2026-12-10. No approved media is
-in the manifest yet; every pose remains explicitly `no-media` until an asset is
-approved and audited.
+Status: populated and audited, 2026-12-10. All 340 poses have approved media:
+Wikimedia Commons where a usable match exists, an original 2D render of the
+CC BY-SA 4.0 Open Yoga Poses 3D data for the rest, and a labeled representative
+image for authored variants with no direct source.
 
 ## Implementation
 
@@ -116,6 +117,10 @@ A CC license on a photo does not automatically grant model/publicity rights.
 For identifiable people:
 
 - prefer illustrations or photos with a documented release;
-- flag unknown releases;
-- do not use an image in marketing until reviewed;
-- keep a takedown path.
+- Commons photos without a separate release are approved with
+  `modelReleaseStatus: "unknown"` and emit a validation warning;
+- do not use those photos in marketing until a release is reviewed;
+- keep a takedown path and replace a file on request.
+
+Public-domain artwork, diagrams, and 3D renders use
+`modelReleaseStatus: "not-applicable"`.

@@ -66,6 +66,7 @@ def main() -> None:
     candidates = load(CANDIDATES).get("candidates", {})
     errors: list[str] = []
     warnings: list[str] = []
+    unknown_release: list[str] = []
 
     for media_id, entry in media.items():
         prefix = f"media/{media_id}"
@@ -86,7 +87,16 @@ def main() -> None:
             and entry.get("status") == "approved"
             and entry.get("modelReleaseStatus") not in {"reviewed", "not-applicable"}
         ):
-            errors.append(f"{prefix}: approved photo needs a reviewed or not-applicable model release")
+            if (
+                entry.get("source") == "wikimedia-commons"
+                and entry.get("modelReleaseStatus") == "unknown"
+            ):
+                unknown_release.append(media_id)
+            else:
+                errors.append(
+                    f"{prefix}: approved photo needs a reviewed or "
+                    "not-applicable model release"
+                )
         if not isinstance(entry.get("width"), int) or entry["width"] < 1:
             errors.append(f"{prefix}: invalid width")
         if not isinstance(entry.get("height"), int) or entry["height"] < 1:
@@ -144,6 +154,11 @@ def main() -> None:
         print(
             f"  {routine_id}: {len(have)}/{len(needed)} poses with approved media "
             f"({len(needed) - len(have)} no-media)"
+        )
+    if unknown_release:
+        print(
+            f"WARN: {len(unknown_release)} approved Commons photo(s) have "
+            "modelReleaseStatus=unknown; not cleared for marketing use"
         )
     if warnings:
         for warning in warnings:

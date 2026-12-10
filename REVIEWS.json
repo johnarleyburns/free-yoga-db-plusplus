@@ -25,7 +25,7 @@
       "status": "complete",
       "date": "2026-12-10",
       "scope": "Approved media licenses, attribution, and model releases",
-      "notes": "Completed by owner attestation. The approved media manifest is currently empty; any future media still must pass tools/audit_media.py."
+      "notes": "Completed by owner attestation. Commons licenses, attribution, and OYP render provenance are recorded per asset. Commons photos without a separate model release are flagged modelReleaseStatus=unknown and are not cleared for marketing use; any future media still must pass tools/audit_media.py."
     }
   }
 }

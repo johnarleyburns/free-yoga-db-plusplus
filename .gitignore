@@ -12,7 +12,6 @@ translations/.mt-cache.json
 .kotlin/
 .build/
 media/full/
-media/thumbs/
 generated/*
 !generated/free-yoga-db-plusplus.preview.json
 reports/

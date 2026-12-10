@@ -7,8 +7,12 @@ This directory holds the 2D media manifest and review queue.
 - `candidates.json` — review queue. Candidates are **not** bundled and must not
   be treated as approved.
 
-Media starts empty by design. Every pose is `no-media` until a source is
-reviewed. See [docs/MEDIA-POLICY.md](../docs/MEDIA-POLICY.md).
+Approved 800 px thumbnails live under `media/thumbs/` and are committed so a
+clean CI run can audit them. Full-resolution files stay under `media/full/` and
+are gitignored. Poses without a suitable Commons image use an original 2D render
+of the Open Yoga Poses 3D data; authored variants with no direct source use a
+labeled representative image. See
+[docs/MEDIA-POLICY.md](../docs/MEDIA-POLICY.md).
 
 ## Add media
 
@@ -16,11 +20,14 @@ reviewed. See [docs/MEDIA-POLICY.md](../docs/MEDIA-POLICY.md).
    of its 10 asanas, an original illustration, or an Open Yoga Poses render.
 2. Record the file page, source URL, author, license, license URL, attribution,
    dimensions, MIME type, and alt text.
-3. Download the approved image, compute SHA-256, and store the file under
-   `media/full/`; thumbnails go under `media/thumbs/`. Both are gitignored.
+3. Download the approved image, resize to an 800 px thumbnail, compute
+   SHA-256, and commit it under `media/thumbs/`. Full-resolution files stay
+   under the gitignored `media/full/`.
 4. Set `reviewStatus: "approved"` and `status: "approved"` in
    `manifest.json`. Photos of identifiable people need
-   `modelReleaseStatus: "reviewed"` or a documented `not-applicable`.
+   `modelReleaseStatus: "reviewed"` or a documented `not-applicable`; a
+   license-cleared Commons photo without a separate release uses `unknown` and
+   is excluded from marketing use.
 5. Run:
 
 ```sh
@@ -29,8 +36,9 @@ python3 tools/audit_media.py
 ```
 
 The audit rejects NC/ND/GFDL-only licenses, missing attribution, missing
-hashes, unknown model releases on approved photos, and broken pose references.
-It also prints routine media coverage.
+hashes, and broken pose references. Approved Commons photos with an unknown
+model release produce a warning rather than a hard failure. It also prints
+routine media coverage.
 
 ## Candidate queue
 

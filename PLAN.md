@@ -841,10 +841,11 @@ it from fydb++.
 
 - Wikimedia import tool and license audit. **Manifest, candidate importer,
   audit, and coverage report added 2026-12-10.**
-- Media coverage report for the 8 routines. **Audit prints coverage.**
+- Media coverage report for the 8 routines. **Audit prints coverage; all 340
+  poses and 100% of routine steps are covered.**
 - Yoga For All fallback for its 10 poses.
-- Original illustration queue for gaps. **Candidate queue added; no approved
-  media yet.**
+- Original illustration queue for gaps. **Commons matches, 2D OYP renders, and
+  labeled representative variants approved 2026-12-10.**
 
 ### M4 — packages and Cladiron
 
@@ -858,7 +859,8 @@ it from fydb++.
 
 ### M5 — v1.0
 
-- Full media coverage or explicit no-media states.
+- Full media coverage or explicit no-media states. **All 340 poses covered;
+  123 Commons photos flagged with unknown model release.**
 - Full localization catalogs for the 15 locales. **Done; safety text remains
   English fallback by policy.**
 - Release notes and public announcement.

@@ -27,7 +27,7 @@ records, the composite flows, and the pinned Open Yoga Poses snapshot.
 - `side` is `none`, `right`, or `left`.
 - A variation record adds `variantOf` and `variantNote`; the base record remains
   the canonical shape.
-- `media.status` is `no-media` until an approved 2D asset exists.
+- Source authored records keep the `no-media` placeholder; the generated database attaches the approved asset from `media/manifest.json`.
 - Authored records are `license: CC-BY-4.0`. The combined database is
   `CC-BY-SA-4.0` because it contains Open Yoga Poses-derived content.
 - Localized names and instructions are keyed by BCP-47 locale; see

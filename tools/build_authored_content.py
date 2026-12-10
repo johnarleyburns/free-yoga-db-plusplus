@@ -304,7 +304,8 @@ def authored_doc(poses: list[dict]) -> str:
             f"- **Variant of:** {p.get('variantOf', '—')}",
             f"- **Description:** {src['description']}",
             f"- **Cues:** {'; '.join(src['alignmentCues'])}",
-            f"- **Media:** {p['media']['status']} — {p['media']['note']}",
+            "- **Media:** attached at build time from `media/manifest.json` "
+            "(Wikimedia photo, Open Yoga Poses render, or labeled representative image).",
             "",
         ]
 
@@ -328,8 +329,8 @@ def authored_doc(poses: list[dict]) -> str:
         "",
         "- Authored cues and classifications are `reviewStatus: reviewed` by "
         "owner attestation (2026-12-10); see `REVIEWS.json`.",
-        "- All records are `media.status: no-media`; Wikimedia/original "
-        "illustration sourcing is M3.",
+        "- Media is attached at build time from `media/manifest.json`; the "
+        "generated database records the approved asset and any representative flag.",
         "- Muscle annotations are low-confidence, non-EMG estimates and carry no "
         "evidence citations.",
         "- Traditional pose shapes are not claimed as fydb++ inventions; the "
@@ -469,7 +470,7 @@ records, the composite flows, and the pinned Open Yoga Poses snapshot.
 - `side` is `none`, `right`, or `left`.
 - A variation record adds `variantOf` and `variantNote`; the base record remains
   the canonical shape.
-- `media.status` is `no-media` until an approved 2D asset exists.
+- Source authored records keep the `no-media` placeholder; the generated database attaches the approved asset from `media/manifest.json`.
 - Authored records are `license: CC-BY-4.0`. The combined database is
   `CC-BY-SA-4.0` because it contains Open Yoga Poses-derived content.
 - Localized names and instructions are keyed by BCP-47 locale; see

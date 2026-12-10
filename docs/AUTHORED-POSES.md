@@ -87,7 +87,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit with the right leg extended forward and the left knee bent, the left foot resting near the right inner thigh. Hinge forward over the right leg with a long spine, letting the back round only as far as comfortable. Rest the hands on the right leg, a bolster, or the floor. Breathe slowly and let the right hamstring soften.
 - **Cues:** Right leg long, left foot near the inner right thigh.; Hinge from the hips, not the neck.; Keep the right foot flexed.; Let the back soften with each exhale.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `half-shoelace-left` — Half Shoelace, Left Leg Forward
 
@@ -101,7 +101,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit with the left leg extended forward and the right knee bent, the right foot resting near the left inner thigh. Hinge forward over the left leg with a long spine, letting the back round only as far as comfortable. Rest the hands on the left leg, a bolster, or the floor. Breathe slowly and let the left hamstring soften.
 - **Cues:** Left leg long, right foot near the inner left thigh.; Hinge from the hips, not the neck.; Keep the left foot flexed.; Let the back soften with each exhale.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `yin-dragonfly` — Dragonfly Pose (Yin)
 
@@ -115,7 +115,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit with the legs wide and the feet flexed. Let the knees soften slightly and hinge forward from the hips, allowing the spine to round. Rest the hands, forearms, or a bolster in front. Keep the sit bones grounded and breathe into the back of the body.
 - **Cues:** Sit bones grounded.; Legs wide with the feet flexed.; Hinge forward and let the spine round.; Breathe into the back of the body.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `utthita-hasta-padangusthasana-c` — Utthita Hasta Padangusthasana C
 
@@ -129,7 +129,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Stand tall on the left leg. Lift the right leg forward and up, keeping it straight, and bring both hands to the hips. Keep the pelvis level and the standing leg strong. Hold, then lower the leg with control and repeat on the other side.
 - **Cues:** Stand tall with the standing foot rooted.; Lift the right leg forward without leaning back.; Keep both hips level.; Bring the hands to the hips and steady the gaze.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `paschimottanasana-d` — Paschimottanasana D
 
@@ -143,7 +143,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit with both legs straight and the feet flexed. Fold forward and reach beyond the feet, taking the right wrist with the left hand or using a strap. Keep the spine long as you fold, then soften the neck and breathe.
 - **Cues:** Sit bones grounded.; Fold from the hips with a long spine.; Clasp the wrist beyond the feet.; Keep the feet flexed and the neck soft.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `supta-kurmasana` — Supta Kurmasana
 
@@ -157,7 +157,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** From Kurmasana, bring the feet together and cross the ankles behind the head. Reach the arms around the legs and bind the hands behind the back. Rest the forehead or chin near the floor and breathe. Exit slowly and carefully.
 - **Cues:** Move slowly and keep the neck long.; Cross the ankles behind the head only if the hips allow.; Bind the hands behind the back or use a strap.; Keep the feet active and the breath steady.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `upavistha-konasana-b` — Upavistha Konasana B
 
@@ -171,7 +171,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** From Upavistha Konasana A, lift the chest and rock onto the sitting bones. Raise both legs wide and hold the big toes. Keep the chest lifted and the legs active, balancing on the sit bones.
 - **Cues:** Balance just behind the sit bones.; Hold the big toes.; Lift the chest and lengthen the spine.; Keep the legs straight and active.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `supta-konasana` — Supta Konasana
 
@@ -185,7 +185,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Lie on the back and roll the legs overhead into a shoulderstand-like shape. Open the legs wide and hold the feet, balancing on the shoulder blades rather than the neck. Keep the chest open and breathe.
 - **Cues:** Weight on the shoulder blades, not the neck.; Hold the feet and keep the legs wide.; Lift the chest and keep the neck still.; Do not turn the head while inverted.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `ubhaya-padangusthasana` — Ubhaya Padangusthasana
 
@@ -199,7 +199,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit and roll onto the sitting bones. Lift both straight legs and hold the big toes. Keep the chest lifted and the spine long, balancing behind the sit bones.
 - **Cues:** Hold both big toes.; Lift the chest and lengthen the spine.; Keep the legs straight.; Balance on the sit bones.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `urdhva-mukha-paschimottanasana` — Urdhva Mukha Paschimottanasana
 
@@ -213,7 +213,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Balance on the sitting bones with both legs lifted. Hold the feet and fold the torso toward the legs, keeping the gaze forward. This is a compact, strength-based balance; move slowly.
 - **Cues:** Hold the feet.; Fold the torso toward the legs.; Keep the gaze forward.; Use the breath to stay steady.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `setu-bandhasana` — Setu Bandhasana
 
@@ -227,7 +227,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Lie on the back with the knees bent and the feet and heels together. Press into the feet and lift the hips, then roll onto the top of the head or forehead with the arms crossed. Keep the weight spread across the forearms and head, and breathe steadily. This is an advanced neck-loading backbend.
 - **Cues:** Feet and heels together.; Lift the hips first.; Cross the arms and support the neck.; Do not turn the head.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `urdhva-padmasana` — Urdhva Padmasana
 
@@ -241,7 +241,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** From shoulderstand, bind the legs into lotus and bring the hands to the knees. Balance on the shoulders, keep the neck still, and breathe. Exit by releasing the lotus and lowering with control.
 - **Cues:** Establish shoulderstand first.; Bind lotus without using the hands if possible.; Press the knees into the hands.; Keep the neck still.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `pindasana` — Pindasana
 
@@ -255,7 +255,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** From Urdhva Padmasana, fold the lotus toward the chest and bind the hands around the legs. Stay compact and balanced on the shoulders, keeping the neck still. Breathe slowly and release with control.
 - **Cues:** Hug the lotus to the chest.; Bind the hands around the legs.; Keep the weight on the shoulders.; Do not turn the head.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `uttana-padasana` — Uttana Padasana
 
@@ -269,7 +269,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Lie on the back and lift the chest and head, extending the arms and legs straight. Keep the sacrum grounded and the neck long. Breathe steadily, then lower with control.
 - **Cues:** Lift the chest and legs.; Keep the arms and legs straight.; Keep the neck long.; Lower with control.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `baddha-padmasana` — Baddha Padmasana
 
@@ -283,7 +283,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit in lotus. Bring the arms behind the back and hold the opposite big toes. Lift the chest and keep the spine tall. If the bind is unavailable, use a strap or hold the elbows.
 - **Cues:** Sit in a comfortable lotus or half lotus.; Reach behind and hold the toes.; Lift the chest.; Keep the neck long.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `yoga-mudra` — Yoga Mudra
 
@@ -297,7 +297,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** From Baddha Padmasana, fold forward over the legs while keeping the hands bound behind the back. Let the forehead come toward the floor and breathe. Rise slowly.
 - **Cues:** Keep the bind.; Fold from the hips.; Let the forehead soften down.; Rise slowly.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `utpluthi` — Utpluthi
 
@@ -311,7 +311,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** From lotus, place the hands on the floor beside the thighs. Press down and lift the whole lotus off the floor, rounding the back and gazing forward. Hold, then lower with control.
 - **Cues:** Hands beside the thighs.; Press the floor away.; Lift the lotus.; Round the back and look forward.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `standing-head-to-knee` — Standing Head to Knee
 
@@ -325,7 +325,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Stand on the left leg. Lift the right knee and clasp the hands under the right foot. Slowly kick the right leg straight and fold the forehead toward the knee. Keep the standing leg strong and the spine long. Repeat on the other side.
 - **Cues:** Stand tall on the standing leg.; Clasp the hands under the foot.; Kick the lifted leg straight.; Bring the forehead toward the knee.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `standing-bow` — Standing Bow
 
@@ -339,7 +339,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Stand on the left leg. Bend the right knee and hold the right ankle behind you. Reach the left arm forward and kick the right foot back as you bow forward. Keep the chest open and the standing leg strong. Repeat on the other side.
 - **Cues:** Hold the ankle behind you.; Kick the foot back into the hand.; Reach the free arm forward.; Keep the standing leg strong.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `balancing-stick` — Balancing Stick
 
@@ -353,7 +353,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Stand tall, then hinge forward as the right leg lifts behind you. Reach both arms forward and make one long line from the right heel through the crown of the head. Keep the standing leg strong. Repeat on the other side.
 - **Cues:** One long line from heel to crown.; Reach both arms forward.; Lift the back leg.; Keep the standing leg strong.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `standing-separate-leg-stretching` — Standing Separate Leg Stretching
 
@@ -367,7 +367,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Step the feet wide. Fold forward and slide the hands under the feet, palms up, or hold the ankles. Keep the legs straight and the spine long. Breathe and hold.
 - **Cues:** Feet wide and parallel.; Fold from the hips.; Slide the hands under the feet.; Keep the legs straight.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `standing-separate-leg-head-to-knee` — Standing Separate Leg Head to Knee
 
@@ -381,7 +381,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Step the feet wide. Turn the right foot slightly out and bend the right knee. Fold forward and bring the forehead toward the right knee, clasping the hands under the right foot. Keep the left leg straight. Repeat on the other side.
 - **Cues:** Wide stance.; Bend one knee.; Bring the forehead toward the knee.; Clasp the hands under the foot.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `sit-up` — Sit-Up
 
@@ -395,7 +395,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Lie on the back with the arms overhead. Exhale, press the arms forward, and sit up with a long spine. Fold forward over the legs, then inhale and roll up. This is a controlled transition, not a momentum swing.
 - **Cues:** Arms overhead.; Exhale to sit up.; Fold forward.; Inhale to rise.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `full-locust` — Full Locust
 
@@ -409,7 +409,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Lie face down with the arms out to the sides like wings. Lift the chest and both legs, keeping the neck long and the gaze forward. Reach the arms back and hold. Lower with control.
 - **Cues:** Arms out like wings.; Lift the chest and legs.; Keep the neck long.; Reach the arms back.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `fixed-firm` — Fixed Firm
 
@@ -423,7 +423,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Kneel with the knees together and the feet apart. Sit between the heels, then lean back onto the elbows and slowly lower the back toward the floor. Keep the knees together and the breath steady. Rise slowly.
 - **Cues:** Knees together.; Sit between the heels.; Lean back slowly.; Keep the knees down.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `half-tortoise` — Half Tortoise
 
@@ -437,7 +437,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Kneel with the hips on the heels. Stretch the arms forward, palms together, and fold the torso over the thighs. Rest the forehead on the floor and breathe. Rise slowly.
 - **Cues:** Hips on the heels.; Arms forward with palms together.; Forehead down.; Breathe into the back.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `seated-lateral-extension` — Seated Lateral Extension
 
@@ -451,7 +451,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall and reach one arm overhead. Hinge to the opposite side, keeping both sit bones grounded. Breathe into the lengthened side, then return and repeat.
 - **Cues:** Sit tall.; Reach one arm overhead.; Hinge to the side.; Keep both sit bones grounded.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `spinal-waves` — Spinal Waves
 
@@ -465,7 +465,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall with the hands on the thighs. Inhale and gently arch the spine, then exhale and round it forward. Move slowly, one vertebra at a time, and let the breath lead.
 - **Cues:** Inhale to arch.; Exhale to round.; Move slowly.; Let the breath lead.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `seated-spinal-flex` — Seated Spinal Flex
 
@@ -479,7 +479,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall with the hands on the knees. Inhale and arch the spine, lifting the chest; exhale and round the spine, drawing the chin toward the chest. Repeat slowly with the breath.
 - **Cues:** Hands on the knees.; Inhale to arch.; Exhale to round.; Move with the breath.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `shoulder-shrugs` — Shoulder Shrugs
 
@@ -493,7 +493,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall. Inhale and lift the shoulders toward the ears; exhale and let them drop. Move slowly and keep the jaw soft.
 - **Cues:** Inhale lift.; Exhale drop.; Keep the jaw soft.; Move slowly.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `neck-rolls` — Neck Rolls
 
@@ -507,7 +507,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall and drop the chin toward the chest. Roll the head slowly to one side, then the other, keeping the shoulders relaxed. Do not force the neck or roll through pain.
 - **Cues:** Drop the chin.; Roll slowly.; Keep the shoulders relaxed.; Do not force the range.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `segmented-breath-4-8` — Segmented Breath 4:8
 
@@ -521,7 +521,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall. Inhale through the nose for a count of four, then exhale for a count of eight. Keep the breath smooth and silent, with no retention. If you feel dizzy or tingling, return to normal breathing.
 - **Cues:** Inhale for four.; Exhale for eight.; No breath retention.; Stop if dizzy or tingling.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `chair-neck-stretch` — Chair Neck Stretch
 
@@ -535,7 +535,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall in a sturdy chair. Tilt the right ear toward the right shoulder, keeping the left shoulder down. Hold, then switch sides. Move slowly and stop for pain.
 - **Cues:** Sit tall.; Ear to shoulder.; Keep the opposite shoulder down.; Switch slowly.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `chair-shoulder-stretch` — Chair Shoulder Stretch
 
@@ -549,7 +549,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall. Bring one arm across the chest and hold it gently with the other hand. Keep the shoulder down and breathe. Switch sides.
 - **Cues:** Arm across the chest.; Keep the shoulder down.; Breathe.; Switch sides.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `chair-marching` — Chair Marching
 
@@ -563,7 +563,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall with the feet flat. Lift the right knee, then lower it; lift the left knee, then lower it. March slowly and keep the spine tall. Use the chair arms if needed.
 - **Cues:** Sit tall.; Lift one knee.; Lower with control.; Alternate slowly.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `chair-arm-reaches` — Chair Arm Reaches
 
@@ -577,7 +577,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall. Reach the arms forward, then overhead, then out to the sides. Move slowly and keep the shoulders soft. Breathe with each reach.
 - **Cues:** Reach forward.; Reach up.; Reach out.; Keep the shoulders soft.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `seated-chandrasana` — Seated Chandrasana
 
@@ -591,7 +591,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Sit tall and reach one arm overhead. Hinge to the opposite side, keeping both sit bones grounded. Breathe into the side body, then return and switch.
 - **Cues:** Sit tall.; Reach one arm up.; Hinge to the side.; Keep both sit bones down.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `chair-downward-dog` — Chair Downward Dog
 
@@ -605,7 +605,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Place the hands on the seat of a sturdy chair and step the feet back. Hinge at the hips, lengthen the spine, and let the head relax. Keep the knees soft and the chair stable.
 - **Cues:** Hands on the chair.; Step the feet back.; Hinge at the hips.; Keep the knees soft.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `standing-chair-downward-dog` — Standing Chair Downward Dog
 
@@ -619,7 +619,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** —
 - **Description:** Stand facing a sturdy chair and place the hands on the backrest or seat. Walk the feet back and hinge forward, keeping the spine long. Press the chair away gently and breathe.
 - **Cues:** Stand facing the chair.; Hands on the chair.; Hinge forward.; Keep the spine long.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `seal` — Seal Pose
 
@@ -633,7 +633,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** sphinx
 - **Description:** From Sphinx, walk the forearms forward and straighten the arms as much as comfortable. Let the chest open and the low back lengthen. Keep the neck long and breathe.
 - **Cues:** Start in Sphinx.; Walk the hands forward.; Open the chest.; Keep the neck long.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `standing-deep-breathing` — Standing Deep Breathing
 
@@ -647,7 +647,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** breath-dirga
 - **Description:** Stand with the feet together and interlace the fingers under the chin, elbows lifted. Inhale slowly through the nose, then exhale through the mouth. Keep the breath smooth and the shoulders relaxed.
 - **Cues:** Feet together.; Fingers under the chin.; Inhale through the nose.; Exhale through the mouth.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `blowing-in-firm` — Blowing in Firm
 
@@ -661,7 +661,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** breath-kapalabhati
 - **Description:** Sit on the heels in Vajrasana. Take a normal inhale, then pump short, sharp exhales through the nose, letting the inhale happen passively. Keep the face and shoulders relaxed. Rest between short rounds.
 - **Cues:** Sit on the heels.; Sharp exhales.; Passive inhales.; Rest between rounds.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `seated-mindfulness` — Seated Mindfulness
 
@@ -675,7 +675,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** easy
 - **Description:** Sit comfortably with the spine tall and the hands in a simple mudra. Let the eyes soften or close. Notice the breath without controlling it, and return to the breath whenever the mind wanders.
 - **Cues:** Sit tall.; Hands in the lap.; Soften the eyes.; Return to the breath.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `seated-mountain-mat` — Seated Mountain (Mat)
 
@@ -689,7 +689,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** chair-mountain
 - **Description:** Sit cross-legged or on a cushion. Lift the arms overhead and lengthen the spine. Keep the shoulders soft and the breath steady. Lower the arms slowly.
 - **Cues:** Sit tall.; Lift the arms.; Lengthen the spine.; Keep the shoulders soft.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `childs-lateral-arm` — Child's Pose, Lateral Arm
 
@@ -703,7 +703,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** childs
 - **Description:** From Child's Pose, walk both hands to the right and let the torso lengthen sideways. Keep the hips on the heels and the forehead supported. Breathe into the left side, then switch.
 - **Cues:** Hips on the heels.; Walk the hands to one side.; Lengthen the side body.; Switch sides.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `childs-shoulder-extension` — Child's Pose, Shoulder Extension
 
@@ -717,7 +717,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** childs
 - **Description:** From Child's Pose, stretch the arms back alongside the body with the palms up. Let the shoulders roll open and the chest soften toward the floor. Breathe slowly.
 - **Cues:** Arms back.; Palms up.; Soften the chest.; Breathe slowly.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `childs-extended` — Extended Child's Pose
 
@@ -731,7 +731,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** childs
 - **Description:** Kneel with the knees wide and the hips on the heels. Reach the arms forward and lengthen the spine. Rest the forehead on the floor or a block and breathe.
 - **Cues:** Knees wide.; Hips on the heels.; Reach the arms forward.; Forehead down.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `savasana-lateral-extension` — Savasana with Lateral Extension
 
@@ -745,7 +745,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** corpse
 - **Description:** Lie on the back and reach one arm overhead, letting the side body lengthen. Keep the legs relaxed and the breath natural. Switch sides or return to center.
 - **Cues:** Lie on the back.; Reach one arm overhead.; Let the side body lengthen.; Breathe naturally.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ### `chair-breathing` — Chair Breathing
 
@@ -759,7 +759,7 @@ Every record is an original fydb++ description, cue set, classification, and rev
 - **Variant of:** seated-rest
 - **Description:** Sit back into a sturdy chair with the feet grounded. Let the hands rest in the lap and soften the eyes. Breathe naturally through the nose, noticing the inhale and exhale without forcing.
 - **Cues:** Sit back.; Feet grounded.; Soften the eyes.; Breathe naturally.
-- **Media:** no-media — No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3.
+- **Media:** attached at build time from `media/manifest.json` (Wikimedia photo, Open Yoga Poses render, or labeled representative image).
 
 ## Taxonomy extensions
 
@@ -779,7 +779,7 @@ free-text tags.
 ## Review and media status
 
 - Authored cues and classifications are `reviewStatus: reviewed` by owner attestation (2026-12-10); see `REVIEWS.json`.
-- All records are `media.status: no-media`; Wikimedia/original illustration sourcing is M3.
+- Media is attached at build time from `media/manifest.json`; the generated database records the approved asset and any representative flag.
 - Muscle annotations are low-confidence, non-EMG estimates and carry no evidence citations.
 - Traditional pose shapes are not claimed as fydb++ inventions; the provenance block names the tradition where applicable.
 
