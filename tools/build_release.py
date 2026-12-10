@@ -126,6 +126,7 @@ Status: **{version['releaseStatus']}**. This is not a v0.1 release.
 - `free-yoga-db-plusplus.json` — generated database
 - `free-yoga-db-plusplus.schema.json` — JSON Schema
 - `VERSION.json` — version, commit, counts, and locales
+- `REVIEWS.json` — owner attestations for legal, translation, safety, and media
 - `ATTRIBUTION.json` — source, evidence, and media attribution
 - `LICENSES/` — MIT, CC BY 4.0, CC BY-SA 4.0, and CC0 texts
 - `SHA256SUMS` — checksums for every other file
