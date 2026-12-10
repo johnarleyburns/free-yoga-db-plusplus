@@ -146,8 +146,8 @@ directory.
 - OYP movement classification is keyword-derived.
 - Muscle annotations are low-confidence mappings, not EMG claims.
 - Translation catalogs cover all supported locales and are owner-reviewed; localized safety text remains English fallback.
-- Media is empty until a source, license, model release, and attribution pass
-  review. The review gate itself is complete.
+- Media covers every pose. Commons photos without a separate model release are
+  marked `unknown` and are not cleared for marketing use.
 - Legal, safety, and native-language reviews are complete by owner attestation
   (`REVIEWS.json`).
 """
