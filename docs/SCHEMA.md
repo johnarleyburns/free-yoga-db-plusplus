@@ -141,6 +141,9 @@ See [MULTILINGUAL.md](MULTILINGUAL.md).
 - Every media file has a complete license block.
 - Every flow’s step total equals its `estimatedSec`.
 - Every routine’s `holdSec × rounds` total equals its declared minutes.
+- A routine flow block’s `holdSec` is authoritative when expanding a run. If it
+  differs from the flow’s `estimatedSec`, flow step holds are scaled
+  proportionally so the expanded timeline still matches the routine total.
 - No NC/ND/GFDL-only media.
 - Every OYP-derived record has `license: CC-BY-SA-4.0`.
 - Every adult/identifiable-person photo has a model-release status.

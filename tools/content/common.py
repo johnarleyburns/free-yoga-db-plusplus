@@ -97,6 +97,7 @@ def pose(
             "intensity": intensity,
             "load": load,
             "props": props,
+            "status": "provisional",
         },
         "annotation": {
             "directMuscles": direct,

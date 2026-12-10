@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fydbpp"
+version = "0.1.0"
+description = "Python reference loader and CLI for Free Yoga DB++"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Free Yoga DB++ contributors" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+schema = ["jsonschema>=4.20"]
+test = ["pytest>=8"]
+
+[project.scripts]
+fydbpp = "fydbpp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fydbpp*"]
+exclude = ["tests*", "build*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
