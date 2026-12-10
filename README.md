@@ -3,8 +3,10 @@
 An open, evidence-audited yoga database for apps, teachers, researchers, and
 software.
 
-Status: **planning**. This repository currently contains the design plan, not
-the finished database or tooling.
+Status: **planning and content authoring**. The repository contains the design
+plan, the 49 authored pose records, all eight routine records, the pinned Open
+Yoga Poses snapshot, and validation tooling. The generated database and
+language packages are still pending.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,
@@ -22,7 +24,9 @@ first-party catalog adds the 8 full-length Cladiron routines.
   database cannot be MIT-only.
 - [docs/SCHEMA.md](docs/SCHEMA.md) — planned JSON shape.
 - [docs/MEDIA-POLICY.md](docs/MEDIA-POLICY.md) — Wikimedia/Yoga For All rules.
-- [docs/ROUTINES.md](docs/ROUTINES.md) — the eight full-length routines to port.
+- [docs/ROUTINES.md](docs/ROUTINES.md) — the eight full-length routines.
+- [docs/ROUTINE-INDEX.md](docs/ROUTINE-INDEX.md) — generated routine IDs,
+  durations, step counts, and evidence.
 - [docs/POSE-COVERAGE.md](docs/POSE-COVERAGE.md) — every routine step mapped to
   Open Yoga Poses; the first-pass gaps are now authored.
 - [docs/AUTHORED-POSES.md](docs/AUTHORED-POSES.md) — the 39 missing pose
@@ -31,6 +35,8 @@ first-party catalog adds the 8 full-length Cladiron routines.
   61-step Power Vinyasa sequence.
 - [docs/LANGUAGE-SUPPORT.md](docs/LANGUAGE-SUPPORT.md) — Python, Swift,
   Kotlin, TypeScript/JavaScript, and R packages, plus CSV/SQLite exports.
+- [docs/MULTILINGUAL.md](docs/MULTILINGUAL.md) — 15 locales, fallback, review
+  status, and translation workflow.
 - [docs/APP-INTEGRATION.md](docs/APP-INTEGRATION.md) — how Cladiron consumes it.
 
 ## License summary
@@ -39,6 +45,8 @@ first-party catalog adds the 8 full-length Cladiron routines.
 |---|---|
 | Code, schemas, tools, packages | **MIT** |
 | Original fydb++ pose records, cues, routines, annotations, evidence notes, movement taxonomy | **CC BY 4.0** |
+| Original fydb++ translations and localized text | **CC BY 4.0** |
+| Translations/adaptations of OYP-derived text | **CC BY-SA 4.0** |
 | Content copied or adapted from Open Yoga Poses | **CC BY-SA 4.0** |
 | Wikimedia Commons media | per-file CC/PD license |
 | Yoga For All media | **CC BY 4.0** |
@@ -67,6 +75,12 @@ SAS, SPSS, Stata, Excel, and ad-hoc analysis. See
 [docs/LANGUAGE-SUPPORT.md](docs/LANGUAGE-SUPPORT.md) for the feature matrix,
 package names, and build order. C, Julia, Go, Rust, Java, WebAssembly, and Kotlin
 Multiplatform are deferred until there is real demand.
+
+All packages support the same 15 locales as `free-exercise-db++`:
+`en`, `es`, `de`, `zh-Hans`, `zh-Hant`, `pt-BR`, `fr`, `ja`, `ko`, `hi`, `ar`,
+`he`, `ru`, `nl`, and `it`. See
+[docs/MULTILINGUAL.md](docs/MULTILINGUAL.md) for the fallback and review
+policy.
 
 ## Non-goals
 

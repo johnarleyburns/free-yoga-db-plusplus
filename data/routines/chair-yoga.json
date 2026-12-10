@@ -1,0 +1,209 @@
+{
+  "routineId": "chair-yoga",
+  "title": "Chair Yoga",
+  "minutes": 30,
+  "level": "beginner",
+  "intent": [
+    "mobility",
+    "balance",
+    "strength"
+  ],
+  "provenance": {
+    "source": "Condensed Yao 2023 chair session",
+    "sourceRefs": [
+      "doi:10.3390/healthcare11071024",
+      "fydb:authored:2026-12-10"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "Condensed 110-minute session to 30 minutes; original cue text; removed the 10-minute break.",
+    "isExactPublishedSequence": false
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "yao2023ChairYogaOA",
+      "park2017ChairYogaOA"
+    ],
+    "safetyCitationIDs": [
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "The Yao sequence is quasi-experimental; chair yoga is not proven to treat knee osteoarthritis. Use a firm, non-wheeled chair and support within reach."
+  },
+  "steps": [
+    {
+      "section": "Warm-Up",
+      "poseId": "chair-breathing",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Sit back and breathe naturally."
+    },
+    {
+      "section": "Warm-Up",
+      "poseId": "chair-neck-stretch",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Tilt the ear toward the shoulder."
+    },
+    {
+      "section": "Warm-Up",
+      "poseId": "chair-shoulder-stretch",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Bring one arm across the chest."
+    },
+    {
+      "section": "Warm-Up",
+      "poseId": "chair-marching",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "March slowly in the chair."
+    },
+    {
+      "section": "Warm-Up",
+      "poseId": "chair-arm-reaches",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Reach forward, up, and out."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "chair-mountain",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Sit tall and ground the feet."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "seated-cat",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Round the spine."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "seated-cow",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Arch the spine."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "seated-chandrasana",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Side bend with the arm overhead."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "seated-chandrasana",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Side bend with the arm overhead."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "chair-hinge-fold",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Fold forward with support."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "hero",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Sit in hero pose or a comfortable seat."
+    },
+    {
+      "section": "Seated Main",
+      "poseId": "chair-downward-dog",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Hands on the chair, hips back."
+    },
+    {
+      "section": "Standing Balance",
+      "poseId": "standing-chair-downward-dog",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Stand and hinge with the chair."
+    },
+    {
+      "section": "Standing Balance",
+      "poseId": "knee-lift",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Lift the knees alternately."
+    },
+    {
+      "section": "Standing Balance",
+      "poseId": "tree",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Tree pose with hand support."
+    },
+    {
+      "section": "Standing Balance",
+      "poseId": "tree",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Tree pose with hand support."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "bound-angle",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Butterfly with the feet together."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "seated-gate",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Seated side bend."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "seated-gate",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Seated side bend."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "chair-spine-twist",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Seated spinal twist."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "chair-spine-twist",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Seated spinal twist."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "supine-spinal-twist",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Reclining twist."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "supine-spinal-twist",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Reclining twist."
+    },
+    {
+      "section": "Cool-Down",
+      "poseId": "corpse",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Savasana."
+    }
+  ]
+}

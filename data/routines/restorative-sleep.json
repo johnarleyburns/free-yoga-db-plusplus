@@ -1,0 +1,222 @@
+{
+  "routineId": "restorative-sleep",
+  "title": "Restorative Sleep",
+  "minutes": 45,
+  "level": "all-levels",
+  "intent": [
+    "sleep",
+    "stress",
+    "rest"
+  ],
+  "provenance": {
+    "source": "Condensed YOCAS components",
+    "sourceRefs": [
+      "yocas:mustian-2013",
+      "fydb:authored:2026-12-10"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "Condensed 75-minute YOCAS sessions to 45 minutes; prop-supported subset; original cues.",
+    "isExactPublishedSequence": false
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "mustian2013YogasSleep"
+    ],
+    "safetyCitationIDs": [
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "This is a 45-minute adaptation of published YOCAS components, not the YOCAS program and not a treatment for insomnia."
+  },
+  "steps": [
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "seated-mindfulness",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Sit and let the breath settle."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "seated-mountain-mat",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Lengthen the spine and lift the arms."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "seated-lateral-extension",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Reach and lengthen the side body."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "seated-lateral-extension",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Reach and lengthen the side body."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "bharadvajasana-1",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Twist gently and breathe."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "bharadvajasana-1",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Twist gently and breathe."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "head-to-knee",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Fold over the straight leg."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "head-to-knee",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Fold over the straight leg."
+    },
+    {
+      "section": "Seated Wind-Down",
+      "poseId": "chair-hinge-fold",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Fold forward with support."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "downward-facing-dog",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Lengthen the spine."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "standing-forward-bend",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Fold and release the neck."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "wide-legged-forward-bend-i",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Wide-legged fold."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "childs-lateral-arm",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Child's pose with a side reach."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "childs-shoulder-extension",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Child's pose with arms back."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "spinal-waves",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Move slowly through spinal waves."
+    },
+    {
+      "section": "Standing Release",
+      "poseId": "childs-extended",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Extended child's pose."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "reclining-butterfly",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Supported reclined cobbler's pose."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "savasana-lateral-extension",
+      "holdSec": 180,
+      "side": "none",
+      "cue": "Savasana with a side reach."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "parivritta-balasana",
+      "holdSec": 120,
+      "side": "right",
+      "cue": "Supported child's pose with a twist."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "parivritta-balasana",
+      "holdSec": 120,
+      "side": "left",
+      "cue": "Supported child's pose with a twist."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "supine-spinal-twist",
+      "holdSec": 90,
+      "side": "right",
+      "cue": "Supine twist."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "supine-spinal-twist",
+      "holdSec": 90,
+      "side": "left",
+      "cue": "Supine twist."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "bridge",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Supported bridge."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "supine-hand-to-big-toe",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Supine leg stretch."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "supine-hand-to-big-toe",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Supine leg stretch."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "legs-up-wall",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Legs up the wall with a bolster."
+    },
+    {
+      "section": "Supported Restorative",
+      "poseId": "corpse",
+      "holdSec": 180,
+      "side": "none",
+      "cue": "Savasana."
+    }
+  ]
+}

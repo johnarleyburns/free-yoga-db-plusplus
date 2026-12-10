@@ -3,15 +3,13 @@
 
 Usage:
 
-    python3 tools/validate_authored_content.py \
-      --oyp-catalog ../open-yoga-poses/catalog.json
+    python3 tools/validate_authored_content.py
 
-The OYP catalog is optional. Without it, the validator still checks the
-authored pose records, flows, and routine structure, but cannot resolve
-OYP-only routine steps.
+The validator uses the vendored OYP snapshot by default. Pass
+`--oyp-catalog` to validate against a different pinned checkout.
 
-Exit code 0 means every checked reference resolved and the Power Vinyasa
-routine totals exactly 45 minutes.
+Exit code 0 means every checked reference resolved and every routine totals its
+declared minutes.
 """
 
 from __future__ import annotations
@@ -122,6 +120,26 @@ SAFETY_FLAGS = {
 
 SIDES = {"none", "right", "left"}
 
+LOCALES = {
+    "en",
+    "es",
+    "de",
+    "zh-Hans",
+    "zh-Hant",
+    "pt-BR",
+    "fr",
+    "ja",
+    "ko",
+    "hi",
+    "ar",
+    "he",
+    "ru",
+    "nl",
+    "it",
+}
+
+REVIEW_STATUSES = {"reviewed", "provisional", "machineTranslated", "unresolved"}
+
 EVIDENCE_IDS = {
     "suryaNamaskarSystematicReview2026",
     "stec2023SuryaStress",
@@ -166,10 +184,15 @@ def pose_ids_from_oyp(path: Path | None) -> set[str]:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
+    default_catalog = ROOT / "data/upstream/open-yoga-poses/catalog.json"
     parser.add_argument(
         "--oyp-catalog",
         type=Path,
-        help="Path to Open Yoga Poses catalog.json; optional.",
+        default=default_catalog if default_catalog.exists() else None,
+        help=(
+            "Path to Open Yoga Poses catalog.json. Defaults to the vendored "
+            "snapshot when present."
+        ),
     )
     parser.add_argument(
         "--poses",
@@ -186,7 +209,9 @@ def main() -> None:
     parser.add_argument(
         "--routine",
         type=Path,
-        default=ROOT / "data/routines/power-vinyasa.json",
+        action="append",
+        default=None,
+        help="Routine JSON; may be repeated. Defaults to data/routines/*.json.",
     )
     args = parser.parse_args()
 
@@ -294,63 +319,120 @@ def main() -> None:
         if flow.get("estimatedSec") != total:
             err(f"{fid}: estimatedSec {flow.get('estimatedSec')} != step total {total}")
 
-    routine = load_json(args.routine)
-    rid = routine.get("routineId")
-    if rid != "power-vinyasa":
-        warn(f"unexpected routineId {rid!r}")
-    if routine.get("minutes") != 45:
-        err(f"{rid}: minutes must be 45")
-    steps = routine.get("steps", [])
-    if not steps:
-        err(f"{rid}: no steps")
-    total_seconds = 0
-    section_seconds: dict[str, int] = {}
-    for i, step in enumerate(steps, 1):
-        section = step.get("section")
-        if not section:
-            err(f"{rid} step {i}: missing section")
-        if step.get("side") not in SIDES:
-            err(f"{rid} step {i}: invalid side {step.get('side')!r}")
-        if not step.get("cue"):
-            err(f"{rid} step {i}: missing cue")
-        hold = step.get("holdSec", 0)
-        rounds = step.get("rounds", 1)
-        if hold <= 0:
-            err(f"{rid} step {i}: holdSec must be positive")
-        if not isinstance(rounds, int) or rounds <= 0:
-            err(f"{rid} step {i}: rounds must be a positive integer")
-        if "poseId" in step:
-            check_pose_ref(step["poseId"], f"{rid} step {i}")
-        elif "flowId" in step:
-            fid = step["flowId"]
-            if fid not in flows:
-                err(f"{rid} step {i}: flow {fid!r} not found")
-        else:
-            err(f"{rid} step {i}: needs poseId or flowId")
-        step_seconds = hold * rounds
-        total_seconds += step_seconds
-        section_seconds[section] = section_seconds.get(section, 0) + step_seconds
-
-    expected_seconds = 45 * 60
-    if total_seconds != expected_seconds:
-        err(f"{rid}: total {total_seconds}s, expected {expected_seconds}s")
-
-    evidence = routine.get("evidence", {})
-    for key in ("scienceCitationIDs", "safetyCitationIDs"):
-        ids = evidence.get(key)
-        if not isinstance(ids, list) or not ids:
-            err(f"{rid}: evidence.{key} must be a non-empty list")
+    routine_paths = args.routine or sorted((ROOT / "data/routines").glob("*.json"))
+    routine_ids: set[str] = set()
+    routine_summaries: list[tuple[str, int, int, dict[str, int]]] = []
+    for path in routine_paths:
+        routine = load_json(path)
+        rid = routine.get("routineId")
+        if not rid:
+            err(f"{path}: missing routineId")
             continue
-        for citation in ids:
-            if citation not in EVIDENCE_IDS:
-                err(f"{rid}: unknown evidence ID {citation!r}")
+        if rid in routine_ids:
+            err(f"{path}: duplicate routineId {rid}")
+        routine_ids.add(rid)
+        minutes = routine.get("minutes")
+        if not isinstance(minutes, int) or minutes <= 0:
+            err(f"{rid}: minutes must be a positive integer")
+            continue
+        steps = routine.get("steps", [])
+        if not steps:
+            err(f"{rid}: no steps")
+            continue
+        total_seconds = 0
+        section_seconds: dict[str, int] = {}
+        for i, step in enumerate(steps, 1):
+            section = step.get("section")
+            if not section:
+                err(f"{rid} step {i}: missing section")
+            if step.get("side") not in SIDES:
+                err(f"{rid} step {i}: invalid side {step.get('side')!r}")
+            if not step.get("cue"):
+                err(f"{rid} step {i}: missing cue")
+            hold = step.get("holdSec", 0)
+            rounds = step.get("rounds", 1)
+            if hold <= 0:
+                err(f"{rid} step {i}: holdSec must be positive")
+            if not isinstance(rounds, int) or rounds <= 0:
+                err(f"{rid} step {i}: rounds must be a positive integer")
+            if "poseId" in step:
+                check_pose_ref(step["poseId"], f"{rid} step {i}")
+            elif "flowId" in step:
+                fid = step["flowId"]
+                if fid not in flows:
+                    err(f"{rid} step {i}: flow {fid!r} not found")
+            else:
+                err(f"{rid} step {i}: needs poseId or flowId")
+            step_seconds = hold * rounds
+            total_seconds += step_seconds
+            section_seconds[section] = section_seconds.get(section, 0) + step_seconds
+
+        expected_seconds = minutes * 60
+        if total_seconds != expected_seconds:
+            err(f"{rid}: total {total_seconds}s, expected {expected_seconds}s")
+        if rid == "power-vinyasa" and minutes != 45:
+            err(f"{rid}: minutes must be 45")
+
+        evidence = routine.get("evidence", {})
+        for key in ("scienceCitationIDs", "safetyCitationIDs"):
+            ids = evidence.get(key)
+            if not isinstance(ids, list) or not ids:
+                err(f"{rid}: evidence.{key} must be a non-empty list")
+                continue
+            for citation in ids:
+                if citation not in EVIDENCE_IDS:
+                    err(f"{rid}: unknown evidence ID {citation!r}")
+
+        routine_summaries.append((rid, minutes, len(steps), section_seconds))
+
+    manifest_path = ROOT / "translations/locale-manifest.json"
+    if not manifest_path.exists():
+        err("translations/locale-manifest.json is missing")
+    else:
+        manifest = load_json(manifest_path)
+        if manifest.get("defaultLocale") != "en":
+            err("translations: defaultLocale must be en")
+        if set(manifest.get("supportedLocales", [])) != LOCALES:
+            err("translations: supportedLocales must match the 15 fydb++ locales")
+        if manifest.get("fallbackPolicy") != "locale -> base language -> en":
+            err("translations: fallbackPolicy must be locale -> base language -> en")
+        for locale, rel in manifest.get("catalogs", {}).items():
+            if locale not in LOCALES or locale == "en":
+                err(f"translations: invalid catalog locale {locale!r}")
+                continue
+            catalog_path = ROOT / "translations" / rel
+            if not catalog_path.exists():
+                err(f"translations: catalog {rel!r} is missing")
+                continue
+            entries = load_json(catalog_path)
+            if isinstance(entries, dict):
+                entries = entries.get("poses", entries)
+            if not isinstance(entries, list):
+                err(f"translations: catalog {rel!r} must be a list or a poses map")
+                continue
+            for entry in entries:
+                pid = entry.get("poseId")
+                if not pid:
+                    err(f"translations {rel}: entry missing poseId")
+                    continue
+                check_pose_ref(pid, f"translations {rel}")
+                if entry.get("locale") != locale:
+                    err(f"translations {rel}: locale mismatch for {pid}")
+                if not entry.get("preferred"):
+                    err(f"translations {rel}: {pid} missing preferred name")
+                if entry.get("reviewStatus") not in REVIEW_STATUSES:
+                    err(f"translations {rel}: {pid} has invalid reviewStatus")
+                if not entry.get("sourceRefs"):
+                    err(f"translations {rel}: {pid} missing sourceRefs")
 
     print(f"Authored poses: {len(poses)} ({variant_count} variations)")
     print(f"Flows: {len(flows)}")
-    print(f"Routine: {rid} — {len(steps)} steps")
-    for section, seconds in section_seconds.items():
-        print(f"  {section}: {seconds}s ({seconds / 60:g} min)")
-    print(f"  Total: {total_seconds}s ({total_seconds / 60:g} min)")
+    print(f"Routines: {len(routine_summaries)}")
+    print(f"Locales: {len(LOCALES)} (en + {len(LOCALES) - 1} non-English)")
+    for rid, minutes, step_count, section_seconds in routine_summaries:
+        print(f"  {rid}: {minutes} min, {step_count} steps")
+        for section, seconds in section_seconds.items():
+            print(f"    {section}: {seconds}s ({seconds / 60:g} min)")
     if oyp_ids:
         print(f"OYP catalog IDs available: {len(oyp_ids)}")
     elif unresolved:

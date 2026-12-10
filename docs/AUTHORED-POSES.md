@@ -786,6 +786,5 @@ free-text tags.
 ## Validation
 
 ```sh
-python3 tools/validate_authored_content.py \
-  --oyp-catalog ../open-yoga-poses/catalog.json
+python3 tools/validate_authored_content.py
 ```

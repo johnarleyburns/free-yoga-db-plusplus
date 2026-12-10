@@ -1,0 +1,534 @@
+{
+  "routineId": "hot-26",
+  "title": "Hot 26",
+  "minutes": 90,
+  "level": "intermediate-hot",
+  "intent": [
+    "strength",
+    "mobility",
+    "heat"
+  ],
+  "provenance": {
+    "source": "Traditional 26+2 hot-yoga sequence",
+    "sourceRefs": [
+      "tradition:hot-26",
+      "fydb:authored:2026-12-10"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "Full 90-minute pacing; original cue text; generic name; no Bikram dialogue or branding.",
+    "isExactPublishedSequence": true
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "hotYogaSystematicReview2025",
+      "bikramDepressionRct2021",
+      "hunter2018BikramHeart",
+      "hui2022HotYogaWellbeing"
+    ],
+    "safetyCitationIDs": [
+      "hotYogaAdverseSurvey2016",
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "Evidence is for hot-yoga practice; the 26+2 order is traditional. Heat is optional; the app must offer an unheated version and heat-safety guidance."
+  },
+  "steps": [
+    {
+      "section": "Standing Series",
+      "poseId": "standing-deep-breathing",
+      "holdSec": 240,
+      "side": "none",
+      "cue": "Stand tall and breathe through the nose and mouth."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "ardha-chandrasana-namaskar",
+      "holdSec": 70,
+      "side": "right",
+      "cue": "Half Moon: reach to the right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "ardha-chandrasana-namaskar",
+      "holdSec": 70,
+      "side": "left",
+      "cue": "Half Moon: reach to the left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "ardha-chandrasana-namaskar",
+      "holdSec": 70,
+      "side": "right",
+      "cue": "Half Moon: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "ardha-chandrasana-namaskar",
+      "holdSec": 70,
+      "side": "left",
+      "cue": "Half Moon: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "gorilla",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Hands to Feet: fold forward."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Awkward: part 1, sit back."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Awkward: part 2, arms forward."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Awkward: part 3, stay low."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Awkward: second round, part 1."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Awkward: second round, part 2."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Awkward: second round, part 3."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "eagle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Eagle: wrap and balance, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "eagle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Eagle: wrap and balance, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "eagle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Eagle: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "eagle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Eagle: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-head-to-knee",
+      "holdSec": 75,
+      "side": "right",
+      "cue": "Standing Head to Knee: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-head-to-knee",
+      "holdSec": 75,
+      "side": "left",
+      "cue": "Standing Head to Knee: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-head-to-knee",
+      "holdSec": 75,
+      "side": "right",
+      "cue": "Standing Head to Knee: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-head-to-knee",
+      "holdSec": 75,
+      "side": "left",
+      "cue": "Standing Head to Knee: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-bow",
+      "holdSec": 75,
+      "side": "right",
+      "cue": "Standing Bow: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-bow",
+      "holdSec": 75,
+      "side": "left",
+      "cue": "Standing Bow: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-bow",
+      "holdSec": 75,
+      "side": "right",
+      "cue": "Standing Bow: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-bow",
+      "holdSec": 75,
+      "side": "left",
+      "cue": "Standing Bow: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "balancing-stick",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Balancing Stick: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "balancing-stick",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Balancing Stick: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "balancing-stick",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Balancing Stick: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "balancing-stick",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Balancing Stick: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-separate-leg-stretching",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Wide-legged fold: first round."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-separate-leg-stretching",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Wide-legged fold: second round."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "triangle",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Triangle: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "triangle",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Triangle: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "triangle",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Triangle: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "triangle",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Triangle: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-separate-leg-head-to-knee",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Wide-legged head to knee: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-separate-leg-head-to-knee",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Wide-legged head to knee: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-separate-leg-head-to-knee",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Wide-legged head to knee: second round, right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "standing-separate-leg-head-to-knee",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Wide-legged head to knee: second round, left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "tree",
+      "holdSec": 80,
+      "side": "right",
+      "cue": "Tree: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "tree",
+      "holdSec": 80,
+      "side": "left",
+      "cue": "Tree: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "toe-stand",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Toe Stand: right."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "toe-stand",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Toe Stand: left."
+    },
+    {
+      "section": "Standing Series",
+      "poseId": "corpse",
+      "holdSec": 360,
+      "side": "none",
+      "cue": "Corpse: rest after the standing series."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "wind-removing",
+      "holdSec": 180,
+      "side": "none",
+      "cue": "Wind Removing: three positions."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "sit-up",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Sit-Up: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "sit-up",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Sit-Up: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "cobra",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Cobra: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "cobra",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Cobra: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "locust-i",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Locust: first set."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "locust-i",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Locust: second set."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "locust-i",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Locust: third set."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "locust-i",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Locust: fourth set."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "full-locust",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Full Locust: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "full-locust",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Full Locust: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "bow",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Bow: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "bow",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Bow: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "fixed-firm",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Fixed Firm: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "fixed-firm",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Fixed Firm: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "half-tortoise",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Half Tortoise: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "half-tortoise",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Half Tortoise: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "camel",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Camel: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "camel",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Camel: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "sasangasana",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Rabbit: first round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "sasangasana",
+      "holdSec": 80,
+      "side": "none",
+      "cue": "Rabbit: second round."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "head-to-knee",
+      "holdSec": 60,
+      "side": "right",
+      "cue": "Head to Knee: right."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "head-to-knee",
+      "holdSec": 60,
+      "side": "left",
+      "cue": "Head to Knee: left."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "seated-forward-bend-i",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Head to Knee: both legs."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "seated-twist",
+      "holdSec": 80,
+      "side": "right",
+      "cue": "Spine Twist: right."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "seated-twist",
+      "holdSec": 80,
+      "side": "left",
+      "cue": "Spine Twist: left."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "blowing-in-firm",
+      "holdSec": 180,
+      "side": "none",
+      "cue": "Blowing in Firm: short rounds."
+    },
+    {
+      "section": "Floor Series",
+      "poseId": "corpse",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Final Savasana."
+    }
+  ]
+}

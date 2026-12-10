@@ -14,8 +14,10 @@ This is the v0.1 shape. The JSON Schema will be stricter than these examples.
     "claims": {}
   },
   "poses": {},
+  "flows": {},
   "routines": {},
-  "media": {}
+  "media": {},
+  "translations": {}
 }
 ```
 
@@ -36,6 +38,10 @@ Required:
 - `licenses.originalAnnotations`
 - `licenses.openYogaPosesDerived`
 - `licenses.database`
+- `localization.defaultLocale`
+- `localization.supportedLocales`
+- `localization.fallbackPolicy`
+- `localization.catalogVersion`
 
 ## `poses`
 
@@ -48,8 +54,8 @@ Keyed by `poseId`. Each record has:
 | `classification` | object | yes | Body position, patterns, plane, symmetry, intensity |
 | `annotation` | object | yes | Muscles, confidence, evidence refs, safety flags |
 | `media` | object | yes | `primaryMediaId`, `mediaIds`, `status` |
-| `localizedNames` | object | no | BCP-47 keys |
-| `localizedInstructions` | object | no | BCP-47 keys |
+| `localizedNames` | object | no | BCP-47 keys; `preferred`, `aliases`, `sourceRefs`, `reviewStatus` |
+| `localizedInstructions` | object | no | BCP-47 keys; description, cues, modifications, cautions, breath cue |
 | `variantOf` | string | no | Base pose ID for a variation |
 | `variantNote` | string | no | What changes from the base pose |
 
@@ -74,6 +80,20 @@ Keyed by `routineId`. Each record has:
 | `steps[].side` | enum | no | none/right/left |
 | `steps[].section` | string | no | Section heading |
 | `steps[].cue` | string | no | Original fydb++ cue |
+| `localizedRoutines` | object | no | BCP-47 keys; `title`, `summary`, `sourceRefs`, `reviewStatus` |
+
+## `flows`
+
+Keyed by `flowId`. Each record has:
+
+| Field | Type | Required | Notes |
+|---|---|---|---|
+| `flowId` | string | yes | Stable |
+| `title` | string | yes | |
+| `estimatedSec` | integer | yes | Must equal the sum of step holds |
+| `source` | string | yes | Tradition or composition |
+| `license` | string | yes | Code/data license of the flow record |
+| `steps` | array | yes | Ordered pose IDs, holds, sides, cues |
 
 ## `media`
 
@@ -102,6 +122,13 @@ Keyed by `mediaId`. Each record has:
 
 `status` is `no-media`, `queued`, or `approved`.
 
+## `translations`
+
+Keyed by BCP-47 locale. Each locale bundle contains pose-name and instruction
+entries merged from `translations/<locale>.json` and
+`translations/instructions/<locale>.json`. English is the default and fallback.
+See [MULTILINGUAL.md](MULTILINGUAL.md).
+
 ## Validation invariants
 
 - Unique pose IDs, flow IDs, and routine IDs.
@@ -114,3 +141,9 @@ Keyed by `mediaId`. Each record has:
 - No NC/ND/GFDL-only media.
 - Every OYP-derived record has `license: CC-BY-SA-4.0`.
 - Every adult/identifiable-person photo has a model-release status.
+- Every localized entry uses a supported BCP-47 locale from
+  `translations/locale-manifest.json`.
+- Every localized entry has a non-empty preferred name, resolved `sourceRefs`,
+  and a known `reviewStatus`.
+- Safety text is `reviewed` before release; machine translation is not accepted
+  for cautions.

@@ -121,6 +121,5 @@ Every pose in both flows and in the routine must exist in the Open Yoga Poses im
 ## Validation
 
 ```sh
-python3 tools/validate_authored_content.py \
-  --oyp-catalog ../open-yoga-poses/catalog.json
+python3 tools/validate_authored_content.py
 ```

@@ -9,6 +9,8 @@ keeps the license of its source.
 |---|---|---|
 | `tools/`, `packages/`, `schemas/` | **MIT** | Code and schema tooling |
 | Original fydb++ pose records, cues, routines, annotations, evidence notes, movement taxonomy | **CC BY 4.0** | Authored by fydb++ contributors |
+| Original fydb++ translations and localized text | **CC BY 4.0** | Translations of original fydb++ content |
+| Translations/adaptations of OYP-derived text | **CC BY-SA 4.0** | Share-alike; attribution required |
 | Content copied/adapted from Open Yoga Poses | **CC BY-SA 4.0** | Share-alike; attribution required |
 | Wikimedia Commons media | per-file CC/PD | Recorded in `media-manifest.json` |
 | Yoga For All media | **CC BY 4.0** | Only its 10 asanas |

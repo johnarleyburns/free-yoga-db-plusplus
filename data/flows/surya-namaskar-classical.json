@@ -1,0 +1,93 @@
+{
+  "flowId": "surya-namaskar-classical",
+  "title": "Classical 12-Step Surya Namaskar",
+  "estimatedSec": 120,
+  "source": "Classical Hatha/Sivananda-style Surya Namaskar",
+  "license": "CC-BY-4.0",
+  "steps": [
+    {
+      "section": "Flow",
+      "poseId": "tadasana-namaskar",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Pranamasana: stand in prayer."
+    },
+    {
+      "section": "Flow",
+      "poseId": "upward-salute",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Hasta Uttanasana: inhale and reach up."
+    },
+    {
+      "section": "Flow",
+      "poseId": "gorilla",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Padahastasana: exhale and fold."
+    },
+    {
+      "section": "Flow",
+      "poseId": "lunge",
+      "holdSec": 10,
+      "side": "right",
+      "cue": "Ashwa Sanchalanasana: right leg back."
+    },
+    {
+      "section": "Flow",
+      "poseId": "downward-facing-dog",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Parvatasana: press the hips up."
+    },
+    {
+      "section": "Flow",
+      "poseId": "eight-point",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Ashtanga Namaskara: lower to eight points."
+    },
+    {
+      "section": "Flow",
+      "poseId": "cobra",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Bhujangasana: inhale and lift the chest."
+    },
+    {
+      "section": "Flow",
+      "poseId": "downward-facing-dog",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Parvatasana: press back."
+    },
+    {
+      "section": "Flow",
+      "poseId": "lunge",
+      "holdSec": 10,
+      "side": "left",
+      "cue": "Ashwa Sanchalanasana: left leg back."
+    },
+    {
+      "section": "Flow",
+      "poseId": "gorilla",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Padahastasana: fold forward."
+    },
+    {
+      "section": "Flow",
+      "poseId": "upward-salute",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Hasta Uttanasana: inhale and reach up."
+    },
+    {
+      "section": "Flow",
+      "poseId": "tadasana-namaskar",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Pranamasana: return to prayer."
+    }
+  ]
+}

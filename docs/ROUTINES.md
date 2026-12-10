@@ -1,8 +1,10 @@
-# Full-length routines to port
+# Full-length routines
 
 These eight routines come from the Cladiron yoga plan
-(`plans/yoga/2026-12-10/02-routines.md` and `06-new-routines.md`). They become
-first-party fydb++ routine records.
+(`plans/yoga/2026-12-10/02-routines.md` and `06-new-routines.md`). All eight are
+now first-party fydb++ routine records under [`data/routines/`](../data/routines/).
+A generated summary with exact step counts and seconds is in
+[ROUTINE-INDEX.md](ROUTINE-INDEX.md).
 
 | Routine ID | Title | Minutes | Level | Source | Evidence |
 |---|---|---:|---|---|---|
@@ -20,15 +22,16 @@ first-party fydb++ routine records.
 [docs/POSE-COVERAGE.md](POSE-COVERAGE.md) maps every documented step to Open
 Yoga Poses. The first-pass gaps — **39 missing pose records** and **10
 variations** — are authored in
-[`data/poses/authored-poses.json`](../data/poses/authored-poses.json), and
-**Power Vinyasa** now has a complete 45-minute sequence in
-[`data/routines/power-vinyasa.json`](../data/routines/power-vinyasa.json). See
-[AUTHORED-POSES.md](AUTHORED-POSES.md) and [POWER-VINYASA.md](POWER-VINYASA.md).
+[`data/poses/authored-poses.json`](../data/poses/authored-poses.json). All
+**eight routine records** are in [`data/routines/`](../data/routines/), and the
+vendored OYP catalog is in
+[`data/upstream/open-yoga-poses/`](../data/upstream/open-yoga-poses/). See
+[AUTHORED-POSES.md](AUTHORED-POSES.md) and [ROUTINE-INDEX.md](ROUTINE-INDEX.md).
 
 ## Porting rules
 
 1. **No abridgement.** Ashtanga Primary Series and Hot 26 stay full length.
-2. **Stable pose IDs.** Every step references a `poseId` in the database.
+2. **Stable pose IDs.** Every step references a `poseId` or a `flowId` in the database.
 3. **Sides and holds.** Bilateral steps use `side: right/left`; holds are
    explicit seconds.
 4. **Original cues.** Do not copy Open Yoga Poses cues or third-party teacher

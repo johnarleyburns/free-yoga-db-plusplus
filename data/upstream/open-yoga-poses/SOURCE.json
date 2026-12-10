@@ -1,0 +1,15 @@
+{
+  "project": "Open Yoga Poses",
+  "repository": "https://github.com/syntithenai/open-yoga-poses",
+  "commit": "36b699fb4c7b05d707094539077a7270bc07f11e",
+  "commitShort": "36b699f",
+  "publishedAt": "2026-10-23",
+  "retrievedAt": "2026-12-10",
+  "catalogFile": "catalog.json",
+  "catalogSha256": "c617498a1da3dca3bf4b6e4b57ac2a18a5f335d94bc1ea5938562bff72e35f16",
+  "poseCount": 291,
+  "license": "CC-BY-SA-4.0",
+  "licenseFile": "LICENSE-DATA",
+  "attributionFile": "ATTRIBUTION.md",
+  "attribution": "Pose data from Open Yoga Poses (https://github.com/syntithenai/open-yoga-poses), CC BY-SA 4.0. Changes: normalized anatomy, movement classification, evidence annotations, authored 2D media, and routine metadata added by Free Yoga DB++ contributors."
+}

@@ -1,6 +1,8 @@
 # Free Yoga DB++ — creation plan
 
-Status: planning. Nothing in this file is implemented yet.
+Status: planning and partial content authoring. The authored pose records,
+eight routine JSON records, composite flows, OYP snapshot, and validation
+tooling are in the repository; the generated database and packages are not.
 
 ## 1. Purpose
 
@@ -59,7 +61,8 @@ of all OYP-derived fields. That is **Track B**, not this plan.
 
 ### 3.1 v0.1 — usable core
 
-- 291 seed poses from Open Yoga Poses, with stable IDs and source references.
+- 291 seed poses from Open Yoga Poses plus 49 authored records (39 missing
+  poses and 10 variations), with stable IDs and source references.
 - Normalized 20-muscle ontology.
 - Movement classification for every pose.
 - Evidence references for the 8 Cladiron routines.
@@ -69,12 +72,13 @@ of all OYP-derived fields. That is **Track B**, not this plan.
   fallback for gaps.
 - Generated `free-yoga-db-plusplus.json` + schema.
 - Validation and CI.
-- Python and Swift packages.
+- Localization schema and the 15-locale manifest.
+- Python, Swift, Kotlin, TypeScript/JavaScript, and R packages.
 
 ### 3.2 v1.0 — complete catalog
 
-- 2D media coverage for all 291 poses or an explicit “no approved media” state.
-- Localized names/instructions for the app’s supported locales.
+- 2D media coverage for all 340 poses or an explicit “no approved media” state.
+- Localized names/instructions for all 15 supported locales.
 - Full evidence review of pose-level muscle claims where evidence exists.
 - Routine coverage beyond the initial 8.
 - Published release with checksums and app integration notes.
@@ -98,6 +102,8 @@ This is the most important design decision.
 |---|---|
 | Code, schemas, tools, packages | **MIT** |
 | Original fydb++ pose records, cues, routines, annotations, evidence notes, movement taxonomy | **CC BY 4.0** |
+| Original fydb++ translations and localized text | **CC BY 4.0** |
+| Translations/adaptations of OYP-derived text | **CC BY-SA 4.0** |
 | Content copied/adapted from Open Yoga Poses | **CC BY-SA 4.0** |
 | Wikimedia Commons media | per-file CC/PD license |
 | Yoga For All media | **CC BY 4.0** |
@@ -190,7 +196,13 @@ free-yoga-db-plusplus/
     SCHEMA.md
     MEDIA-POLICY.md
     ROUTINES.md
+    MULTILINGUAL.md
     APP-INTEGRATION.md
+  translations/
+    locale-manifest.json
+    README.md
+    <locale>.json
+    instructions/
   tests/
 ```
 
@@ -212,7 +224,7 @@ free-yoga-db-plusplus/
       }
     },
     "counts": {
-      "poses": 291,
+      "poses": 340,
       "routines": 8,
       "media": 0
     },
@@ -221,6 +233,15 @@ free-yoga-db-plusplus/
       "originalAnnotations": "CC-BY-4.0",
       "openYogaPosesDerived": "CC-BY-SA-4.0",
       "database": "CC-BY-SA-4.0"
+    },
+    "localization": {
+      "defaultLocale": "en",
+      "supportedLocales": [
+        "en", "es", "de", "zh-Hans", "zh-Hant", "pt-BR", "fr",
+        "ja", "ko", "hi", "ar", "he", "ru", "nl", "it"
+      ],
+      "fallbackPolicy": "locale -> base language -> en",
+      "catalogVersion": "0.1.0"
     }
   },
   "muscleOntology": [],
@@ -289,6 +310,11 @@ Variation records add `variantOf` and `variantNote`. The base record remains
 canonical; the variation record carries only the changed shape, cues, and
 safety notes. Media `status` is `no-media`, `queued`, or `approved`.
 
+`localizedNames` is keyed by BCP-47 locale and holds `preferred`, `aliases`,
+`sourceRefs`, and `reviewStatus`. `localizedInstructions` is keyed by locale and
+holds translated description, alignment cues, modifications, cautions, and
+breath cue. See [docs/MULTILINGUAL.md](docs/MULTILINGUAL.md).
+
 ### 6.3 Routine record
 
 ```json
@@ -301,7 +327,7 @@ safety notes. Media `status` is `no-media`, `queued`, or `approved`.
   "provenance": {
     "source": "classical-surya-namaskar",
     "sourceRefs": ["fydb:routine:sunrise-salute"],
-    "license": "CC-BY-SA-4.0",
+    "license": "CC-BY-4.0",
     "changes": "5 rounds, 10-minute pacing, original cue text"
   },
   "evidence": {
@@ -326,13 +352,18 @@ safety notes. Media `status` is `no-media`, `queued`, or `approved`.
       "side": "none",
       "cue": "Move through three rounds of Surya A."
     }
-  ]
+  ],
+  "localizedRoutines": {}
 }
 ```
 
 A step has either `poseId` or `flowId`. For a flow step, `holdSec` is seconds
 per round and total time is `holdSec × rounds`. The flow record lists the
 ordered pose IDs in `data/flows/`.
+
+`localizedRoutines` is keyed by locale and holds a localized title, summary,
+source references, and review status. Step-cue localization is a later phase
+and requires stable step IDs.
 
 ### 6.4 Media record
 
@@ -695,6 +726,10 @@ Python, Swift, Kotlin/JVM, TypeScript/JavaScript, and R, plus JSON/CSV/SQLite
 exports. C, Julia, Go, Rust, Java, WebAssembly, and Kotlin Multiplatform are
 deferred until demand.
 
+All packages implement the same 15-locale fallback from
+[docs/MULTILINGUAL.md](docs/MULTILINGUAL.md): `locale -> base language -> en`.
+Localized names never replace stable pose or routine IDs.
+
 ### 13.1 Python
 
 ```python
@@ -788,9 +823,10 @@ it from fydb++.
 ### M2 — evidence and routines
 
 - Evidence reference registry.
-- 8 routine records with full steps.
+- 8 routine records with full steps. **Authored 2026-12-10.**
 - Routine-level evidence and safety IDs.
-- Validation that every step resolves.
+- Validation that every step resolves and every routine totals its minutes.
+- Localization schema and 15-locale manifest. **Authored 2026-12-10.**
 
 ### M3 — media
 
@@ -801,7 +837,8 @@ it from fydb++.
 
 ### M4 — packages and Cladiron
 
-- Python and Swift packages.
+- Python, Swift, Kotlin, TypeScript/JavaScript, and R packages.
+- 15-locale fallback APIs in every package.
 - Pinned release + checksums.
 - Cladiron integration PR.
 - Source/The Science/Attribution sheets.
@@ -809,7 +846,7 @@ it from fydb++.
 ### M5 — v1.0
 
 - Full media coverage or explicit no-media states.
-- Localization.
+- Full localization catalogs for the 15 locales.
 - Release notes and public announcement.
 
 ## 15. Risks and open decisions
@@ -836,12 +873,15 @@ it from fydb++.
 ## 16. Acceptance criteria for v0.1
 
 - `free-yoga-db-plusplus.json` validates against the schema.
-- 291 poses, 8 routines, 20-muscle ontology, movement classification.
-- Every routine step resolves to a pose.
-- Every routine has evidence and safety IDs.
+- 340 poses (291 OYP + 49 authored), 8 routines, 20-muscle ontology, movement
+  classification.
+- Every routine step resolves to a pose or flow.
+- Every routine has evidence and safety IDs and totals its declared minutes.
 - Every media record has a complete license/attribution block.
 - No NC/ND/GFDL-only media.
-- Python and Swift packages load the database.
+- The 15-locale manifest and localization schema validate.
+- Python, Swift, Kotlin, TypeScript/JavaScript, and R packages load the
+  database.
 - Cladiron can render the routine picker, source sheet, science sheet, and
   pose media from fydb++ without a network call.
 

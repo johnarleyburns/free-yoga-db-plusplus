@@ -10,9 +10,13 @@ The first-pass gaps are now authored:
   [`data/poses/authored-poses.json`](../data/poses/authored-poses.json).
 - **10 variations** are in the same bundle, each with `variantOf` and
   `variantNote`.
-- **Power Vinyasa** has a complete 45-minute, 61-step sequence in
-  [`data/routines/power-vinyasa.json`](../data/routines/power-vinyasa.json),
-  with two composite flow records under [`data/flows/`](../data/flows/).
+- **All eight routines** are in [`data/routines/`](../data/routines/), including
+  the complete 45-minute Power Vinyasa sequence and the full 90-minute Ashtanga
+  and Hot 26 records. See [ROUTINE-INDEX.md](ROUTINE-INDEX.md).
+- **Composite flows** are under [`data/flows/`](../data/flows/): Ashtanga A/B
+  and the classical 12-step Surya Namaskar.
+- The pinned OYP catalog is vendored under
+  [`data/upstream/open-yoga-poses/`](../data/upstream/open-yoga-poses/).
 
 The per-routine tables below show the resolved status (`Authored` or
 `Authored variant`) for the rows that were originally missing. The two
@@ -300,6 +304,8 @@ authored variants.
 - **Hot 26:** all 9 missing records are authored; the full 26+2 sequence is now representable.
 
 - **Restorative Sleep / Spine & Breath / Chair Yoga:** all missing records and variations are authored; no lookalike substitution is needed.
+
+- **All eight routines:** routine JSON records now exist in `data/routines/` and validate to their declared durations; see `docs/ROUTINE-INDEX.md`.
 
 
 ## Rule

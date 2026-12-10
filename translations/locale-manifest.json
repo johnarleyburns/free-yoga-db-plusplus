@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "status": "schema-ready",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "es",
+    "de",
+    "zh-Hans",
+    "zh-Hant",
+    "pt-BR",
+    "fr",
+    "ja",
+    "ko",
+    "hi",
+    "ar",
+    "he",
+    "ru",
+    "nl",
+    "it"
+  ],
+  "fallbackPolicy": "locale -> base language -> en",
+  "notes": [
+    "BCP-47 tags; use zh-Hans and zh-Hant, not bare zh.",
+    "Use he, not the deprecated iw.",
+    "Arabic and Hebrew are right-to-left and require RTL layout tests.",
+    "English remains the canonical source name and the stable identity fallback."
+  ],
+  "catalogs": {},
+  "instructionCatalogs": {},
+  "releasePolicy": "Provisional and machineTranslated pose names are allowed when marked. Safety and contraindication text must be reviewed by a native speaker with domain knowledge before release."
+}

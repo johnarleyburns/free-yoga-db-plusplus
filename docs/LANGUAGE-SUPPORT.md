@@ -100,6 +100,8 @@ because the database is JSON and the web is a first-class consumer.
 | Search/filter | Yes | Yes | Yes | Yes | Yes |
 | Evidence lookup | Yes | Yes | Yes | Yes | Yes |
 | Media/attribution lookup | Yes | Yes | Yes | Yes | Yes |
+| Localized names/instructions | Yes | Yes | Yes | Yes | Yes |
+| Locale fallback | Yes | Yes | Yes | Yes | Yes |
 | Validate references | Yes | Basic | Basic | Basic | Basic |
 | Expand flows/rounds | Yes | Yes | Yes | Yes | Later |
 | Compute routine duration | Yes | Yes | Yes | Yes | Yes |
@@ -110,6 +112,11 @@ because the database is JSON and the web is a first-class consumer.
 The JSON Schema and the Python reference are the contract. Other packages may
 ship a smaller feature surface, but they must not silently reinterpret IDs,
 licenses, durations, or evidence.
+
+All packages also implement the same localization fallback from
+[docs/MULTILINGUAL.md](MULTILINGUAL.md): `locale -> base language -> en`.
+Supported locales are `en`, `es`, `de`, `zh-Hans`, `zh-Hant`, `pt-BR`, `fr`,
+`ja`, `ko`, `hi`, `ar`, `he`, `ru`, `nl`, and `it`.
 
 ## 4. Package names and licensing
 
@@ -164,6 +171,7 @@ research groups can cite a pinned release.
 5. TypeScript/JavaScript package with generated types.
 6. R package with `jsonlite`.
 7. CSV and SQLite exports.
+8. Localization schema, 15-locale manifest, and fallback APIs in every package.
 
 ### v0.2
 

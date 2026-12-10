@@ -1,0 +1,648 @@
+{
+  "routineId": "ashtanga-primary",
+  "title": "Ashtanga Primary Series",
+  "minutes": 90,
+  "level": "advanced",
+  "intent": [
+    "strength",
+    "mobility",
+    "focus"
+  ],
+  "provenance": {
+    "source": "Traditional Ashtanga Primary Series",
+    "sourceRefs": [
+      "tradition:ashtanga-primary-series",
+      "fydb:authored:2026-12-10"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "Full 90-minute pacing; original cue text; no abridgement of the traditional order.",
+    "isExactPublishedSequence": true
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "bieber2021AshtangaMDD",
+      "ashtangaBalancePilot2015",
+      "asthangaBoneRct2015"
+    ],
+    "safetyCitationIDs": [
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "Evidence is for Ashtanga-style practice; the sequence is the full traditional Primary Series, with our own pacing and cues. School variations in side order and optional poses remain."
+  },
+  "steps": [
+    {
+      "section": "Opening",
+      "poseId": "easy",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Sit and settle the breath."
+    },
+    {
+      "section": "Opening",
+      "poseId": "mountain",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Stand at the top of the mat."
+    },
+    {
+      "section": "Surya Namaskara",
+      "flowId": "surya-namaskara-a",
+      "holdSec": 90,
+      "rounds": 5,
+      "side": "none",
+      "cue": "Five rounds of Surya A."
+    },
+    {
+      "section": "Surya Namaskara",
+      "flowId": "surya-namaskara-b",
+      "holdSec": 120,
+      "rounds": 5,
+      "side": "none",
+      "cue": "Five rounds of Surya B."
+    },
+    {
+      "section": "Standing",
+      "poseId": "big-toe",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Hold the big toes and fold."
+    },
+    {
+      "section": "Standing",
+      "poseId": "gorilla",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Fold with the hands under the feet."
+    },
+    {
+      "section": "Standing",
+      "poseId": "utthita-trikonasana",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Reach long over the front leg."
+    },
+    {
+      "section": "Standing",
+      "poseId": "utthita-trikonasana",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Reach long over the front leg."
+    },
+    {
+      "section": "Standing",
+      "poseId": "revolved-triangle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Twist from the waist and keep the spine long."
+    },
+    {
+      "section": "Standing",
+      "poseId": "revolved-triangle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Twist from the waist and keep the spine long."
+    },
+    {
+      "section": "Standing",
+      "poseId": "extended-side-angle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Stack the front knee and reach long."
+    },
+    {
+      "section": "Standing",
+      "poseId": "extended-side-angle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Stack the front knee and reach long."
+    },
+    {
+      "section": "Standing",
+      "poseId": "parivritta-parshva-konasana",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Twist and keep the chest open."
+    },
+    {
+      "section": "Standing",
+      "poseId": "parivritta-parshva-konasana",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Twist and keep the chest open."
+    },
+    {
+      "section": "Standing",
+      "poseId": "wide-legged-forward-bend-i",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Prasarita A: fold with a long spine."
+    },
+    {
+      "section": "Standing",
+      "poseId": "wide-legged-forward-bend-ii",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Prasarita B: hands on the hips."
+    },
+    {
+      "section": "Standing",
+      "poseId": "wide-legged-forward-bend-iv",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Prasarita C: clasp the hands behind."
+    },
+    {
+      "section": "Standing",
+      "poseId": "wide-legged-forward-bend-iii",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Prasarita D: hold the ankles."
+    },
+    {
+      "section": "Standing",
+      "poseId": "pyramid",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Hinge forward with a long spine."
+    },
+    {
+      "section": "Standing",
+      "poseId": "pyramid",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Hinge forward with a long spine."
+    },
+    {
+      "section": "Standing",
+      "poseId": "standing-hand-to-big-toe",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Hold the big toe and stand tall."
+    },
+    {
+      "section": "Standing",
+      "poseId": "standing-hand-to-big-toe",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Hold the big toe and stand tall."
+    },
+    {
+      "section": "Standing",
+      "poseId": "extended-standing-hand-to-big-toe",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Open the leg to the side."
+    },
+    {
+      "section": "Standing",
+      "poseId": "extended-standing-hand-to-big-toe",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Open the leg to the side."
+    },
+    {
+      "section": "Standing",
+      "poseId": "utthita-hasta-padangusthasana-c",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Lift the leg forward, hands on the hips."
+    },
+    {
+      "section": "Standing",
+      "poseId": "utthita-hasta-padangusthasana-c",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Lift the leg forward, hands on the hips."
+    },
+    {
+      "section": "Standing",
+      "poseId": "standing-half-bound-lotus-forward-bend",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Bind half lotus and fold."
+    },
+    {
+      "section": "Standing",
+      "poseId": "standing-half-bound-lotus-forward-bend",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Bind half lotus and fold."
+    },
+    {
+      "section": "Standing",
+      "poseId": "chair",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Sit back and reach the arms up."
+    },
+    {
+      "section": "Standing",
+      "poseId": "warrior-i",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Square the hips and lift the chest."
+    },
+    {
+      "section": "Standing",
+      "poseId": "warrior-i",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Square the hips and lift the chest."
+    },
+    {
+      "section": "Standing",
+      "poseId": "warrior-ii",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Stack the front knee and reach wide."
+    },
+    {
+      "section": "Standing",
+      "poseId": "warrior-ii",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Stack the front knee and reach wide."
+    },
+    {
+      "section": "Seated",
+      "poseId": "staff",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Sit tall and lengthen the spine."
+    },
+    {
+      "section": "Seated",
+      "poseId": "seated-forward-bend-i",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Paschimottanasana A: hold the feet."
+    },
+    {
+      "section": "Seated",
+      "poseId": "seated-forward-bend-ii",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Paschimottanasana B: hold the outer feet."
+    },
+    {
+      "section": "Seated",
+      "poseId": "seated-forward-bend-iii",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Paschimottanasana C: clasp the wrist."
+    },
+    {
+      "section": "Seated",
+      "poseId": "paschimottanasana-d",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Paschimottanasana D: wrist beyond the feet."
+    },
+    {
+      "section": "Seated",
+      "poseId": "upward-plank",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Purvottanasana: press the hips up."
+    },
+    {
+      "section": "Seated",
+      "poseId": "seated-half-bound-lotus-forward-bend",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Bind half lotus and fold."
+    },
+    {
+      "section": "Seated",
+      "poseId": "seated-half-bound-lotus-forward-bend",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Bind half lotus and fold."
+    },
+    {
+      "section": "Seated",
+      "poseId": "trianga-mukhaikapada-paschimottanasana",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Fold with one leg bent back."
+    },
+    {
+      "section": "Seated",
+      "poseId": "trianga-mukhaikapada-paschimottanasana",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Fold with one leg bent back."
+    },
+    {
+      "section": "Seated",
+      "poseId": "head-to-knee",
+      "holdSec": 70,
+      "side": "right",
+      "cue": "Janu Sirsasana A: fold over the straight leg."
+    },
+    {
+      "section": "Seated",
+      "poseId": "head-to-knee",
+      "holdSec": 70,
+      "side": "left",
+      "cue": "Janu Sirsasana A: fold over the straight leg."
+    },
+    {
+      "section": "Seated",
+      "poseId": "head-to-knee-ii",
+      "holdSec": 70,
+      "side": "right",
+      "cue": "Janu Sirsasana B: foot on the inner thigh."
+    },
+    {
+      "section": "Seated",
+      "poseId": "head-to-knee-ii",
+      "holdSec": 70,
+      "side": "left",
+      "cue": "Janu Sirsasana B: foot on the inner thigh."
+    },
+    {
+      "section": "Seated",
+      "poseId": "head-to-knee-iii",
+      "holdSec": 70,
+      "side": "right",
+      "cue": "Janu Sirsasana C: foot on the opposite thigh."
+    },
+    {
+      "section": "Seated",
+      "poseId": "head-to-knee-iii",
+      "holdSec": 70,
+      "side": "left",
+      "cue": "Janu Sirsasana C: foot on the opposite thigh."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-i",
+      "holdSec": 50,
+      "side": "right",
+      "cue": "Marichyasana A: bind and fold."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-i",
+      "holdSec": 50,
+      "side": "left",
+      "cue": "Marichyasana A: bind and fold."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-ii",
+      "holdSec": 50,
+      "side": "right",
+      "cue": "Marichyasana B: half lotus and bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-ii",
+      "holdSec": 50,
+      "side": "left",
+      "cue": "Marichyasana B: half lotus and bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-iii",
+      "holdSec": 50,
+      "side": "right",
+      "cue": "Marichyasana C: twist and bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-iii",
+      "holdSec": 50,
+      "side": "left",
+      "cue": "Marichyasana C: twist and bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-iv",
+      "holdSec": 50,
+      "side": "right",
+      "cue": "Marichyasana D: half lotus, twist, bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "sage-marichis-iv",
+      "holdSec": 50,
+      "side": "left",
+      "cue": "Marichyasana D: half lotus, twist, bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "boat",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Navasana: lift the chest and hold five rounds.",
+      "rounds": 5
+    },
+    {
+      "section": "Seated",
+      "poseId": "shoulder-pressing",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Bhujapidasana: press the shoulders and balance."
+    },
+    {
+      "section": "Seated",
+      "poseId": "tortoise",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Kurmasana: fold under the arms."
+    },
+    {
+      "section": "Seated",
+      "poseId": "supta-kurmasana",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Cross the ankles behind the head and bind."
+    },
+    {
+      "section": "Seated",
+      "poseId": "embryo-in-womb",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Garbha Pindasana: roll the lotus."
+    },
+    {
+      "section": "Seated",
+      "poseId": "rooster",
+      "holdSec": 20,
+      "side": "none",
+      "cue": "Kukkutasana: lift the lotus on the arms."
+    },
+    {
+      "section": "Seated",
+      "poseId": "bound-angle",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Baddha Konasana: sit tall."
+    },
+    {
+      "section": "Seated",
+      "poseId": "wide-seated-fold",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Upavistha Konasana A: fold wide."
+    },
+    {
+      "section": "Seated",
+      "poseId": "upavistha-konasana-b",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Upavistha Konasana B: balance on the sit bones."
+    },
+    {
+      "section": "Seated",
+      "poseId": "supta-konasana",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Roll back and open the legs wide."
+    },
+    {
+      "section": "Seated",
+      "poseId": "supine-hand-to-big-toe",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Hold the big toe and lengthen the leg."
+    },
+    {
+      "section": "Seated",
+      "poseId": "supine-hand-to-big-toe",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Hold the big toe and lengthen the leg."
+    },
+    {
+      "section": "Seated",
+      "poseId": "ubhaya-padangusthasana",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Balance and hold both big toes."
+    },
+    {
+      "section": "Seated",
+      "poseId": "urdhva-mukha-paschimottanasana",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Fold while balancing on the sit bones."
+    },
+    {
+      "section": "Seated",
+      "poseId": "setu-bandhasana",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Bridge onto the head with control."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "wheel",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Urdhva Dhanurasana: three rounds.",
+      "rounds": 3
+    },
+    {
+      "section": "Backbends",
+      "poseId": "seated-forward-bend-i",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Counterpose: fold forward."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "supported-shoulder-stand",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Salamba Sarvangasana: balance on the shoulders."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "plow",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Halasana: lower the feet overhead."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "deaf-mans",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Karnapidasana: knees beside the ears."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "urdhva-padmasana",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Urdhva Padmasana: lotus in shoulderstand."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "pindasana",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Pindasana: fold the lotus to the chest."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "fish",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Matsyasana: open the chest."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "uttana-padasana",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Uttana Padasana: extend the arms and legs."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "supported-headstand",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Sirsasana: balance on the forearms and head."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "baddha-padmasana",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Baddha Padmasana: bind the lotus."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "yoga-mudra",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Yoga Mudra: fold in the bind."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "lotus",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Padmasana: sit and breathe."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "utpluthi",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Utpluthi: lift the lotus."
+    },
+    {
+      "section": "Finishing",
+      "poseId": "corpse",
+      "holdSec": 200,
+      "side": "none",
+      "cue": "Savasana: rest."
+    }
+  ]
+}

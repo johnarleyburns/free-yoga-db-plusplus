@@ -9,6 +9,28 @@
       "poses": 49,
       "missingPoseRecords": 39,
       "variations": 10
+    },
+    "localization": {
+      "defaultLocale": "en",
+      "supportedLocales": [
+        "en",
+        "es",
+        "de",
+        "zh-Hans",
+        "zh-Hant",
+        "pt-BR",
+        "fr",
+        "ja",
+        "ko",
+        "hi",
+        "ar",
+        "he",
+        "ru",
+        "nl",
+        "it"
+      ],
+      "fallbackPolicy": "locale -> base language -> en",
+      "status": "schema-ready; translations pending"
     }
   },
   "poses": {

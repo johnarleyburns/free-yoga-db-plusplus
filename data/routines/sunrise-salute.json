@@ -1,0 +1,42 @@
+{
+  "routineId": "sunrise-salute",
+  "title": "Sunrise Salute",
+  "minutes": 10,
+  "level": "beginner",
+  "intent": [
+    "mobility",
+    "warm_up"
+  ],
+  "provenance": {
+    "source": "Classical 12-step Surya Namaskar",
+    "sourceRefs": [
+      "tradition:surya-namaskar",
+      "fydb:authored:2026-12-10"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "5 rounds; 10-minute pacing; original cue text.",
+    "isExactPublishedSequence": false
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "suryaNamaskarSystematicReview2026",
+      "stec2023SuryaStress",
+      "suryaNamaskarRct2025"
+    ],
+    "safetyCitationIDs": [
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "Evidence is for Surya Namaskar-style practice; this is the classical 12-step cycle, not Ashtanga A/B."
+  },
+  "steps": [
+    {
+      "section": "Practice",
+      "flowId": "surya-namaskar-classical",
+      "holdSec": 120,
+      "rounds": 5,
+      "side": "none",
+      "cue": "Move through five slow rounds, one breath per transition."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "routineId": "evening-yin",
+  "title": "Evening Yin",
+  "minutes": 30,
+  "level": "restorative",
+  "intent": [
+    "mobility",
+    "sleep",
+    "stress"
+  ],
+  "provenance": {
+    "source": "Original composition using Yin archetypes",
+    "sourceRefs": [
+      "tradition:yin-yoga",
+      "fydb:authored:2026-12-10"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "Six five-minute holds; original cue text; no published flow reproduced.",
+    "isExactPublishedSequence": false
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "yinYogaRct2018",
+      "hylander2017YinYomi",
+      "yinYogaAnxietyRct2024"
+    ],
+    "safetyCitationIDs": [
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "Evidence is for Yin-style practice; this is an original 30-minute composition, not a published sequence."
+  },
+  "steps": [
+    {
+      "section": "Yin",
+      "poseId": "bound-angle",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Let the knees fall open and breathe into the inner thighs."
+    },
+    {
+      "section": "Yin",
+      "poseId": "sphinx",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Press the forearms down and keep the low back long."
+    },
+    {
+      "section": "Yin",
+      "poseId": "half-shoelace-right",
+      "holdSec": 300,
+      "side": "right",
+      "cue": "Fold over the right leg with a long spine."
+    },
+    {
+      "section": "Yin",
+      "poseId": "half-shoelace-left",
+      "holdSec": 300,
+      "side": "left",
+      "cue": "Fold over the left leg with a long spine."
+    },
+    {
+      "section": "Yin",
+      "poseId": "yin-dragonfly",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Widen the legs and soften into the fold."
+    },
+    {
+      "section": "Yin",
+      "poseId": "corpse",
+      "holdSec": 300,
+      "side": "none",
+      "cue": "Let the whole body settle."
+    }
+  ]
+}

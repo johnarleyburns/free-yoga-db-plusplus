@@ -38,6 +38,10 @@ loads them from fydb++.
 | flow step | `steps[].flowId` + `data/flows/` record |
 | step rounds | `steps[].rounds`; total time is `holdSec × rounds` |
 | pose variation | `poses[poseId].variantOf` + `variantNote` |
+| localized pose name | `poses[poseId].localizedNames[locale]` |
+| localized instructions | `poses[poseId].localizedInstructions[locale]` |
+| localized routine | `routines[routineId].localizedRoutines[locale]` |
+| locale fallback | `locale -> base language -> en` |
 | `RoutineProvenance` | `routines[routineId].provenance` |
 | `scienceCitationIDs` | `routines[routineId].evidence.scienceCitationIDs` |
 | `safetyCitationIDs` | `routines[routineId].evidence.safetyCitationIDs` |
