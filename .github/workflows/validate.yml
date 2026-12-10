@@ -39,7 +39,7 @@ jobs:
         run: cd packages/kotlin/fydbpp && ./gradlew test --console=plain --no-daemon
 
   swift:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: swift-actions/setup-swift@v2
