@@ -1,27 +1,29 @@
+find_up <- function(relative) {
+  directory <- normalizePath(getwd())
+  for (index in seq_len(10)) {
+    candidate <- file.path(directory, relative)
+    if (file.exists(candidate)) return(normalizePath(candidate))
+    parent <- dirname(directory)
+    if (identical(parent, directory)) break
+    directory <- parent
+  }
+  ""
+}
+
 preview_path <- function() {
-  candidates <- c(
-    Sys.getenv("FYDBPP_PREVIEW", unset = ""),
-    "../../../generated/free-yoga-db-plusplus.preview.json",
-    "../../../../generated/free-yoga-db-plusplus.preview.json",
-    "generated/free-yoga-db-plusplus.preview.json"
-  )
-  candidates <- candidates[nzchar(candidates)]
-  existing <- candidates[file.exists(candidates)]
-  if (length(existing) == 0) testthat::skip("preview database not found")
-  normalizePath(existing[1])
+  configured <- Sys.getenv("FYDBPP_PREVIEW", unset = "")
+  if (nzchar(configured) && file.exists(configured)) return(normalizePath(configured))
+  found <- find_up("generated/free-yoga-db-plusplus.preview.json")
+  if (!nzchar(found)) testthat::skip("preview database not found")
+  found
 }
 
 parity_path <- function() {
-  candidates <- c(
-    Sys.getenv("FYDBPP_PARITY", unset = ""),
-    "../../../fixtures/parity.json",
-    "../../../../fixtures/parity.json",
-    "fixtures/parity.json"
-  )
-  candidates <- candidates[nzchar(candidates)]
-  existing <- candidates[file.exists(candidates)]
-  if (length(existing) == 0) testthat::skip("parity fixture not found")
-  normalizePath(existing[1])
+  configured <- Sys.getenv("FYDBPP_PARITY", unset = "")
+  if (nzchar(configured) && file.exists(configured)) return(normalizePath(configured))
+  found <- find_up("fixtures/parity.json")
+  if (!nzchar(found)) testthat::skip("parity fixture not found")
+  found
 }
 
 test_that("loads the preview database", {
