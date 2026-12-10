@@ -152,7 +152,7 @@ EVIDENCE_IDS = {
     "pina2021VinyasaAcute",
     "bieber2021AshtangaMDD",
     "ashtangaBalancePilot2015",
-    "asthangaBoneRct2015",
+    "ashtangaBoneRct2015",
     "hotYogaSystematicReview2025",
     "bikramDepressionRct2021",
     "hunter2018BikramHeart",

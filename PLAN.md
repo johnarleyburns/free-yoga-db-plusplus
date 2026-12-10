@@ -1,8 +1,9 @@
 # Free Yoga DB++ — creation plan
 
-Status: planning and partial content authoring. The authored pose records,
-eight routine JSON records, composite flows, OYP snapshot, and validation
-tooling are in the repository; the generated database and packages are not.
+Status: planning and partial implementation. The authored pose records, eight
+routine JSON records, composite flows, OYP snapshot, validation tooling, and a
+generated preview database are in the repository; release packages and
+translations are not.
 
 ## 1. Purpose
 
@@ -458,12 +459,17 @@ seated
 supine
 prone
 kneeling
+floor
 inverted
 arm_balance
 chair
 transition
 breath
 ```
+
+`floor` is a generic OYP category for records that cannot yet be resolved to
+seated, supine, prone, or kneeling. The preview database marks those records
+provisional; refine them before v0.1.
 
 ### 8.2 Movement patterns
 
@@ -815,10 +821,10 @@ it from fydb++.
 ### M1 — schema and import
 
 - JSON Schema.
-- OYP import tool with source hash.
-- Pose ID/name/Sanskrit normalization.
-- Muscle mapping resource.
-- First generated database with 291 poses and no media.
+- OYP import tool with source hash. **Preview import added.**
+- Pose ID/name/Sanskrit normalization. **Preview mapping added.**
+- Muscle mapping resource. **75-label mapping added.**
+- First generated database with 340 poses and no media. **Preview generated.**
 
 ### M2 — evidence and routines
 

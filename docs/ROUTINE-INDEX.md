@@ -14,7 +14,7 @@ variation, or a composite flow.
 | `chair-yoga` | Chair Yoga | 30 | 1800 | 25 | beginner | yao2023ChairYogaOA, park2017ChairYogaOA |
 | `restorative-sleep` | Restorative Sleep | 45 | 2700 | 27 | all-levels | mustian2013YogasSleep |
 | `power-vinyasa` | Power Vinyasa | 45 | 2700 | 61 | intermediate | vinyasaAcuteCrossover2023, vinyasaSleepPilot2026, pina2021VinyasaAcute |
-| `ashtanga-primary` | Ashtanga Primary Series | 90 | 5400 | 87 | advanced | bieber2021AshtangaMDD, ashtangaBalancePilot2015, asthangaBoneRct2015 |
+| `ashtanga-primary` | Ashtanga Primary Series | 90 | 5400 | 87 | advanced | bieber2021AshtangaMDD, ashtangaBalancePilot2015, ashtangaBoneRct2015 |
 | `hot-26` | Hot 26 | 90 | 5400 | 71 | intermediate-hot | hotYogaSystematicReview2025, bikramDepressionRct2021, hunter2018BikramHeart, hui2022HotYogaWellbeing |
 
 ## Sequence sources

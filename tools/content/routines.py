@@ -258,7 +258,7 @@ def ashtanga_primary() -> dict:
         "Traditional Ashtanga Primary Series",
         ["tradition:ashtanga-primary-series", "fydb:authored:2026-12-10"],
         "Full 90-minute pacing; original cue text; no abridgement of the traditional order.",
-        ["bieber2021AshtangaMDD", "ashtangaBalancePilot2015", "asthangaBoneRct2015"],
+        ["bieber2021AshtangaMDD", "ashtangaBalancePilot2015", "ashtangaBoneRct2015"],
         ["yogaAdverseEventsReview2013"],
         "Evidence is for Ashtanga-style practice; the sequence is the full traditional Primary Series, with our own pacing and cues. School variations in side order and optional poses remain.",
         sections,

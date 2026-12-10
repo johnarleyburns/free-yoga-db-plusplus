@@ -1,0 +1,582 @@
+{
+  "schemaVersion": "0.1.0",
+  "source": "Open Yoga Poses free-text muscle labels",
+  "ontology": [
+    "abdominals",
+    "abductors",
+    "adductors",
+    "biceps",
+    "calves",
+    "chest",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lats",
+    "lower_back",
+    "middle_back",
+    "neck",
+    "quadriceps",
+    "shoulders",
+    "traps",
+    "triceps",
+    "tibialis",
+    "rotator_cuff",
+    "hip_flexors"
+  ],
+  "role": "direct",
+  "confidence": "low",
+  "reviewStatus": "provisional",
+  "mappings": {
+    "IT band": {
+      "muscles": [
+        "abductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "abdomen": {
+      "muscles": [
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "abdominals": {
+      "muscles": [
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "adductors": {
+      "muscles": [
+        "adductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "ankles": {
+      "muscles": [
+        "calves",
+        "tibialis"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "ankles and feet": {
+      "muscles": [
+        "calves",
+        "tibialis"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "arms": {
+      "muscles": [
+        "biceps",
+        "triceps",
+        "shoulders"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "back": {
+      "muscles": [
+        "middle_back",
+        "lats"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "balance": {
+      "muscles": [],
+      "reviewStatus": "unmapped",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "belly": {
+      "muscles": [
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "calves": {
+      "muscles": [
+        "calves"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "chest": {
+      "muscles": [
+        "chest"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "chest (passive)": {
+      "muscles": [
+        "chest"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "core": {
+      "muscles": [
+        "abdominals",
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "core (light)": {
+      "muscles": [
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "diaphragm": {
+      "muscles": [
+        "abdominals",
+        "chest"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "erector spinae": {
+      "muscles": [
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "external rotators": {
+      "muscles": [
+        "glutes",
+        "shoulders"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "face": {
+      "muscles": [],
+      "reviewStatus": "unmapped",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "feet": {
+      "muscles": [
+        "tibialis",
+        "calves"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "forearms": {
+      "muscles": [
+        "forearms"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "full-body release": {
+      "muscles": [],
+      "reviewStatus": "unmapped",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "glutes": {
+      "muscles": [
+        "glutes"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "groin": {
+      "muscles": [
+        "adductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hamstrings": {
+      "muscles": [
+        "hamstrings"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hamstrings (passive)": {
+      "muscles": [
+        "hamstrings"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hip external rotators": {
+      "muscles": [
+        "glutes",
+        "abductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hip flexors": {
+      "muscles": [
+        "hip_flexors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hip rotators": {
+      "muscles": [
+        "glutes",
+        "abductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hip stabilizers": {
+      "muscles": [
+        "glutes",
+        "abductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "hips": {
+      "muscles": [
+        "glutes",
+        "hip_flexors",
+        "adductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "inner thighs": {
+      "muscles": [
+        "adductors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "intercostals": {
+      "muscles": [
+        "chest"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "knees": {
+      "muscles": [
+        "quadriceps",
+        "hamstrings"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "latissimus dorsi": {
+      "muscles": [
+        "lats"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "lats": {
+      "muscles": [
+        "lats"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "legs": {
+      "muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "low back": {
+      "muscles": [
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "low back (passive)": {
+      "muscles": [
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "lower back": {
+      "muscles": [
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "neck": {
+      "muscles": [
+        "neck"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "nervous system": {
+      "muscles": [],
+      "reviewStatus": "unmapped",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "obliques": {
+      "muscles": [
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "outer hips": {
+      "muscles": [
+        "abductors",
+        "glutes"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "pelvic floor (relax)": {
+      "muscles": [],
+      "reviewStatus": "unmapped",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "piriformis": {
+      "muscles": [
+        "glutes"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "postural back": {
+      "muscles": [
+        "lower_back",
+        "middle_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "postural back (passive)": {
+      "muscles": [
+        "lower_back",
+        "middle_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "postural muscles": {
+      "muscles": [
+        "lower_back",
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "psoas": {
+      "muscles": [
+        "hip_flexors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "quadriceps": {
+      "muscles": [
+        "quadriceps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "quads": {
+      "muscles": [
+        "quadriceps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "rear shoulders": {
+      "muscles": [
+        "shoulders",
+        "traps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "rhomboids": {
+      "muscles": [
+        "middle_back",
+        "traps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "shin muscles": {
+      "muscles": [
+        "tibialis",
+        "calves"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "shins": {
+      "muscles": [
+        "tibialis",
+        "calves"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "shoulders": {
+      "muscles": [
+        "shoulders"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "shoulders (passive)": {
+      "muscles": [
+        "shoulders"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "shoulders and arms": {
+      "muscles": [
+        "shoulders",
+        "biceps",
+        "triceps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "side body": {
+      "muscles": [
+        "lats",
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "spinal erectors": {
+      "muscles": [
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "spinal extensors": {
+      "muscles": [
+        "lower_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "spinal flexors": {
+      "muscles": [
+        "abdominals",
+        "hip_flexors"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "spinal rotators": {
+      "muscles": [
+        "lower_back",
+        "abdominals"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "spine": {
+      "muscles": [
+        "lower_back",
+        "middle_back"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "standing leg glutes and quads": {
+      "muscles": [
+        "glutes",
+        "quadriceps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "standing-leg glutes": {
+      "muscles": [
+        "glutes"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "throat": {
+      "muscles": [
+        "neck"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "throat (soft)": {
+      "muscles": [
+        "neck"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "tongue": {
+      "muscles": [],
+      "reviewStatus": "unmapped",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "triceps": {
+      "muscles": [
+        "triceps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "upper back": {
+      "muscles": [
+        "middle_back",
+        "traps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "whole front line": {
+      "muscles": [
+        "abdominals",
+        "chest",
+        "quadriceps"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "wrists": {
+      "muscles": [
+        "forearms"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    },
+    "wrists and forearms": {
+      "muscles": [
+        "forearms"
+      ],
+      "reviewStatus": "provisional",
+      "note": "Original OYP free-text label mapped to the 20-muscle ontology; not an EMG claim."
+    }
+  },
+  "notes": [
+    "Empty mappings are non-muscle labels such as balance, nervous system, face, or full-body release. They are retained in the source but not converted into muscle claims."
+  ]
+}

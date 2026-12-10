@@ -3,10 +3,11 @@
 An open, evidence-audited yoga database for apps, teachers, researchers, and
 software.
 
-Status: **planning and content authoring**. The repository contains the design
-plan, the 49 authored pose records, all eight routine records, the pinned Open
-Yoga Poses snapshot, and validation tooling. The generated database and
-language packages are still pending.
+Status: **planning, content authoring, and preview build**. The repository
+contains the design plan, the 49 authored pose records, all eight routine
+records, the pinned Open Yoga Poses snapshot, validation tooling, and a
+generated preview database. The release database and language packages are
+still pending.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,
@@ -37,6 +38,8 @@ first-party catalog adds the 8 full-length Cladiron routines.
   Kotlin, TypeScript/JavaScript, and R packages, plus CSV/SQLite exports.
 - [docs/MULTILINGUAL.md](docs/MULTILINGUAL.md) — 15 locales, fallback, review
   status, and translation workflow.
+- [docs/GENERATED-DATABASE.md](docs/GENERATED-DATABASE.md) — preview build,
+  counts, provisional status, and release path.
 - [docs/APP-INTEGRATION.md](docs/APP-INTEGRATION.md) — how Cladiron consumes it.
 
 ## License summary
