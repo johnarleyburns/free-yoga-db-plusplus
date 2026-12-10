@@ -7,6 +7,8 @@ build/
 dist/
 *.egg-info/
 .pytest_cache/
+.gradle/
+.kotlin/
 media/full/
 media/thumbs/
 generated/*
