@@ -17,6 +17,7 @@ first-party catalog adds the 8 full-length Cladiron routines.
 ## Read this first
 
 - [PLAN.md](PLAN.md) — scope, data model, content pipeline, routines, releases.
+- [LICENSE-CONTENT.md](LICENSE-CONTENT.md) — the short content-license map.
 - [docs/LICENSING.md](docs/LICENSING.md) — the license split and why the
   database cannot be MIT-only.
 - [docs/SCHEMA.md](docs/SCHEMA.md) — planned JSON shape.
