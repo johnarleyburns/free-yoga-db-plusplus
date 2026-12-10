@@ -93,6 +93,27 @@ artifact against
   are not translated.
 - **Teacher review** of authored cues is still required.
 
+## Release candidate
+
+```sh
+make release-candidate
+```
+
+This runs `build` and `validate`, then writes a checksummed directory under
+`dist/free-yoga-db-plusplus-<schemaVersion>-<releaseStatus>/` containing:
+
+- `free-yoga-db-plusplus.json`
+- `free-yoga-db-plusplus.schema.json`
+- `VERSION.json` (schema version, status, git commit, counts, locales)
+- `ATTRIBUTION.json` (source, evidence, and media attribution)
+- `LICENSES/` (MIT, CC BY 4.0, CC BY-SA 4.0, CC0)
+- `README.md` and `SHA256SUMS`
+
+The builder refuses a dirty working tree, requires `--allow-preview` for a
+preview database, and runs all four validators first. `dist/` is gitignored;
+publish the directory as a release asset when the legal and content gates
+close.
+
 ## Why commit a preview
 
 The preview makes the pipeline reproducible and reviewable before a release.

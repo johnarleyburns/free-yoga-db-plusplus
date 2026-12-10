@@ -1,0 +1,59 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  data-python-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependency
+        run: python3 -m pip install jsonschema
+      - name: Build generated database
+        run: make build
+      - name: Validate database, translations, media, and schema
+        run: make validate
+      - name: Test Python package
+        run: PYTHONPATH=packages/python python3 -m unittest discover -s packages/python/tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test TypeScript/JavaScript package
+        run: cd packages/typescript && node --test
+
+  kotlin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Test Kotlin package
+        run: cd packages/kotlin/fydbpp && ./gradlew test --console=plain --no-daemon
+
+  swift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "6.0"
+      - name: Test Swift package
+        run: cd packages/swift/FreeYogaDBPlusPlus && swift test
+
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+      - name: Install R dependencies
+        run: Rscript -e 'install.packages(c("jsonlite", "testthat"))'
+      - name: Test R package
+        run: cd packages/r/fydbpp && Rscript -e 'testthat::test_local()'

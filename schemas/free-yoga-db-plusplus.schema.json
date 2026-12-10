@@ -43,7 +43,35 @@
       "type": "object",
       "additionalProperties": { "$ref": "#/$defs/media" }
     },
-    "translations": { "type": "object" }
+    "translations": {
+      "type": "object",
+      "required": ["manifest"],
+      "properties": {
+        "manifest": { "$ref": "#/$defs/translationManifest" },
+        "catalogs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": { "$ref": "#/$defs/localizedName" }
+          }
+        },
+        "instructionCatalogs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": { "$ref": "#/$defs/localizedInstructions" }
+          }
+        },
+        "routineCatalogs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": { "$ref": "#/$defs/localizedRoutine" }
+          }
+        }
+      },
+      "additionalProperties": true
+    }
   },
   "additionalProperties": true,
   "$defs": {
@@ -104,6 +132,27 @@
         "summary": { "type": "string" },
         "sourceRefs": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
         "reviewStatus": { "$ref": "#/$defs/reviewStatus" }
+      },
+      "additionalProperties": true
+    },
+    "translationManifest": {
+      "type": "object",
+      "required": ["schemaVersion", "defaultLocale", "supportedLocales", "fallbackPolicy"],
+      "properties": {
+        "schemaVersion": { "type": "string" },
+        "status": { "type": "string" },
+        "defaultLocale": { "$ref": "#/$defs/locale" },
+        "supportedLocales": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/locale" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "fallbackPolicy": { "type": "string" },
+        "catalogs": { "type": "object" },
+        "instructionCatalogs": { "type": "object" },
+        "releasePolicy": { "type": "string" },
+        "notes": { "type": "array", "items": { "type": "string" } }
       },
       "additionalProperties": true
     },

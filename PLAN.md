@@ -850,7 +850,7 @@ it from fydb++.
   reference packages added 2026-12-10.**
 - CSV and SQLite exports. **Python exporter added.**
 - 15-locale fallback APIs in every package.
-- Pinned release + checksums.
+- Pinned release + checksums. **Release-candidate builder added 2026-12-10.**
 - Cladiron integration PR.
 - Source/The Science/Attribution sheets.
 

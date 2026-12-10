@@ -43,6 +43,17 @@ first-party catalog adds the 8 full-length Cladiron routines.
 - [docs/GENERATED-DATABASE.md](docs/GENERATED-DATABASE.md) — preview build,
   counts, provisional status, and release path.
 - [docs/APP-INTEGRATION.md](docs/APP-INTEGRATION.md) — how Cladiron consumes it.
+- [`.github/workflows/validate.yml`](.github/workflows/validate.yml) — CI for
+  the database, translations, media, and all five packages.
+
+## Build, validate, package
+
+```sh
+make build              # rebuild authored content and the preview database
+make validate           # schema, references, translations, media, licenses
+make test               # Python, TypeScript/JavaScript, Kotlin, Swift, R
+make release-candidate  # checksummed preview artifact under dist/
+```
 
 ## License summary
 

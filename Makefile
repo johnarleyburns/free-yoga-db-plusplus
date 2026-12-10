@@ -1,4 +1,4 @@
-.PHONY: build validate test
+.PHONY: build validate test release-candidate
 
 SWIFT ?= $(shell command -v swift 2>/dev/null || { test -x "$$HOME/.local/share/swiftly/bin/swift" && echo "$$HOME/.local/share/swiftly/bin/swift"; })
 
@@ -13,6 +13,9 @@ validate:
 	python3 tools/validate_translations.py
 	python3 tools/audit_media.py
 	python3 tools/validate_schema.py
+
+release-candidate: build validate
+	python3 tools/build_release.py --allow-preview
 
 test:
 	PYTHONPATH=packages/python python3 -m unittest discover -s packages/python/tests -v
