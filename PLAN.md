@@ -612,6 +612,11 @@ Rules:
 - Routines carry provenance, evidence, safety IDs, and media.
 - Cues are original fydb++ text; do not copy OYP cues or third-party dialogue.
 
+**Coverage status:** [docs/POSE-COVERAGE.md](docs/POSE-COVERAGE.md) maps every
+documented step to OYP. First pass: **39 pose records missing**, **10
+variations to add/verify**, and **Power Vinyasa has no pose-by-pose sequence
+yet**. The routines are not shippable until those gaps close.
+
 ## 12. Validation and CI
 
 ### 12.1 Schema validation

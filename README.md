@@ -23,6 +23,8 @@ first-party catalog adds the 8 full-length Cladiron routines.
 - [docs/SCHEMA.md](docs/SCHEMA.md) — planned JSON shape.
 - [docs/MEDIA-POLICY.md](docs/MEDIA-POLICY.md) — Wikimedia/Yoga For All rules.
 - [docs/ROUTINES.md](docs/ROUTINES.md) — the eight full-length routines to port.
+- [docs/POSE-COVERAGE.md](docs/POSE-COVERAGE.md) — every routine step mapped to
+  Open Yoga Poses, with the missing records/variations flagged.
 - [docs/APP-INTEGRATION.md](docs/APP-INTEGRATION.md) — how Cladiron consumes it.
 
 ## License summary

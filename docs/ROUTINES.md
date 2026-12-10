@@ -15,6 +15,12 @@ first-party fydb++ routine records.
 | `spine-breath-reset` | Spine & Breath Reset | 20 | all-levels | Exact 20-min GAD-trial home sequence | `simon2021KundaliniGAD`, `hofmann2015KundaliniProtocol` |
 | `chair-yoga` | Chair Yoga | 30 | beginner | Condensed Yao 2023 chair session | `yao2023ChairYogaOA`, `park2017ChairYogaOA` |
 
+## Coverage gap
+
+[docs/POSE-COVERAGE.md](POSE-COVERAGE.md) maps every documented step to Open
+Yoga Poses. First pass: **39 missing pose records**, **10 variations to
+add/verify**, and **Power Vinyasa has no pose-by-pose sequence yet**.
+
 ## Porting rules
 
 1. **No abridgement.** Ashtanga Primary Series and Hot 26 stay full length.
