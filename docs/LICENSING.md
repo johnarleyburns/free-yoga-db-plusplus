@@ -33,6 +33,35 @@ If a permissive database is a hard requirement, do **not** copy OYP catalog
 fields. Run a clean-room rewrite (Track B): use OYP only as a reference and
 author new names, descriptions, cues, and classifications.
 
+### 2.1 Can the library be MIT while the database is CC BY-SA?
+
+**Yes.** That is the default model:
+
+- `packages/`, `tools/`, `schemas/`, and other code are MIT;
+- `data/`, `generated/free-yoga-db-plusplus.json`, and `media/` are content,
+  under CC BY-SA 4.0 or the per-file media license;
+- MIT code may read, validate, and serve CC BY-SA data;
+- the data does **not** become MIT because the loader is MIT;
+- the code does **not** become CC BY-SA because it reads the data.
+
+The boundary matters:
+
+1. **Code-only package:** `FreeYogaDBPlusPlus` (MIT) contains loaders, schema
+   types, and validation. It ships no database records. This is clean MIT.
+2. **Data package:** `FreeYogaDBPlusPlusData` (CC BY-SA 4.0) contains the
+   generated database and media manifest. This is clearly content-licensed.
+3. **Combined package:** if one package embeds both, its metadata must say
+   “MIT code; CC BY-SA 4.0 data,” and downstream users must comply with both.
+   Do not label the combined package “MIT” without qualification.
+4. **Fixtures/tests:** any test fixture copied/adapted from OYP is CC BY-SA 4.0
+   and must be tagged as such.
+5. **Generated code from data:** do not generate Swift/Python source that
+   embeds OYP-derived text into an MIT-only source file. Load it from the data
+   package at runtime instead.
+
+This split is why the repo can have an MIT library and a CC BY-SA database at
+the same time.
+
 ## 3. Required attribution
 
 ### Open Yoga Poses

@@ -3,7 +3,8 @@
 ## Cladiron
 
 Cladiron bundles a pinned fydb++ release and treats it as the canonical pose
-and routine catalog.
+and routine catalog. The fydb++ loader/package is MIT; the bundled database and
+media are CC BY-SA 4.0 or their per-file CC licenses.
 
 ### Bundled files
 

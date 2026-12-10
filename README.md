@@ -37,7 +37,10 @@ first-party catalog adds the 8 full-length Cladiron routines.
 | Generated database containing OYP-derived content | **CC BY-SA 4.0** |
 
 The repository is not “MIT for everything.” Code is MIT; content keeps the
-license of its source. See [docs/LICENSING.md](docs/LICENSING.md).
+license of its source. **The library can be MIT while the database is
+CC BY-SA 4.0**, as long as the package boundary is clean: a code-only MIT
+package and a separate CC BY-SA data package. See
+[docs/LICENSING.md](docs/LICENSING.md).
 
 ## Non-goals
 

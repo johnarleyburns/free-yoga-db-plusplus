@@ -661,9 +661,20 @@ db.pose("warrior-ii")
 ```swift
 import FreeYogaDBPlusPlus
 
-let db = try FreeYogaDBPlusPlus.bundled()
+let db = try FreeYogaDBPlusPlus.load(from: .dataPackage)
 let routine = try db.routine(id: "sunrise-salute")
 ```
+
+Package split:
+
+- **`FreeYogaDBPlusPlus`** — MIT code: schemas, loader, validation, search,
+  evidence lookup. No embedded OYP-derived records.
+- **`FreeYogaDBPlusPlusData`** — CC BY-SA 4.0 content: the generated database,
+  media manifest, and attribution. This is a separate package/resource bundle so
+  the MIT code stays clean.
+
+If a single package embeds both, its metadata must say “MIT code; CC BY-SA 4.0
+data,” and it is not an MIT-only package.
 
 ### 13.3 Cladiron
 
