@@ -8,10 +8,22 @@ Status: pipeline implemented, 2026-12-10. No approved media yet; every pose is
 - `media/manifest.json` — approved media only. The build embeds these records
   and updates each pose's `media` object.
 - `media/candidates.json` — review queue; never bundled.
+- `tools/import_wikimedia.py` — Commons search-to-candidate queue; never
+  auto-approves or downloads.
 - `tools/audit_media.py` — license, attribution, hash, model-release, pose
   reference, and routine-coverage audit.
 - `make build` — merges the manifest into the generated database.
 - `make validate` — runs the media audit.
+
+Find candidates:
+
+```sh
+python3 tools/import_wikimedia.py \
+  --pose-id mountain --query "Tadasana yoga" --limit 5
+```
+
+Review the candidate in `media/candidates.json`, then move only the approved
+record into `media/manifest.json` and download the file.
 
 Current coverage is printed by the audit:
 
