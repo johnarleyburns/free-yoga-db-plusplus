@@ -1,0 +1,34 @@
+{
+  "name": "@fydbpp/core",
+  "version": "0.1.0",
+  "description": "Browser-safe loader, search, and validation for Free Yoga DB++",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./node": {
+      "types": "./src/node.d.ts",
+      "import": "./src/node.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "yoga",
+    "database",
+    "fitness",
+    "mindfulness"
+  ],
+  "license": "MIT"
+}

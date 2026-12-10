@@ -12,3 +12,4 @@ validate:
 
 test:
 	PYTHONPATH=packages/python python3 -m unittest discover -s packages/python/tests -v
+	cd packages/typescript && node --test
