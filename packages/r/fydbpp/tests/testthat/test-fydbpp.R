@@ -198,8 +198,14 @@ test_that("matches the cross-language parity fixture", {
     expect_equal(sum(expanded$scaled), expected$scaledSteps, info = routine_id)
   }
 
-  expect_equal(locale_candidates("es-MX"), fixture$localeChains[["es-MX"]])
-  expect_equal(locale_candidates("zh-TW"), fixture$localeChains[["zh-TW"]])
+  expect_equal(
+    locale_candidates("es-MX"),
+    as.character(unlist(fixture$localeChains[["es-MX"]], use.names = FALSE))
+  )
+  expect_equal(
+    locale_candidates("zh-TW"),
+    as.character(unlist(fixture$localeChains[["zh-TW"]], use.names = FALSE))
+  )
   expect_equal(fydb_evidence(db, "mustian2013YogasSleep")$year, fixture$evidence$mustian2013YogasSleep$year)
 })
 
