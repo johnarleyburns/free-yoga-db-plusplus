@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "he",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "סדרת אשטנגה ראשונית",
+      "summary": "סדרת אשטנגה ראשונית מלאה, 90 דקות.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "יוגה כיסא",
+      "summary": "שלושים דקות של יוגה נתמכת בכיסא לתנועתיות ושיווי משקל.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "ערב יין",
+      "summary": "שלושים דקות של יין עדין להירגע בערב.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "חם 26",
+      "summary": "הרצף המלא של 26 תנוחות בחדר מחומם, 90 דקות.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "כוח ויניאסה",
+      "summary": "ארבעים וחמש דקות של ויניאסה אנרגטית עם מעברים נוזליים.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "שינה משקמת",
+      "summary": "ארבעים וחמש דקות של תנוחות משקמות לשינה.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "איפוס עמוד שדרה ונשימה",
+      "summary": "עשרים דקות להזיז את עמוד השדרה ולהסדיר את הנשימה.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "הצדעה לזריחה",
+      "summary": "עשר דקות של Surya Namaskar קלאסי להתחיל את היום.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

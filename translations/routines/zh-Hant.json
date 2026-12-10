@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "zh-Hant",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "阿斯坦加初級系列",
+      "summary": "完整的阿斯湯加初級系列，90 分鐘。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "椅子瑜伽",
+      "summary": "三十分鐘的椅子支撐瑜伽，以增強活動能力和平衡能力。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "晚吟",
+      "summary": "晚上三十分鐘的溫和放鬆。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "熱26",
+      "summary": "在加熱的房間裡完成完整的 26 個姿勢序列，歷時 90 分鐘。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "動力流瑜伽",
+      "summary": "四十五分鐘充滿活力的流瑜伽，過渡流暢。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "恢復性睡眠",
+      "summary": "四十五分鐘的恢復性睡眠姿勢。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "脊椎與呼吸重置",
+      "summary": "二十分鐘活動脊椎、平息呼吸。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "日出致敬",
+      "summary": "十分鐘的古典拜日禮開始新的一天。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

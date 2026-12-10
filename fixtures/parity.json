@@ -37,13 +37,15 @@
         "en": "Mountain Pose",
         "es": "Montaña",
         "de": "Berg",
-        "ja": "Mountain Pose"
+        "ja": "山のポーズ"
       },
       "aliases": {
         "es": [
           "Tadasana"
         ],
-        "ja": []
+        "ja": [
+          "Tadasana"
+        ]
       },
       "movementPatterns": [],
       "directMuscles": [
@@ -62,13 +64,15 @@
         "en": "Warrior II Pose",
         "es": "Guerrero II",
         "de": "Krieger II",
-        "ja": "Warrior II Pose"
+        "ja": "戦士 II のポーズ"
       },
       "aliases": {
         "es": [
           "Virabhadrasana II"
         ],
-        "ja": []
+        "ja": [
+          "Virabhadrasana B"
+        ]
       },
       "movementPatterns": [
         "lunge"
@@ -89,13 +93,15 @@
         "en": "Triangle Pose",
         "es": "Triángulo",
         "de": "Dreieck",
-        "ja": "Triangle Pose"
+        "ja": "三角のポーズ"
       },
       "aliases": {
         "es": [
           "Trikonasana"
         ],
-        "ja": []
+        "ja": [
+          "Trikonasana"
+        ]
       },
       "movementPatterns": [],
       "directMuscles": [
@@ -114,13 +120,15 @@
         "en": "Child's Pose",
         "es": "Postura del Niño",
         "de": "Kindhaltung",
-        "ja": "Child's Pose"
+        "ja": "子供のポーズ"
       },
       "aliases": {
         "es": [
           "Balasana"
         ],
-        "ja": []
+        "ja": [
+          "Balasana"
+        ]
       },
       "movementPatterns": [
         "forward_fold"
@@ -141,13 +149,15 @@
         "en": "Corpse Pose",
         "es": "Savasana",
         "de": "Savasana",
-        "ja": "Corpse Pose"
+        "ja": "死体のポーズ"
       },
       "aliases": {
         "es": [
           "Postura del Cadáver"
         ],
-        "ja": []
+        "ja": [
+          "Savasana"
+        ]
       },
       "movementPatterns": [
         "rest"
@@ -162,7 +172,7 @@
         "en": "Ashtanga Primary Series",
         "es": "Serie Primaria de Ashtanga",
         "de": "Ashtanga-Primärserie",
-        "ja": "Ashtanga Primary Series"
+        "ja": "アシュタンガ プライマリー シリーズ"
       },
       "minutes": 90,
       "totalSec": 5400,
@@ -175,7 +185,7 @@
         "en": "Chair Yoga",
         "es": "Yoga en Silla",
         "de": "Stuhlyoga",
-        "ja": "Chair Yoga"
+        "ja": "チェアヨガ"
       },
       "minutes": 30,
       "totalSec": 1800,
@@ -188,7 +198,7 @@
         "en": "Evening Yin",
         "es": "Yin de la Tarde",
         "de": "Abend-Yin",
-        "ja": "Evening Yin"
+        "ja": "夕方の陰"
       },
       "minutes": 30,
       "totalSec": 1800,
@@ -201,7 +211,7 @@
         "en": "Hot 26",
         "es": "Hot 26",
         "de": "Hot 26",
-        "ja": "Hot 26"
+        "ja": "ホット26"
       },
       "minutes": 90,
       "totalSec": 5400,
@@ -214,7 +224,7 @@
         "en": "Power Vinyasa",
         "es": "Vinyasa de Potencia",
         "de": "Power-Vinyasa",
-        "ja": "Power Vinyasa"
+        "ja": "パワーヴィンヤサ"
       },
       "minutes": 45,
       "totalSec": 2700,
@@ -227,7 +237,7 @@
         "en": "Restorative Sleep",
         "es": "Sueño Restaurativo",
         "de": "Erholsamer Schlaf",
-        "ja": "Restorative Sleep"
+        "ja": "回復的な睡眠"
       },
       "minutes": 45,
       "totalSec": 2700,
@@ -240,7 +250,7 @@
         "en": "Spine & Breath Reset",
         "es": "Reinicio de Columna y Respiración",
         "de": "Wirbelsäulen- und Atem-Reset",
-        "ja": "Spine & Breath Reset"
+        "ja": "背骨と呼吸のリセット"
       },
       "minutes": 20,
       "totalSec": 1200,
@@ -253,7 +263,7 @@
         "en": "Sunrise Salute",
         "es": "Saludo al Sol",
         "de": "Sonnengruß",
-        "ja": "Sunrise Salute"
+        "ja": "日の出敬礼"
       },
       "minutes": 10,
       "totalSec": 600,

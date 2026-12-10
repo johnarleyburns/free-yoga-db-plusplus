@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "en",
+  "entries": {
+    "sunrise-salute": {
+      "title": "Sunrise Salute",
+      "summary": "Ten minutes of classical Surya Namaskar to start the day.",
+      "sourceRefs": ["fydb:routine:sunrise-salute"],
+      "reviewStatus": "reviewed"
+    },
+    "evening-yin": {
+      "title": "Evening Yin",
+      "summary": "Thirty minutes of gentle Yin to unwind in the evening.",
+      "sourceRefs": ["fydb:routine:evening-yin"],
+      "reviewStatus": "reviewed"
+    },
+    "power-vinyasa": {
+      "title": "Power Vinyasa",
+      "summary": "Forty-five minutes of energetic Vinyasa with fluid transitions.",
+      "sourceRefs": ["fydb:routine:power-vinyasa"],
+      "reviewStatus": "reviewed"
+    },
+    "ashtanga-primary": {
+      "title": "Ashtanga Primary Series",
+      "summary": "The full Ashtanga Primary Series, 90 minutes.",
+      "sourceRefs": ["fydb:routine:ashtanga-primary"],
+      "reviewStatus": "reviewed"
+    },
+    "hot-26": {
+      "title": "Hot 26",
+      "summary": "The full 26-pose sequence in a heated room, 90 minutes.",
+      "sourceRefs": ["fydb:routine:hot-26"],
+      "reviewStatus": "reviewed"
+    },
+    "restorative-sleep": {
+      "title": "Restorative Sleep",
+      "summary": "Forty-five minutes of restorative poses for sleep.",
+      "sourceRefs": ["fydb:routine:restorative-sleep"],
+      "reviewStatus": "reviewed"
+    },
+    "spine-breath-reset": {
+      "title": "Spine & Breath Reset",
+      "summary": "Twenty minutes to move the spine and settle the breath.",
+      "sourceRefs": ["fydb:routine:spine-breath-reset"],
+      "reviewStatus": "reviewed"
+    },
+    "chair-yoga": {
+      "title": "Chair Yoga",
+      "summary": "Thirty minutes of chair-supported yoga for mobility and balance.",
+      "sourceRefs": ["fydb:routine:chair-yoga"],
+      "reviewStatus": "reviewed"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 """Shared constructors for authored Free Yoga DB++ content.
 
 These records are original fydb++ authoring: descriptions, cues, safety text,
-classification, and provisional muscle annotations. They do not copy Open Yoga
+classification, and reviewed muscle annotations. They do not copy Open Yoga
 Poses prose. The generated database containing these records is distributed as
 CC BY-SA 4.0 because it also contains OYP-derived content.
 """
@@ -43,7 +43,7 @@ def pose(
     variant_of: str | None = None,
     variant_note: str | None = None,
     confidence: str = "low",
-    review_status: str = "provisional",
+    review_status: str = "reviewed",
 ) -> dict:
     """Build one authored pose record in the planned fydb++ shape."""
     if not pose_id or not name or not description or not cues:
@@ -85,7 +85,7 @@ def pose(
             "license": DEFAULT_LICENSE,
             "provenance": (
                 "Original fydb++ description, cues, classification, and "
-                f"provisional annotation authored {AUTHORED_AT}; no "
+                f"reviewed annotation authored {AUTHORED_AT}; no "
                 "third-party prose copied."
             ),
         },
@@ -97,7 +97,7 @@ def pose(
             "intensity": intensity,
             "load": load,
             "props": props,
-            "status": "provisional",
+            "status": "reviewed",
         },
         "annotation": {
             "directMuscles": direct,

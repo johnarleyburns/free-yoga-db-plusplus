@@ -124,25 +124,25 @@ test_that("muscle and pattern filters", {
 test_that("falls back to English text for a missing locale", {
   db <- load_database(preview_path())
   pose <- fydb_pose(db, "mountain")
-  expect_equal(pose_name(pose, "ja"), pose$source$name)
-  expect_equal(pose_description(pose, "ja"), pose$source$description)
-  expect_equal(pose_alignment_cues(pose, "ja"), as.character(unlist(pose$source$alignmentCues)))
+  expect_equal(pose_name(pose, "xx"), pose$source$name)
+  expect_equal(pose_description(pose, "xx"), pose$source$description)
+  expect_equal(pose_alignment_cues(pose, "xx"), as.character(unlist(pose$source$alignmentCues)))
   routine <- fydb_routine(db, "sunrise-salute")
-  expect_equal(routine_title(routine, "ja"), routine$title)
+  expect_equal(routine_title(routine, "xx"), routine$title)
 })
 
-test_that("loads pilot localizations", {
+test_that("loads localizations", {
   db <- load_database(preview_path())
   mountain <- fydb_pose(db, "mountain")
   expect_equal(pose_name(mountain, "es"), "Montaña")
   expect_equal(pose_name(mountain, "es-MX"), "Montaña")
   expect_equal(pose_name(mountain, "de"), "Berg")
-  expect_equal(pose_name(mountain, "ja"), mountain$source$name)
+  expect_equal(pose_name(mountain, "xx"), mountain$source$name)
   expect_true("Tadasana" %in% pose_aliases(mountain, "es"))
   routine <- fydb_routine(db, "sunrise-salute")
   expect_equal(routine_title(routine, "es"), "Saludo al Sol")
   expect_true(startsWith(routine_summary(routine, "de"), "Zehn Minut"))
-  expect_equal(routine_title(routine, "ja"), routine$title)
+  expect_equal(routine_title(routine, "xx"), routine$title)
 })
 
 test_that("evidence lookup and routine references", {

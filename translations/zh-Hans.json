@@ -1,0 +1,3690 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "zh-Hans",
+  "entries": {
+    "anahata-chakra-natarajasana": {
+      "preferred": "敞开心扉的舞者姿势",
+      "aliases": [
+        "Anahata Chakra Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "anantasana": {
+      "preferred": "无限姿势",
+      "aliases": [
+        "Anantasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "aranyasana": {
+      "preferred": "献给女神阿拉尼的姿势",
+      "aliases": [
+        "Aranyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "archers": {
+      "preferred": "弓箭手姿势",
+      "aliases": [
+        "Akarna Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-chandrachapasana-prep": {
+      "preferred": "半月弓式准备",
+      "aliases": [
+        "Ardha Chandrachapasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-chandrasana-namaskar": {
+      "preferred": "半月式",
+      "aliases": [
+        "Ardha Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-matsyendrasana-2": {
+      "preferred": "半鱼王姿势2",
+      "aliases": [
+        "Ardha Matsyendrasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-navasana": {
+      "preferred": "半船式",
+      "aliases": [
+        "Ardha Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-padmasana": {
+      "preferred": "半莲花式",
+      "aliases": [
+        "Ardha Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-purvottanasana": {
+      "preferred": "反转桌面",
+      "aliases": [
+        "Ardha Purvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-ushtrasana": {
+      "preferred": "半骆驼式",
+      "aliases": [
+        "Ardha Ushtrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-vayu-muktyasana": {
+      "preferred": "半止风式",
+      "aliases": [
+        "Ardha Vayu Muktyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-hasta-utthita-stiti-vayu-muktyasana-prep": {
+      "preferred": "手缚站立站立式防风姿势准备",
+      "aliases": [
+        "Baddha Hasta Utthita Stiti Vayu Muktyasana Prep"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-malasana": {
+      "preferred": "束缚花环姿势",
+      "aliases": [
+        "Baddha Malasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-natarajasana": {
+      "preferred": "舞蹈姿势的束缚之王",
+      "aliases": [
+        "Baddha Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-padmasana": {
+      "preferred": "莲花式",
+      "aliases": [
+        "Baddha Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-virabhadrasana-1": {
+      "preferred": "谦卑的战士",
+      "aliases": [
+        "Baddha Virabhadrasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "balancing-stick": {
+      "preferred": "平衡杆",
+      "aliases": [
+        "Tuladandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "banana": {
+      "preferred": "香蕉式",
+      "aliases": [
+        "Supta Nitambasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bharadvajasana-1": {
+      "preferred": "巴拉德瓦贾的扭曲",
+      "aliases": [
+        "Bharadvajasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bhujangasana-1": {
+      "preferred": "眼镜蛇姿势 1",
+      "aliases": [
+        "Bhujangasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "big-toe": {
+      "preferred": "大脚趾姿势",
+      "aliases": [
+        "Padangusthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bird-dog": {
+      "preferred": "鸟狗",
+      "aliases": [
+        "Dandayamana Bharmanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bird-of-paradise": {
+      "preferred": "天堂鸟",
+      "aliases": [
+        "Svarga Dvijasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "blowing-in-firm": {
+      "preferred": "坚定地吹",
+      "aliases": [
+        "Kapalabhati (Vajrasana)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "boat": {
+      "preferred": "船式",
+      "aliases": [
+        "Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "both-feet-behind-the-head-i": {
+      "preferred": "我的双脚放在头后面",
+      "aliases": [
+        "Dvi Pada Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "both-feet-behind-the-head-ii": {
+      "preferred": "双脚置于头后II式",
+      "aliases": [
+        "Dvi Pada Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-angle": {
+      "preferred": "束缚角",
+      "aliases": [
+        "Baddha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-revolved-chair": {
+      "preferred": "束缚转椅式",
+      "aliases": [
+        "Baddha Parivritta Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-side-angle": {
+      "preferred": "结合边角",
+      "aliases": [
+        "Baddha Utthita Parshvakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bow": {
+      "preferred": "弓式",
+      "aliases": [
+        "Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-belly": {
+      "preferred": "腹式呼吸",
+      "aliases": [
+        "Adham Pranayama"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-bhastrika": {
+      "preferred": "风箱呼吸",
+      "aliases": [
+        "Bhastrika"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-bhramari": {
+      "preferred": "蜜蜂的嗡嗡声",
+      "aliases": [
+        "Bhramari"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-dirga": {
+      "preferred": "三段式呼吸",
+      "aliases": [
+        "Dirga Pranayama"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-kapalabhati": {
+      "preferred": "骷髅闪耀呼吸",
+      "aliases": [
+        "Kapalabhati"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-kumbhaka": {
+      "preferred": "屏气",
+      "aliases": [
+        "Kumbhaka"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-nadi-shodhana": {
+      "preferred": "鼻孔交替呼吸",
+      "aliases": [
+        "Nadi Shodhana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-sama-vritti": {
+      "preferred": "平等呼吸",
+      "aliases": [
+        "Sama Vritti"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-sheetali": {
+      "preferred": "清凉呼吸",
+      "aliases": [
+        "Sheetali"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-ujjayi": {
+      "preferred": "海洋呼吸",
+      "aliases": [
+        "Ujjayi"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bridge": {
+      "preferred": "桥式",
+      "aliases": [
+        "Setu Bandha Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "camel": {
+      "preferred": "骆驼式",
+      "aliases": [
+        "Ustrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cat": {
+      "preferred": "猫式",
+      "aliases": [
+        "Marjaryasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair": {
+      "preferred": "椅子姿势",
+      "aliases": [
+        "Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-arm-reaches": {
+      "preferred": "椅子扶手到达",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-breathing": {
+      "preferred": "椅子呼吸",
+      "aliases": [
+        "Seated breath awareness"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-downward-dog": {
+      "preferred": "椅子下犬式",
+      "aliases": [
+        "Adho Mukha Svanasana (chair variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-eagle-arms": {
+      "preferred": "坐鹰臂",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-figure-four": {
+      "preferred": "坐式四字形",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-hinge-fold": {
+      "preferred": "坐式前铰链",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-marching": {
+      "preferred": "椅子行进",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-mountain": {
+      "preferred": "坐山",
+      "aliases": [
+        "Tadasana (seated)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-neck-stretch": {
+      "preferred": "椅颈拉伸",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-pigeon": {
+      "preferred": "坐鸽",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-shoulder-stretch": {
+      "preferred": "椅子肩部伸展运动",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-sit-to-stand": {
+      "preferred": "坐站式",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-spine-twist": {
+      "preferred": "坐姿脊柱扭转",
+      "aliases": [
+        "Bharadvajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-standing-hinge": {
+      "preferred": "支撑式立式铰链",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs": {
+      "preferred": "孩子的姿势",
+      "aliases": [
+        "Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-extended": {
+      "preferred": "扩展婴儿式",
+      "aliases": [
+        "Utthita Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-lateral-arm": {
+      "preferred": "婴儿式，手臂外侧",
+      "aliases": [
+        "Balasana (lateral arm variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-shoulder-extension": {
+      "preferred": "婴儿式，肩部伸展",
+      "aliases": [
+        "Balasana (shoulder extension variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chin-stand": {
+      "preferred": "下巴站立姿势",
+      "aliases": [
+        "Ganda Bherundasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cobra": {
+      "preferred": "眼镜蛇式",
+      "aliases": [
+        "Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "corpse": {
+      "preferred": "尸式",
+      "aliases": [
+        "Savasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cow": {
+      "preferred": "牛式",
+      "aliases": [
+        "Bitilasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cow-face": {
+      "preferred": "牛脸姿势",
+      "aliases": [
+        "Gomukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crane": {
+      "preferred": "鹤式",
+      "aliases": [
+        "Bakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cross-legged-forward-fold": {
+      "preferred": "盘腿前屈",
+      "aliases": [
+        "Sukhasana forward fold"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crow-kakasana": {
+      "preferred": "乌鸦（假名）",
+      "aliases": [
+        "Kakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crow-prep": {
+      "preferred": "乌鸦准备",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dancer": {
+      "preferred": "舞者姿势",
+      "aliases": [
+        "Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "deaf-mans": {
+      "preferred": "聋人姿势",
+      "aliases": [
+        "Karnapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dolphin": {
+      "preferred": "海豚式",
+      "aliases": [
+        "Ardha Pincha Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "downward-facing-dog": {
+      "preferred": "下犬式",
+      "aliases": [
+        "Adho Mukha Shvanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dragonfly": {
+      "preferred": "蜻蜓式",
+      "aliases": [
+        "Maksikanagasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eagle": {
+      "preferred": "鹰式",
+      "aliases": [
+        "Garudasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "easy": {
+      "preferred": "简易座位",
+      "aliases": [
+        "Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eight-angle": {
+      "preferred": "八角式",
+      "aliases": [
+        "Ashtavakrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eight-point": {
+      "preferred": "八点式",
+      "aliases": [
+        "Ashtangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-hasta-parshvasana": {
+      "preferred": "一只手侧伸展式",
+      "aliases": [
+        "Eka Hasta Parshvasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-indudalasana": {
+      "preferred": "单腿站立新月式",
+      "aliases": [
+        "Eka Pada Indudalasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-raja-kapotasana-1-b": {
+      "preferred": "单腿鸽王式 1 B 版",
+      "aliases": [
+        "Eka Pada Raja Kapotasana 1 B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-setu-bandhasana": {
+      "preferred": "单腿桥式",
+      "aliases": [
+        "Eka Pada Setu Bandhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-utkatasana-1": {
+      "preferred": "站立图四",
+      "aliases": [
+        "Eka Pada Utkatasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-utkatasana-2": {
+      "preferred": "单腿猛烈姿势2",
+      "aliases": [
+        "Eka Pada Utkatasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-uttanasana-2": {
+      "preferred": "单腿强力伸展姿势 2",
+      "aliases": [
+        "Eka Pada Uttanasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-padangushta-vasishtasana": {
+      "preferred": "献给圣人瓦西斯塔的一个大脚趾姿势",
+      "aliases": [
+        "Eka Padangushta Vasishtasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "elbow-balance": {
+      "preferred": "肘部平衡姿势",
+      "aliases": [
+        "Shayanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "elephant-trunk": {
+      "preferred": "象鼻式",
+      "aliases": [
+        "Eka Hasta Bhujasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "embryo-in-womb": {
+      "preferred": "子宫姿势中的胚胎",
+      "aliases": [
+        "Garbha Pindasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-side-angle": {
+      "preferred": "延伸侧角",
+      "aliases": [
+        "Utthita Parsvakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-side-plank": {
+      "preferred": "延伸侧平板支撑",
+      "aliases": [
+        "Utthita Vasisthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-standing-hand-to-big-toe": {
+      "preferred": "伸展站立手至大脚趾姿势",
+      "aliases": [
+        "Utthita Hasta Padangushthasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-supine-hand-to-big-toe": {
+      "preferred": "仰卧手伸展至大脚趾姿势",
+      "aliases": [
+        "Supta Padangushthasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "figure-four": {
+      "preferred": "斜躺式四字形",
+      "aliases": [
+        "Sucirandhrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fire-log": {
+      "preferred": "火木姿势",
+      "aliases": [
+        "Agnistambhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "firefly": {
+      "preferred": "萤火虫式",
+      "aliases": [
+        "Tittibhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fish": {
+      "preferred": "鱼式",
+      "aliases": [
+        "Matsyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fixed-firm": {
+      "preferred": "固定公司",
+      "aliases": [
+        "Supta Vajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "floating-stick": {
+      "preferred": "浮棒式",
+      "aliases": [
+        "Brahmacharyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-man": {
+      "preferred": "飞人姿势",
+      "aliases": [
+        "Eka Pada Koundinyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-pigeon": {
+      "preferred": "飞鸽式",
+      "aliases": [
+        "Eka Pada Galavasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-warrior": {
+      "preferred": "飞行战士姿势",
+      "aliases": [
+        "Vishvamitrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "foot-behind-the-head-i": {
+      "preferred": "我的脚放在头后面的姿势",
+      "aliases": [
+        "Eka Pada Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "foot-behind-the-head-ii": {
+      "preferred": "脚放在头后面 II 式",
+      "aliases": [
+        "Eka Pada Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "forearm-balance": {
+      "preferred": "前臂平衡",
+      "aliases": [
+        "Pincha Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "four-limbed-staff": {
+      "preferred": "四肢杖式",
+      "aliases": [
+        "Chaturanga Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "frog": {
+      "preferred": "青蛙式",
+      "aliases": [
+        "Bhekasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "front-splits": {
+      "preferred": "前开叉",
+      "aliases": [
+        "Hanumanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "full-locust": {
+      "preferred": "全蝗虫",
+      "aliases": [
+        "Poorna Salabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "garland": {
+      "preferred": "花环姿势",
+      "aliases": [
+        "Malasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gate": {
+      "preferred": "门姿势",
+      "aliases": [
+        "Parighasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gherandasana-6": {
+      "preferred": "圣人 Gheranda 姿势 6",
+      "aliases": [
+        "Gherandasana 6"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "goddess": {
+      "preferred": "女神姿势",
+      "aliases": [
+        "Utkata Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gorakshasana": {
+      "preferred": "牛郎式",
+      "aliases": [
+        "Gorakshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gorilla": {
+      "preferred": "大猩猩姿势",
+      "aliases": [
+        "Padahastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-bow": {
+      "preferred": "半弓",
+      "aliases": [
+        "Ardha Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-handstand": {
+      "preferred": "半倒立",
+      "aliases": [
+        "Ardha Adho Mukha Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-pigeon": {
+      "preferred": "半鸽子",
+      "aliases": [
+        "Ardha Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-shoelace-left": {
+      "preferred": "半鞋带，左腿向前",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-shoelace-right": {
+      "preferred": "半鞋带，右腿向前",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-splits": {
+      "preferred": "半劈叉式",
+      "aliases": [
+        "Ardha Hanumanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-standing-forward-bend": {
+      "preferred": "半站立前屈式",
+      "aliases": [
+        "Ardha Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-tortoise": {
+      "preferred": "半龟",
+      "aliases": [
+        "Ardha Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "handstand": {
+      "preferred": "手倒立",
+      "aliases": [
+        "Adho Mukha Vrksasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "happy-baby": {
+      "preferred": "快乐宝贝",
+      "aliases": [
+        "Ananda Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hasta-pada-parivritta-ardha-chandrachapasana": {
+      "preferred": "手脚旋转半月弓式",
+      "aliases": [
+        "Hasta Pada Parivritta Ardha Chandrachapasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee": {
+      "preferred": "头到膝盖我的姿势",
+      "aliases": [
+        "Janu Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-i": {
+      "preferred": "头到膝盖我的姿势",
+      "aliases": [
+        "Janu Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-ii": {
+      "preferred": "头到膝 II 式",
+      "aliases": [
+        "Janu Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-iii": {
+      "preferred": "头到膝 III 式",
+      "aliases": [
+        "Janu Shirshasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "headstand-prep": {
+      "preferred": "头倒立准备",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hero": {
+      "preferred": "英雄姿势",
+      "aliases": [
+        "Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "heron": {
+      "preferred": "苍鹭式",
+      "aliases": [
+        "Kraunchasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "high-lunge": {
+      "preferred": "高弓步",
+      "aliases": [
+        "Ashta Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hindolasana": {
+      "preferred": "婴儿摇篮式",
+      "aliases": [
+        "Hindolasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "horse": {
+      "preferred": "马式",
+      "aliases": [
+        "Vatayanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "humble-flamingo": {
+      "preferred": "谦卑的火烈鸟姿势",
+      "aliases": [
+        "Vineeta Rajahamsasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "indudalasana": {
+      "preferred": "站立新月式",
+      "aliases": [
+        "Indudalasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "inverted-staff": {
+      "preferred": "倒立杖式",
+      "aliases": [
+        "Dvi Pada Viparita Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "janu-garudasana": {
+      "preferred": "跪鹰式",
+      "aliases": [
+        "Janu Garudasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "jatara-parivartanasana": {
+      "preferred": "扭腹式",
+      "aliases": [
+        "Jatara Parivartanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kalyasana": {
+      "preferred": "卡利式",
+      "aliases": [
+        "Kalyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kapotasana": {
+      "preferred": "跪鸽式后弯",
+      "aliases": [
+        "Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "khanjanasana": {
+      "preferred": "鹡鸰鸟姿势",
+      "aliases": [
+        "Khanjanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "knee-lift": {
+      "preferred": "膝部提升术",
+      "aliases": [
+        "Hasta Padangusthasana prep"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kneeling": {
+      "preferred": "跪着",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "konasana": {
+      "preferred": "角度姿势",
+      "aliases": [
+        "Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "laghuvajrasana": {
+      "preferred": "小霹雳式",
+      "aliases": [
+        "Laghuvajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "legs-up-wall": {
+      "preferred": "腿在墙上",
+      "aliases": [
+        "Viparita Karani"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lizard": {
+      "preferred": "蜥蜴式",
+      "aliases": [
+        "Utthan Pristhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-i": {
+      "preferred": "蝗虫我的姿势",
+      "aliases": [
+        "Shalabhasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-ii": {
+      "preferred": "蝗虫式 II 式",
+      "aliases": [
+        "Shalabhasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-iii": {
+      "preferred": "蝗虫 III 式",
+      "aliases": [
+        "Shalabhasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lotus": {
+      "preferred": "莲花式",
+      "aliases": [
+        "Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "low-lunge": {
+      "preferred": "低弓步",
+      "aliases": [
+        "Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "low-lunge-quad": {
+      "preferred": "低弓步四头肌拉伸",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lunge": {
+      "preferred": "经典弓步",
+      "aliases": [
+        "Ashwa Sanchalanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "makara-dandasana": {
+      "preferred": "前臂平板支撑",
+      "aliases": [
+        "Makara Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "makarasana": {
+      "preferred": "鳄鱼式",
+      "aliases": [
+        "Makarasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "mat-eagle-arms": {
+      "preferred": "垫鹰武器",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "morning-stretch": {
+      "preferred": "早晨伸展运动",
+      "aliases": [
+        "Supta Tadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "mountain": {
+      "preferred": "山式",
+      "aliases": [
+        "Tadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "neck-rolls": {
+      "preferred": "颈卷",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "niralamba-sarvangasana": {
+      "preferred": "无支撑肩倒立",
+      "aliases": [
+        "Niralamba Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "niralamba-vyaghrasana": {
+      "preferred": "无支撑虎式",
+      "aliases": [
+        "Niralamba Vyaghrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "noose": {
+      "preferred": "套索姿势",
+      "aliases": [
+        "Pasasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "one-legged-king-pigeon": {
+      "preferred": "单腿王鸽式",
+      "aliases": [
+        "Eka Pada Raja Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "padangushta-dhanurasana": {
+      "preferred": "大脚趾弓式",
+      "aliases": [
+        "Padangushta Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-bhujangasana": {
+      "preferred": "完成眼镜蛇式",
+      "aliases": [
+        "Paripurna Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-matsyendrasana": {
+      "preferred": "完整的鱼王",
+      "aliases": [
+        "Paripurna Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-navasana": {
+      "preferred": "完整的船式",
+      "aliases": [
+        "Paripurna Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-anjaneyasana": {
+      "preferred": "旋转低弓步",
+      "aliases": [
+        "Parivritta Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-baddha-sukhasana": {
+      "preferred": "旋转束缚简单姿势",
+      "aliases": [
+        "Parivritta Baddha Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-balasana": {
+      "preferred": "旋转儿童式",
+      "aliases": [
+        "Parivritta Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-janu-shirshasana": {
+      "preferred": "头对膝旋转",
+      "aliases": [
+        "Parivritta Janu Shirshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-krounchasana": {
+      "preferred": "旋转苍鹭式",
+      "aliases": [
+        "Parivritta Krounchasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-parshva-konasana": {
+      "preferred": "旋转侧角姿势",
+      "aliases": [
+        "Parivritta Parshva Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-samakonasana": {
+      "preferred": "旋转半束缚等角姿势",
+      "aliases": [
+        "Parivritta Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-sukhasana": {
+      "preferred": "旋转简易姿势",
+      "aliases": [
+        "Parivritta Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-virasana": {
+      "preferred": "旋转英雄姿势",
+      "aliases": [
+        "Parivritta Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-anjaneyasana": {
+      "preferred": "侧向低弓步",
+      "aliases": [
+        "Parshva Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-karnapidasana": {
+      "preferred": "侧耳压式",
+      "aliases": [
+        "Parshva Karnapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-kukkutasana": {
+      "preferred": "侧鸡式",
+      "aliases": [
+        "Parshva Kukkutasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-sukhasana": {
+      "preferred": "侧身简单姿势",
+      "aliases": [
+        "Parshva Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-uttanasana": {
+      "preferred": "侧向强力伸展",
+      "aliases": [
+        "Parshva Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-vrikshasana": {
+      "preferred": "侧身树式",
+      "aliases": [
+        "Parshva Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshvasana": {
+      "preferred": "侧伸展式",
+      "aliases": [
+        "Parshvasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paschimottanasana-d": {
+      "preferred": "背部伸展式D",
+      "aliases": [
+        "Paschimottanasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "patan-vrikshasana": {
+      "preferred": "倒树式",
+      "aliases": [
+        "Patan Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "peacock": {
+      "preferred": "孔雀式",
+      "aliases": [
+        "Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pendant": {
+      "preferred": "吊坠姿势",
+      "aliases": [
+        "Lolasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pigeon": {
+      "preferred": "鸽子式",
+      "aliases": [
+        "Eka Pada Rajakapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pindasana": {
+      "preferred": "平达体式",
+      "aliases": [
+        "Pindasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "plank": {
+      "preferred": "平板支撑姿势",
+      "aliases": [
+        "Phalakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "plow": {
+      "preferred": "犁式",
+      "aliases": [
+        "Halasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prapada-utkatasana": {
+      "preferred": "踮起脚尖的激烈姿势",
+      "aliases": [
+        "Prapada Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prapadasana": {
+      "preferred": "踮起脚尖深蹲",
+      "aliases": [
+        "Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prasarita-padottanasana-5": {
+      "preferred": "阔腿前屈V",
+      "aliases": [
+        "Prasarita Padottanasana 5"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "puppy": {
+      "preferred": "小狗姿势",
+      "aliases": [
+        "Uttana Shishosana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pyramid": {
+      "preferred": "金字塔式",
+      "aliases": [
+        "Parsvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "raja-kapotasana": {
+      "preferred": "王鸽式",
+      "aliases": [
+        "Raja Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reclined-bent-knees": {
+      "preferred": "倾斜弯曲膝盖",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reclining-butterfly": {
+      "preferred": "卧蝶",
+      "aliases": [
+        "Supta Baddha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reverse-corpse": {
+      "preferred": "反尸",
+      "aliases": [
+        "Advasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reverse-warrior": {
+      "preferred": "逆战士",
+      "aliases": [
+        "Viparita Virabhadrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-bird-of-paradise": {
+      "preferred": "旋转天堂鸟式",
+      "aliases": [
+        "Parivritta Svarga Dvijasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-chair": {
+      "preferred": "旋转椅",
+      "aliases": [
+        "Parivritta Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-half-moon": {
+      "preferred": "旋转半月",
+      "aliases": [
+        "Parivrtta Ardha Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-standing-hand-to-big-toe": {
+      "preferred": "旋转站立手到大脚趾姿势",
+      "aliases": [
+        "Parivritta Hasta Padangushthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-triangle": {
+      "preferred": "旋转三角形",
+      "aliases": [
+        "Parivrtta Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-wide-legged-forward-bend": {
+      "preferred": "旋转阔腿前屈",
+      "aliases": [
+        "Parivritta Prasarita Padottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "rooster": {
+      "preferred": "公鸡式",
+      "aliases": [
+        "Kukkutasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-gherandas": {
+      "preferred": "圣人格拉兰达",
+      "aliases": [
+        "Gherandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-i": {
+      "preferred": "圣人 Marichi 的 I Pose",
+      "aliases": [
+        "Marichyasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-ii": {
+      "preferred": "圣人 Marichi 的 II 姿势",
+      "aliases": [
+        "Marichyasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-iii": {
+      "preferred": "圣人马里奇的 III 姿势",
+      "aliases": [
+        "Marichyasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-iv": {
+      "preferred": "圣人 Marichi 的 IV 姿势",
+      "aliases": [
+        "Marichyasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "salamba-parivid-pada-bhujangasana": {
+      "preferred": "支撑双腿眼镜蛇式",
+      "aliases": [
+        "Salamba Parivid Pada Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sasangasana": {
+      "preferred": "兔子式",
+      "aliases": [
+        "Sasangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "savasana-lateral-extension": {
+      "preferred": "横向伸展摊尸式",
+      "aliases": [
+        "Savasana (lateral variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sayana-dandasana": {
+      "preferred": "休息员工姿势",
+      "aliases": [
+        "Sayana Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "scorpion": {
+      "preferred": "蝎子式",
+      "aliases": [
+        "Vrischikasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seal": {
+      "preferred": "海豹姿势",
+      "aliases": [
+        "Salamba Bhujangasana (Seal variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cactus-arms": {
+      "preferred": "坐式仙人掌臂",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cat": {
+      "preferred": "坐着的猫",
+      "aliases": [
+        "Marjaryasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-chandrasana": {
+      "preferred": "坐姿月轮式",
+      "aliases": [
+        "Chandrasana (seated variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cow": {
+      "preferred": "坐牛",
+      "aliases": [
+        "Bitilasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-i": {
+      "preferred": "坐姿前屈 I 式",
+      "aliases": [
+        "Paschimottanasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-ii": {
+      "preferred": "坐姿前屈 II 式",
+      "aliases": [
+        "Paschimottanasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-iii": {
+      "preferred": "坐姿前屈 III 式",
+      "aliases": [
+        "Paschimottanasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-gate": {
+      "preferred": "坐姿门式",
+      "aliases": [
+        "Upavistha Parighasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-half-bound-lotus-forward-bend": {
+      "preferred": "坐姿半缠莲花前屈式",
+      "aliases": [
+        "Ardha Baddha Padma Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-lateral-extension": {
+      "preferred": "坐姿侧向伸展",
+      "aliases": [
+        "Parighasana (seated variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-mindfulness": {
+      "preferred": "静坐正念",
+      "aliases": [
+        "Sukhasana (mindfulness variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-mountain-mat": {
+      "preferred": "坐山（垫）",
+      "aliases": [
+        "Parvatasana (seated)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-rest": {
+      "preferred": "坐姿休息",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-spinal-flex": {
+      "preferred": "坐姿脊柱屈曲",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-three-limbed-forward-bend": {
+      "preferred": "坐式三肢前屈式",
+      "aliases": [
+        "Tiryan Mukha Eka Pada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-twist": {
+      "preferred": "坐姿扭转",
+      "aliases": [
+        "Ardha Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-warrior-arms": {
+      "preferred": "坐着的武士武器",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "segmented-breath-4-8": {
+      "preferred": "分段呼吸4:8",
+      "aliases": [
+        "Segmented Breath (4:8)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "setu-bandhasana": {
+      "preferred": "束身式",
+      "aliases": [
+        "Setu Bandhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shalabhasana": {
+      "preferred": "蝗虫式",
+      "aliases": [
+        "Shalabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shoulder-pressing": {
+      "preferred": "压肩姿势",
+      "aliases": [
+        "Bhujapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shoulder-shrugs": {
+      "preferred": "耸肩",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-crow": {
+      "preferred": "侧乌鸦",
+      "aliases": [
+        "Parsva Bakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-lunge": {
+      "preferred": "侧弓步",
+      "aliases": [
+        "Skandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-plank": {
+      "preferred": "侧平板支撑",
+      "aliases": [
+        "Vasisthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-wide-legged-forward-bend": {
+      "preferred": "侧阔腿前屈",
+      "aliases": [
+        "Parshva Prasarita Padottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sit-up": {
+      "preferred": "仰卧起坐",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sleeping-yogi": {
+      "preferred": "睡觉瑜伽姿势",
+      "aliases": [
+        "Yoga Nidrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "snake": {
+      "preferred": "蛇式",
+      "aliases": [
+        "Sarpasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sphinx": {
+      "preferred": "狮身人面像姿势",
+      "aliases": [
+        "Salamba Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spinal-waves": {
+      "preferred": "脊髓波",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "staff": {
+      "preferred": "员工姿势",
+      "aliases": [
+        "Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-back-bend": {
+      "preferred": "站立后弯",
+      "aliases": [
+        "Anuvittasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-bow": {
+      "preferred": "站立鞠躬",
+      "aliases": [
+        "Dandayamana Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-chair-downward-dog": {
+      "preferred": "站立椅下犬式",
+      "aliases": [
+        "Adho Mukha Svanasana (standing chair variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-deep-breathing": {
+      "preferred": "站立深呼吸",
+      "aliases": [
+        "Pranayama (standing)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-foot-behind-the-head": {
+      "preferred": "站立脚在头后面的姿势",
+      "aliases": [
+        "Durvasasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-foot-to-head": {
+      "preferred": "站立脚对头姿势",
+      "aliases": [
+        "Trivikramasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-forward-bend": {
+      "preferred": "站立前屈姿势",
+      "aliases": [
+        "Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-half-bound-lotus-forward-bend": {
+      "preferred": "站立半缠莲花前屈式",
+      "aliases": [
+        "Ardha Baddha Padmottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-hand-to-big-toe": {
+      "preferred": "站立手到大脚趾姿势",
+      "aliases": [
+        "Utthita Hasta Padangushthasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-head-to-knee": {
+      "preferred": "从头到膝盖站立",
+      "aliases": [
+        "Dandayamana Janushirasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-hinge": {
+      "preferred": "立式铰链",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-separate-leg-head-to-knee": {
+      "preferred": "双腿分开站立，从头到膝盖",
+      "aliases": [
+        "Dandayamana Bibhaktapada Janushirasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-separate-leg-stretching": {
+      "preferred": "站立分腿拉伸",
+      "aliases": [
+        "Dandayamana Bibhaktapada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-side-bend": {
+      "preferred": "站立侧弯",
+      "aliases": [
+        "Tiryaka Asana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-splits": {
+      "preferred": "站立分叉式",
+      "aliases": [
+        "Urdhva Prasarita Eka Padasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-matsyasana": {
+      "preferred": "简单的鱼式",
+      "aliases": [
+        "Sukha Matsyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-pashasana": {
+      "preferred": "简单的套索姿势",
+      "aliases": [
+        "Sukha Pashasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-vrikshasana": {
+      "preferred": "简单的树姿修改",
+      "aliases": [
+        "Sukha Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-foot-to-head": {
+      "preferred": "仰卧脚到头姿势",
+      "aliases": [
+        "Supta Trivikramasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-hand-to-big-toe": {
+      "preferred": "仰卧手至大脚趾姿势",
+      "aliases": [
+        "Supta Padangushthasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-spinal-twist": {
+      "preferred": "仰卧脊柱扭转姿势",
+      "aliases": [
+        "Supta Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-straddle": {
+      "preferred": "仰卧跨坐",
+      "aliases": [
+        "Supta Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-calf-raise": {
+      "preferred": "支持小腿抬高",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-headstand": {
+      "preferred": "支持头倒立",
+      "aliases": [
+        "Salamba Sirsasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-shoulder-stand": {
+      "preferred": "支撑肩倒立姿势",
+      "aliases": [
+        "Salamba Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-konasana": {
+      "preferred": "仰卧式",
+      "aliases": [
+        "Supta Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-kurmasana": {
+      "preferred": "仰卧式",
+      "aliases": [
+        "Supta Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-padmasana": {
+      "preferred": "卧莲花式",
+      "aliases": [
+        "Supta Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-virasana": {
+      "preferred": "斜倚英雄",
+      "aliases": [
+        "Supta Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "surya-yantrasana-1": {
+      "preferred": "罗盘",
+      "aliases": [
+        "Surya Yantrasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "table": {
+      "preferred": "桌子姿势",
+      "aliases": [
+        "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tadasana-namaskar": {
+      "preferred": "双手祈祷的山式",
+      "aliases": [
+        "Tadasana Namaskar"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tadasana-urdhva-baddha-hastasana": {
+      "preferred": "山式——举起双手束缚",
+      "aliases": [
+        "Tadasana Urdhva Baddha Hastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tandavasana": {
+      "preferred": "姿势灵感来自湿婆充满活力的生命循环舞蹈",
+      "aliases": [
+        "Tandavasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "thread-needle": {
+      "preferred": "穿针引线",
+      "aliases": [
+        "Parsva Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "thunderbolt": {
+      "preferred": "雷电姿势",
+      "aliases": [
+        "Vajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tiger": {
+      "preferred": "老虎式",
+      "aliases": [
+        "Vyaghrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tiryang-mukhottanasana": {
+      "preferred": "反向强烈伸展姿势",
+      "aliases": [
+        "Tiryang Mukhottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tittibhasana-3-a": {
+      "preferred": "萤火虫式 3 A",
+      "aliases": [
+        "Tittibhasana 3 A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "toe-stand": {
+      "preferred": "脚趾站立",
+      "aliases": [
+        "Padangushthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tortoise": {
+      "preferred": "龟式",
+      "aliases": [
+        "Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tree": {
+      "preferred": "树式",
+      "aliases": [
+        "Vrksasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "trianga-mukhaikapada-paschimottanasana": {
+      "preferred": "三肢前屈",
+      "aliases": [
+        "Trianga Mukhaikapada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "triangle": {
+      "preferred": "三角式",
+      "aliases": [
+        "Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tripod-headstand": {
+      "preferred": "三脚架头倒立",
+      "aliases": [
+        "Salamba Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tulya-baddha-konasana-1": {
+      "preferred": "平衡束缚角度姿势",
+      "aliases": [
+        "Tulya Baddha Konasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ubhaya-padangusthasana": {
+      "preferred": "乌巴亚·帕丹古斯塔式",
+      "aliases": [
+        "Ubhaya Padangusthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upavishta-prapadasana": {
+      "preferred": "坐姿踮起脚尖姿势",
+      "aliases": [
+        "Upavishta Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upavistha-konasana-b": {
+      "preferred": "乌帕维斯塔科纳萨纳 B",
+      "aliases": [
+        "Upavistha Konasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-facing-dog": {
+      "preferred": "面朝上的狗式",
+      "aliases": [
+        "Urdhva Mukha Shvanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-plank": {
+      "preferred": "向上平板支撑",
+      "aliases": [
+        "Purvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-salute": {
+      "preferred": "向上敬礼",
+      "aliases": [
+        "Urdhva Hastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-hasta-prapadasana": {
+      "preferred": "举起手臂踮起脚尖深蹲",
+      "aliases": [
+        "Urdhva Hasta Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-mukha-paschimottanasana": {
+      "preferred": "乌德瓦·穆哈·帕斯奇莫塔纳式",
+      "aliases": [
+        "Urdhva Mukha Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-padmasana": {
+      "preferred": "乌德瓦莲花式",
+      "aliases": [
+        "Urdhva Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utpluthi": {
+      "preferred": "乌特普卢蒂",
+      "aliases": [
+        "Utpluthih"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "uttana-padasana": {
+      "preferred": "手式",
+      "aliases": [
+        "Uttana Padasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-hasta-padangusthasana-c": {
+      "preferred": "Utthita Hasta 帕丹古斯塔式 C",
+      "aliases": [
+        "Utthita Hasta Padangusthasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-pada-vishama-salamba-bhujangasana": {
+      "preferred": "腿部伸展不均匀支撑眼镜蛇式",
+      "aliases": [
+        "Utthita Pada Vishama Salamba Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-trikonasana": {
+      "preferred": "伸展三角式",
+      "aliases": [
+        "Utthita Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "viparita-kurmasana": {
+      "preferred": "倒立龟式",
+      "aliases": [
+        "Viparita Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "viparita-shalabhasana": {
+      "preferred": "倒立蝗虫式",
+      "aliases": [
+        "Viparita Shalabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vishama-ashtavakrasana": {
+      "preferred": "不均匀八角式",
+      "aliases": [
+        "Vishama Ashtavakrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vishama-setu-bandha-sarvangasana": {
+      "preferred": "不均匀的桥式",
+      "aliases": [
+        "Vishama Setu Bandha Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vrikshasana-namaskar": {
+      "preferred": "双手祈祷的树式",
+      "aliases": [
+        "Vrikshasana Namaskar"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-i": {
+      "preferred": "战士我的姿势",
+      "aliases": [
+        "Virabhadrasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-ii": {
+      "preferred": "战士二式",
+      "aliases": [
+        "Virabhadrasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-iii": {
+      "preferred": "战士 III 姿势",
+      "aliases": [
+        "Virabhadrasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "waterfall": {
+      "preferred": "瀑布式",
+      "aliases": [
+        "Supta Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wheel": {
+      "preferred": "轮式",
+      "aliases": [
+        "Urdhva Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-arms-wrapped": {
+      "preferred": "阔腿向前弯曲，手臂放在腿后面",
+      "aliases": [
+        "Prasarita Padottanasana (arms wrapped)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-i": {
+      "preferred": "双脚展开强烈伸展姿势 1",
+      "aliases": [
+        "Prasarita Padottanasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-ii": {
+      "preferred": "阔腿前屈 II 式",
+      "aliases": [
+        "Prasarita Padottanasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-iii": {
+      "preferred": "阔腿前屈式 III",
+      "aliases": [
+        "Prasarita Padottanasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-iv": {
+      "preferred": "阔腿前屈 IV 式",
+      "aliases": [
+        "Prasarita Padottanasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-seated-fold": {
+      "preferred": "广角坐式折叠",
+      "aliases": [
+        "Upavistha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-splits": {
+      "preferred": "宽叉",
+      "aliases": [
+        "Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wild-thing": {
+      "preferred": "狂野之物",
+      "aliases": [
+        "Camatkarasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wind-removing": {
+      "preferred": "膝盖到胸部",
+      "aliases": [
+        "Pavanamuktasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "yin-dragonfly": {
+      "preferred": "蜻蜓式（阴）",
+      "aliases": [
+        "Upavistha Konasana (Yin variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "yoga-mudra": {
+      "preferred": "瑜伽手印",
+      "aliases": [
+        "Yoga Mudra"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

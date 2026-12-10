@@ -1,0 +1,3690 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "hi",
+  "entries": {
+    "anahata-chakra-natarajasana": {
+      "preferred": "ओपन हार्ट डांसर पोज़",
+      "aliases": [
+        "Anahata Chakra Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "anantasana": {
+      "preferred": "अनंत मुद्रा",
+      "aliases": [
+        "Anantasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "aranyasana": {
+      "preferred": "देवी अरणी को समर्पित मुद्रा",
+      "aliases": [
+        "Aranyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "archers": {
+      "preferred": "आर्चर पोज़",
+      "aliases": [
+        "Akarna Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-chandrachapasana-prep": {
+      "preferred": "हाफ मून बो पोज़ की तैयारी",
+      "aliases": [
+        "Ardha Chandrachapasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-chandrasana-namaskar": {
+      "preferred": "अर्धचंद्र मुद्रा",
+      "aliases": [
+        "Ardha Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-matsyendrasana-2": {
+      "preferred": "मछलियों के आधे भगवान की मुद्रा 2",
+      "aliases": [
+        "Ardha Matsyendrasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-navasana": {
+      "preferred": "हाफ बोट पोज",
+      "aliases": [
+        "Ardha Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-padmasana": {
+      "preferred": "आधा कमल मुद्रा",
+      "aliases": [
+        "Ardha Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-purvottanasana": {
+      "preferred": "रिवर्स टेबलटॉप",
+      "aliases": [
+        "Ardha Purvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-ushtrasana": {
+      "preferred": "आधा ऊँट मुद्रा",
+      "aliases": [
+        "Ardha Ushtrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-vayu-muktyasana": {
+      "preferred": "अर्ध पवन राहत मुद्रा",
+      "aliases": [
+        "Ardha Vayu Muktyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-hasta-utthita-stiti-vayu-muktyasana-prep": {
+      "preferred": "हाथ से बंधी उठती हुई खड़ी हवा राहत देने वाली मुद्रा की तैयारी",
+      "aliases": [
+        "Baddha Hasta Utthita Stiti Vayu Muktyasana Prep"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-malasana": {
+      "preferred": "बाउंड गारलैंड पोज़",
+      "aliases": [
+        "Baddha Malasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-natarajasana": {
+      "preferred": "नृत्य मुद्रा के बाध्य भगवान",
+      "aliases": [
+        "Baddha Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-padmasana": {
+      "preferred": "बद्ध पद्मासन",
+      "aliases": [
+        "Baddha Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-virabhadrasana-1": {
+      "preferred": "विनम्र योद्धा",
+      "aliases": [
+        "Baddha Virabhadrasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "balancing-stick": {
+      "preferred": "संतुलन छड़ी",
+      "aliases": [
+        "Tuladandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "banana": {
+      "preferred": "केला मुद्रा",
+      "aliases": [
+        "Supta Nitambasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bharadvajasana-1": {
+      "preferred": "भारद्वाज का ट्विस्ट",
+      "aliases": [
+        "Bharadvajasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bhujangasana-1": {
+      "preferred": "कोबरा पोज 1",
+      "aliases": [
+        "Bhujangasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "big-toe": {
+      "preferred": "बड़े पैर की अंगुली मुद्रा",
+      "aliases": [
+        "Padangusthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bird-dog": {
+      "preferred": "पक्षी कुत्ता",
+      "aliases": [
+        "Dandayamana Bharmanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bird-of-paradise": {
+      "preferred": "स्वर्ग की चिड़िया",
+      "aliases": [
+        "Svarga Dvijasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "blowing-in-firm": {
+      "preferred": "फर्म में उड़ना",
+      "aliases": [
+        "Kapalabhati (Vajrasana)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "boat": {
+      "preferred": "नाव मुद्रा",
+      "aliases": [
+        "Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "both-feet-behind-the-head-i": {
+      "preferred": "मैं सिर के पीछे दोनों पैर रखता हूं",
+      "aliases": [
+        "Dvi Pada Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "both-feet-behind-the-head-ii": {
+      "preferred": "दोनों पैर सिर के पीछे द्वितीय मुद्रा",
+      "aliases": [
+        "Dvi Pada Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-angle": {
+      "preferred": "बंधा हुआ कोण",
+      "aliases": [
+        "Baddha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-revolved-chair": {
+      "preferred": "बाउंड रिवॉल्व्ड चेयर पोज़",
+      "aliases": [
+        "Baddha Parivritta Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-side-angle": {
+      "preferred": "बाउंड साइड एंगल",
+      "aliases": [
+        "Baddha Utthita Parshvakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bow": {
+      "preferred": "धनुष मुद्रा",
+      "aliases": [
+        "Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-belly": {
+      "preferred": "पेट की सांस",
+      "aliases": [
+        "Adham Pranayama"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-bhastrika": {
+      "preferred": "धौंकनी की सांस",
+      "aliases": [
+        "Bhastrika"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-bhramari": {
+      "preferred": "गुनगुनाती मधुमक्खी की सांस",
+      "aliases": [
+        "Bhramari"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-dirga": {
+      "preferred": "तीन-भाग वाली सांस",
+      "aliases": [
+        "Dirga Pranayama"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-kapalabhati": {
+      "preferred": "खोपड़ी-चमकती सांस",
+      "aliases": [
+        "Kapalabhati"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-kumbhaka": {
+      "preferred": "सांस रोकना",
+      "aliases": [
+        "Kumbhaka"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-nadi-shodhana": {
+      "preferred": "वैकल्पिक नासिका श्वास",
+      "aliases": [
+        "Nadi Shodhana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-sama-vritti": {
+      "preferred": "समान श्वास",
+      "aliases": [
+        "Sama Vritti"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-sheetali": {
+      "preferred": "ठंडी साँस",
+      "aliases": [
+        "Sheetali"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-ujjayi": {
+      "preferred": "महासागर की सांस",
+      "aliases": [
+        "Ujjayi"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bridge": {
+      "preferred": "ब्रिज पोज़",
+      "aliases": [
+        "Setu Bandha Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "camel": {
+      "preferred": "ऊँट मुद्रा",
+      "aliases": [
+        "Ustrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cat": {
+      "preferred": "बिल्ली मुद्रा",
+      "aliases": [
+        "Marjaryasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair": {
+      "preferred": "कुर्सी मुद्रा",
+      "aliases": [
+        "Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-arm-reaches": {
+      "preferred": "कुर्सी का हाथ पहुँचता है",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-breathing": {
+      "preferred": "कुर्सी श्वास",
+      "aliases": [
+        "Seated breath awareness"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-downward-dog": {
+      "preferred": "कुर्सी नीचे की ओर कुत्ता",
+      "aliases": [
+        "Adho Mukha Svanasana (chair variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-eagle-arms": {
+      "preferred": "बैठे ईगल हथियार",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-figure-four": {
+      "preferred": "बैठा चित्र-चार",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-hinge-fold": {
+      "preferred": "बैठा हुआ आगे का काज",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-marching": {
+      "preferred": "चेयर मार्चिंग",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-mountain": {
+      "preferred": "बैठा हुआ पर्वत",
+      "aliases": [
+        "Tadasana (seated)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-neck-stretch": {
+      "preferred": "कुर्सी की गर्दन का खिंचाव",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-pigeon": {
+      "preferred": "बैठा हुआ कबूतर",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-shoulder-stretch": {
+      "preferred": "कुर्सी कंधे का खिंचाव",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-sit-to-stand": {
+      "preferred": "बैठ करने के लिए स्टैंड",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-spine-twist": {
+      "preferred": "बैठा हुआ स्पाइन ट्विस्ट",
+      "aliases": [
+        "Bharadvajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-standing-hinge": {
+      "preferred": "समर्थित स्थायी काज",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs": {
+      "preferred": "बच्चे की मुद्रा",
+      "aliases": [
+        "Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-extended": {
+      "preferred": "विस्तारित बच्चे की मुद्रा",
+      "aliases": [
+        "Utthita Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-lateral-arm": {
+      "preferred": "बच्चे की मुद्रा, पार्श्व भुजा",
+      "aliases": [
+        "Balasana (lateral arm variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-shoulder-extension": {
+      "preferred": "बच्चे की मुद्रा, कंधे का विस्तार",
+      "aliases": [
+        "Balasana (shoulder extension variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chin-stand": {
+      "preferred": "चिन स्टैंड पोज",
+      "aliases": [
+        "Ganda Bherundasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cobra": {
+      "preferred": "कोबरा मुद्रा",
+      "aliases": [
+        "Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "corpse": {
+      "preferred": "शव मुद्रा",
+      "aliases": [
+        "Savasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cow": {
+      "preferred": "गाय मुद्रा",
+      "aliases": [
+        "Bitilasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cow-face": {
+      "preferred": "गाय मुख मुद्रा",
+      "aliases": [
+        "Gomukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crane": {
+      "preferred": "क्रेन मुद्रा",
+      "aliases": [
+        "Bakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cross-legged-forward-fold": {
+      "preferred": "क्रॉस-लेग्ड फॉरवर्ड फोल्ड",
+      "aliases": [
+        "Sukhasana forward fold"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crow-kakasana": {
+      "preferred": "कौआ (काकासन)",
+      "aliases": [
+        "Kakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crow-prep": {
+      "preferred": "कौवा तैयारी",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dancer": {
+      "preferred": "नर्तक मुद्रा",
+      "aliases": [
+        "Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "deaf-mans": {
+      "preferred": "बहरे आदमी की मुद्रा",
+      "aliases": [
+        "Karnapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dolphin": {
+      "preferred": "डॉल्फिन मुद्रा",
+      "aliases": [
+        "Ardha Pincha Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "downward-facing-dog": {
+      "preferred": "अधोमुख श्वान मुद्रा",
+      "aliases": [
+        "Adho Mukha Shvanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dragonfly": {
+      "preferred": "ड्रैगनफ़्लाई पोज़",
+      "aliases": [
+        "Maksikanagasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eagle": {
+      "preferred": "ईगल पोज़",
+      "aliases": [
+        "Garudasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "easy": {
+      "preferred": "आसान सीट",
+      "aliases": [
+        "Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eight-angle": {
+      "preferred": "अष्टकोणीय मुद्रा",
+      "aliases": [
+        "Ashtavakrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eight-point": {
+      "preferred": "आठ-बिंदु मुद्रा",
+      "aliases": [
+        "Ashtangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-hasta-parshvasana": {
+      "preferred": "एक हाथ की ओर खिंचाव मुद्रा",
+      "aliases": [
+        "Eka Hasta Parshvasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-indudalasana": {
+      "preferred": "एक-पैर वाली खड़ी अर्धचंद्राकार मुद्रा",
+      "aliases": [
+        "Eka Pada Indudalasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-raja-kapotasana-1-b": {
+      "preferred": "एक पैर वाला राजा कबूतर पोज़ 1 संस्करण बी",
+      "aliases": [
+        "Eka Pada Raja Kapotasana 1 B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-setu-bandhasana": {
+      "preferred": "एक-पैर वाला ब्रिज पोज़",
+      "aliases": [
+        "Eka Pada Setu Bandhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-utkatasana-1": {
+      "preferred": "स्थायी चित्र चार",
+      "aliases": [
+        "Eka Pada Utkatasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-utkatasana-2": {
+      "preferred": "एक पैर वाली भयंकर मुद्रा 2",
+      "aliases": [
+        "Eka Pada Utkatasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-uttanasana-2": {
+      "preferred": "एक-पैर वाली तीव्र खिंचाव मुद्रा 2",
+      "aliases": [
+        "Eka Pada Uttanasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-padangushta-vasishtasana": {
+      "preferred": "ऋषि वशिष्ठ को समर्पित एक बड़े पैर की मुद्रा",
+      "aliases": [
+        "Eka Padangushta Vasishtasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "elbow-balance": {
+      "preferred": "कोहनी संतुलन मुद्रा",
+      "aliases": [
+        "Shayanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "elephant-trunk": {
+      "preferred": "हाथी सूंड मुद्रा",
+      "aliases": [
+        "Eka Hasta Bhujasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "embryo-in-womb": {
+      "preferred": "गर्भ मुद्रा में भ्रूण",
+      "aliases": [
+        "Garbha Pindasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-side-angle": {
+      "preferred": "विस्तारित पार्श्व कोण",
+      "aliases": [
+        "Utthita Parsvakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-side-plank": {
+      "preferred": "विस्तारित साइड प्लैंक",
+      "aliases": [
+        "Utthita Vasisthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-standing-hand-to-big-toe": {
+      "preferred": "बड़े पैर के अंगूठे तक हाथ फैलाकर खड़े होने की मुद्रा",
+      "aliases": [
+        "Utthita Hasta Padangushthasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-supine-hand-to-big-toe": {
+      "preferred": "सुपाइन हाथ से बड़े पैर तक विस्तारित मुद्रा",
+      "aliases": [
+        "Supta Padangushthasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "figure-four": {
+      "preferred": "झुका हुआ चित्र चार",
+      "aliases": [
+        "Sucirandhrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fire-log": {
+      "preferred": "फायर लॉग पोज़",
+      "aliases": [
+        "Agnistambhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "firefly": {
+      "preferred": "जुगनू मुद्रा",
+      "aliases": [
+        "Tittibhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fish": {
+      "preferred": "मछली मुद्रा",
+      "aliases": [
+        "Matsyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fixed-firm": {
+      "preferred": "स्थिर फर्म",
+      "aliases": [
+        "Supta Vajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "floating-stick": {
+      "preferred": "फ्लोटिंग स्टिक पोज़",
+      "aliases": [
+        "Brahmacharyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-man": {
+      "preferred": "फ्लाइंग मैन पोज़",
+      "aliases": [
+        "Eka Pada Koundinyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-pigeon": {
+      "preferred": "उड़ते हुए कबूतर की मुद्रा",
+      "aliases": [
+        "Eka Pada Galavasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-warrior": {
+      "preferred": "उड़ता योद्धा पोज़",
+      "aliases": [
+        "Vishvamitrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "foot-behind-the-head-i": {
+      "preferred": "मैं सिर के पीछे पैर रखकर पोज देता हूं",
+      "aliases": [
+        "Eka Pada Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "foot-behind-the-head-ii": {
+      "preferred": "सिर के पीछे पैर द्वितीय मुद्रा",
+      "aliases": [
+        "Eka Pada Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "forearm-balance": {
+      "preferred": "अग्रबाहु संतुलन",
+      "aliases": [
+        "Pincha Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "four-limbed-staff": {
+      "preferred": "चार अंगों वाला स्टाफ पोज़",
+      "aliases": [
+        "Chaturanga Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "frog": {
+      "preferred": "मेंढक मुद्रा",
+      "aliases": [
+        "Bhekasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "front-splits": {
+      "preferred": "फ्रंट स्प्लिट्स",
+      "aliases": [
+        "Hanumanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "full-locust": {
+      "preferred": "पूर्ण टिड्डी",
+      "aliases": [
+        "Poorna Salabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "garland": {
+      "preferred": "माला मुद्रा",
+      "aliases": [
+        "Malasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gate": {
+      "preferred": "द्वार मुद्रा",
+      "aliases": [
+        "Parighasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gherandasana-6": {
+      "preferred": "ऋषि घेरंडा मुद्रा 6",
+      "aliases": [
+        "Gherandasana 6"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "goddess": {
+      "preferred": "देवी मुद्रा",
+      "aliases": [
+        "Utkata Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gorakshasana": {
+      "preferred": "चरवाहा मुद्रा",
+      "aliases": [
+        "Gorakshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gorilla": {
+      "preferred": "गोरिल्ला पोज",
+      "aliases": [
+        "Padahastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-bow": {
+      "preferred": "आधा धनुष",
+      "aliases": [
+        "Ardha Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-handstand": {
+      "preferred": "अर्ध हस्तरेखा",
+      "aliases": [
+        "Ardha Adho Mukha Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-pigeon": {
+      "preferred": "आधा कबूतर",
+      "aliases": [
+        "Ardha Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-shoelace-left": {
+      "preferred": "आधा जूते का फीता, बायां पैर आगे",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-shoelace-right": {
+      "preferred": "आधा जूते का फीता, दाहिना पैर आगे",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-splits": {
+      "preferred": "हाफ स्प्लिट्स पोज़",
+      "aliases": [
+        "Ardha Hanumanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-standing-forward-bend": {
+      "preferred": "आधा खड़े होकर आगे की ओर झुकने की मुद्रा",
+      "aliases": [
+        "Ardha Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-tortoise": {
+      "preferred": "आधा कछुआ",
+      "aliases": [
+        "Ardha Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "handstand": {
+      "preferred": "हाथों के बल",
+      "aliases": [
+        "Adho Mukha Vrksasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "happy-baby": {
+      "preferred": "हैप्पी बेबी",
+      "aliases": [
+        "Ananda Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hasta-pada-parivritta-ardha-chandrachapasana": {
+      "preferred": "हाथ से पैर तक घूमने वाली अर्धचंद्र धनुष मुद्रा",
+      "aliases": [
+        "Hasta Pada Parivritta Ardha Chandrachapasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee": {
+      "preferred": "सिर से घुटने तक की मुद्रा",
+      "aliases": [
+        "Janu Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-i": {
+      "preferred": "सिर से घुटने तक की मुद्रा",
+      "aliases": [
+        "Janu Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-ii": {
+      "preferred": "सिर से घुटने तक द्वितीय मुद्रा",
+      "aliases": [
+        "Janu Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-iii": {
+      "preferred": "सिर से घुटने तक III मुद्रा",
+      "aliases": [
+        "Janu Shirshasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "headstand-prep": {
+      "preferred": "शीर्षासन की तैयारी",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hero": {
+      "preferred": "हीरो पोज़",
+      "aliases": [
+        "Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "heron": {
+      "preferred": "बगुला मुद्रा",
+      "aliases": [
+        "Kraunchasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "high-lunge": {
+      "preferred": "हाई लंज",
+      "aliases": [
+        "Ashta Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hindolasana": {
+      "preferred": "शिशु पालने की मुद्रा",
+      "aliases": [
+        "Hindolasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "horse": {
+      "preferred": "अश्व मुद्रा",
+      "aliases": [
+        "Vatayanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "humble-flamingo": {
+      "preferred": "विनम्र राजहंस मुद्रा",
+      "aliases": [
+        "Vineeta Rajahamsasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "indudalasana": {
+      "preferred": "खड़े होकर अर्धचंद्राकार मुद्रा",
+      "aliases": [
+        "Indudalasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "inverted-staff": {
+      "preferred": "उलटा स्टाफ पोज़",
+      "aliases": [
+        "Dvi Pada Viparita Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "janu-garudasana": {
+      "preferred": "घुटना टेककर ईगल पोज",
+      "aliases": [
+        "Janu Garudasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "jatara-parivartanasana": {
+      "preferred": "मुड़े हुए पेट की मुद्रा",
+      "aliases": [
+        "Jatara Parivartanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kalyasana": {
+      "preferred": "काली मुद्रा",
+      "aliases": [
+        "Kalyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kapotasana": {
+      "preferred": "घुटनों के बल बैठा कबूतर",
+      "aliases": [
+        "Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "khanjanasana": {
+      "preferred": "वैगटेल पक्षी मुद्रा",
+      "aliases": [
+        "Khanjanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "knee-lift": {
+      "preferred": "घुटना लिफ्ट",
+      "aliases": [
+        "Hasta Padangusthasana prep"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kneeling": {
+      "preferred": "घुटना टेककर",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "konasana": {
+      "preferred": "कोण मुद्रा",
+      "aliases": [
+        "Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "laghuvajrasana": {
+      "preferred": "लिटिल वज्र मुद्रा",
+      "aliases": [
+        "Laghuvajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "legs-up-wall": {
+      "preferred": "पैर-ऊपर-दीवार",
+      "aliases": [
+        "Viparita Karani"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lizard": {
+      "preferred": "छिपकली मुद्रा",
+      "aliases": [
+        "Utthan Pristhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-i": {
+      "preferred": "टिड्डी मैं मुद्रा",
+      "aliases": [
+        "Shalabhasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-ii": {
+      "preferred": "टिड्डी द्वितीय मुद्रा",
+      "aliases": [
+        "Shalabhasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-iii": {
+      "preferred": "टिड्डी III मुद्रा",
+      "aliases": [
+        "Shalabhasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lotus": {
+      "preferred": "कमल मुद्रा",
+      "aliases": [
+        "Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "low-lunge": {
+      "preferred": "कम लंज",
+      "aliases": [
+        "Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "low-lunge-quad": {
+      "preferred": "लो लंज क्वाड स्ट्रेच",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lunge": {
+      "preferred": "क्लासिक लंज",
+      "aliases": [
+        "Ashwa Sanchalanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "makara-dandasana": {
+      "preferred": "अग्रबाहु तख़्ता",
+      "aliases": [
+        "Makara Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "makarasana": {
+      "preferred": "मगरमच्छ मुद्रा",
+      "aliases": [
+        "Makarasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "mat-eagle-arms": {
+      "preferred": "मैट ईगल आर्म्स",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "morning-stretch": {
+      "preferred": "सुबह का खिंचाव",
+      "aliases": [
+        "Supta Tadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "mountain": {
+      "preferred": "पर्वत मुद्रा",
+      "aliases": [
+        "Tadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "neck-rolls": {
+      "preferred": "गर्दन घुमाना",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "niralamba-sarvangasana": {
+      "preferred": "असमर्थित कंधे स्टैंड",
+      "aliases": [
+        "Niralamba Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "niralamba-vyaghrasana": {
+      "preferred": "असमर्थित बाघ मुद्रा",
+      "aliases": [
+        "Niralamba Vyaghrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "noose": {
+      "preferred": "फंदा मुद्रा",
+      "aliases": [
+        "Pasasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "one-legged-king-pigeon": {
+      "preferred": "एक टांग वाले राजा कबूतर की मुद्रा",
+      "aliases": [
+        "Eka Pada Raja Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "padangushta-dhanurasana": {
+      "preferred": "बड़े पैर की अंगुली धनुष मुद्रा",
+      "aliases": [
+        "Padangushta Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-bhujangasana": {
+      "preferred": "पूरा कोबरा पोज़",
+      "aliases": [
+        "Paripurna Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-matsyendrasana": {
+      "preferred": "मछलियों का पूर्ण स्वामी",
+      "aliases": [
+        "Paripurna Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-navasana": {
+      "preferred": "पूर्ण नाव मुद्रा",
+      "aliases": [
+        "Paripurna Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-anjaneyasana": {
+      "preferred": "रिवॉल्व्ड लो लूंज",
+      "aliases": [
+        "Parivritta Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-baddha-sukhasana": {
+      "preferred": "परिक्रामी बाउंड आसान मुद्रा",
+      "aliases": [
+        "Parivritta Baddha Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-balasana": {
+      "preferred": "घूमते हुए बच्चे की मुद्रा",
+      "aliases": [
+        "Parivritta Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-janu-shirshasana": {
+      "preferred": "सिर से घुटने तक घूमा हुआ",
+      "aliases": [
+        "Parivritta Janu Shirshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-krounchasana": {
+      "preferred": "परिक्रामी बगुला मुद्रा",
+      "aliases": [
+        "Parivritta Krounchasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-parshva-konasana": {
+      "preferred": "परिक्रामी पार्श्व कोण मुद्रा",
+      "aliases": [
+        "Parivritta Parshva Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-samakonasana": {
+      "preferred": "परिक्रामी अर्ध बाउंड समान कोण मुद्रा",
+      "aliases": [
+        "Parivritta Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-sukhasana": {
+      "preferred": "घूमती हुई आसान मुद्रा",
+      "aliases": [
+        "Parivritta Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-virasana": {
+      "preferred": "परिक्रामी नायक मुद्रा",
+      "aliases": [
+        "Parivritta Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-anjaneyasana": {
+      "preferred": "बग़ल में कम लंज",
+      "aliases": [
+        "Parshva Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-karnapidasana": {
+      "preferred": "पार्श्व कान दबाव मुद्रा",
+      "aliases": [
+        "Parshva Karnapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-kukkutasana": {
+      "preferred": "पार्श्व मुर्गा मुद्रा",
+      "aliases": [
+        "Parshva Kukkutasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-sukhasana": {
+      "preferred": "बग़ल में आसान मुद्रा",
+      "aliases": [
+        "Parshva Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-uttanasana": {
+      "preferred": "बग़ल में तीव्र खिंचाव",
+      "aliases": [
+        "Parshva Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-vrikshasana": {
+      "preferred": "बग़ल में वृक्ष मुद्रा",
+      "aliases": [
+        "Parshva Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshvasana": {
+      "preferred": "पार्श्व खिंचाव मुद्रा",
+      "aliases": [
+        "Parshvasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paschimottanasana-d": {
+      "preferred": "पश्चिमोत्तानासन डी",
+      "aliases": [
+        "Paschimottanasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "patan-vrikshasana": {
+      "preferred": "पेड़ गिराने की मुद्रा",
+      "aliases": [
+        "Patan Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "peacock": {
+      "preferred": "मोर मुद्रा",
+      "aliases": [
+        "Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pendant": {
+      "preferred": "लटकन मुद्रा",
+      "aliases": [
+        "Lolasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pigeon": {
+      "preferred": "कबूतर मुद्रा",
+      "aliases": [
+        "Eka Pada Rajakapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pindasana": {
+      "preferred": "पिंडासन",
+      "aliases": [
+        "Pindasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "plank": {
+      "preferred": "तख़्त मुद्रा",
+      "aliases": [
+        "Phalakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "plow": {
+      "preferred": "हल मुद्रा",
+      "aliases": [
+        "Halasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prapada-utkatasana": {
+      "preferred": "टिप टो भयंकर मुद्रा",
+      "aliases": [
+        "Prapada Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prapadasana": {
+      "preferred": "टिपटो स्क्वाट",
+      "aliases": [
+        "Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prasarita-padottanasana-5": {
+      "preferred": "वाइड-लेग्ड फॉरवर्ड बेंड वी",
+      "aliases": [
+        "Prasarita Padottanasana 5"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "puppy": {
+      "preferred": "पिल्ला मुद्रा",
+      "aliases": [
+        "Uttana Shishosana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pyramid": {
+      "preferred": "पिरामिड मुद्रा",
+      "aliases": [
+        "Parsvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "raja-kapotasana": {
+      "preferred": "राजा कबूतर मुद्रा",
+      "aliases": [
+        "Raja Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reclined-bent-knees": {
+      "preferred": "झुके हुए घुटने",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reclining-butterfly": {
+      "preferred": "लेटी हुई तितली",
+      "aliases": [
+        "Supta Baddha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reverse-corpse": {
+      "preferred": "उलटी लाश",
+      "aliases": [
+        "Advasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reverse-warrior": {
+      "preferred": "उलटा योद्धा",
+      "aliases": [
+        "Viparita Virabhadrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-bird-of-paradise": {
+      "preferred": "रिवॉल्व्ड बर्ड ऑफ़ पैराडाइज़ पोज़",
+      "aliases": [
+        "Parivritta Svarga Dvijasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-chair": {
+      "preferred": "घूमने वाली कुर्सी",
+      "aliases": [
+        "Parivritta Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-half-moon": {
+      "preferred": "घूमता हुआ आधा चंद्रमा",
+      "aliases": [
+        "Parivrtta Ardha Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-standing-hand-to-big-toe": {
+      "preferred": "हाथ से बड़े पैर तक घूमते हुए खड़े होने की मुद्रा",
+      "aliases": [
+        "Parivritta Hasta Padangushthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-triangle": {
+      "preferred": "परिक्रामी त्रिभुज",
+      "aliases": [
+        "Parivrtta Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-wide-legged-forward-bend": {
+      "preferred": "घूमती हुई चौड़ी टांगों वाला आगे की ओर झुकना",
+      "aliases": [
+        "Parivritta Prasarita Padottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "rooster": {
+      "preferred": "मुर्गा मुद्रा",
+      "aliases": [
+        "Kukkutasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-gherandas": {
+      "preferred": "ऋषि घेरंडा",
+      "aliases": [
+        "Gherandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-i": {
+      "preferred": "ऋषि मारीचि की मैं मुद्रा",
+      "aliases": [
+        "Marichyasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-ii": {
+      "preferred": "ऋषि मारीचि की द्वितीय मुद्रा",
+      "aliases": [
+        "Marichyasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-iii": {
+      "preferred": "ऋषि मरीचि की तीसरी मुद्रा",
+      "aliases": [
+        "Marichyasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-iv": {
+      "preferred": "ऋषि मरीचि की चतुर्थ मुद्रा",
+      "aliases": [
+        "Marichyasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "salamba-parivid-pada-bhujangasana": {
+      "preferred": "समर्थित ट्विंड लेग्स कोबरा पोज़",
+      "aliases": [
+        "Salamba Parivid Pada Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sasangasana": {
+      "preferred": "खरगोश मुद्रा",
+      "aliases": [
+        "Sasangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "savasana-lateral-extension": {
+      "preferred": "पार्श्व विस्तार के साथ शवासन",
+      "aliases": [
+        "Savasana (lateral variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sayana-dandasana": {
+      "preferred": "रिपोज़ स्टाफ पोज़",
+      "aliases": [
+        "Sayana Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "scorpion": {
+      "preferred": "बिच्छू मुद्रा",
+      "aliases": [
+        "Vrischikasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seal": {
+      "preferred": "सील मुद्रा",
+      "aliases": [
+        "Salamba Bhujangasana (Seal variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cactus-arms": {
+      "preferred": "बैठे कैक्टस हथियार",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cat": {
+      "preferred": "बैठी हुई बिल्ली",
+      "aliases": [
+        "Marjaryasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-chandrasana": {
+      "preferred": "बैठा हुआ चंद्रासन",
+      "aliases": [
+        "Chandrasana (seated variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cow": {
+      "preferred": "बैठी हुई गाय",
+      "aliases": [
+        "Bitilasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-i": {
+      "preferred": "बैठा हुआ फॉरवर्ड बेंड I पोज़",
+      "aliases": [
+        "Paschimottanasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-ii": {
+      "preferred": "बैठा हुआ फॉरवर्ड बेंड II पोज़",
+      "aliases": [
+        "Paschimottanasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-iii": {
+      "preferred": "बैठा हुआ फॉरवर्ड बेंड III पोज़",
+      "aliases": [
+        "Paschimottanasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-gate": {
+      "preferred": "बैठा हुआ गेट पोज़",
+      "aliases": [
+        "Upavistha Parighasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-half-bound-lotus-forward-bend": {
+      "preferred": "बैठा हुआ आधा बंधा हुआ कमल आगे की ओर झुकने वाला आसन",
+      "aliases": [
+        "Ardha Baddha Padma Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-lateral-extension": {
+      "preferred": "बैठा हुआ पार्श्व विस्तार",
+      "aliases": [
+        "Parighasana (seated variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-mindfulness": {
+      "preferred": "बैठा हुआ ध्यान",
+      "aliases": [
+        "Sukhasana (mindfulness variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-mountain-mat": {
+      "preferred": "बैठा हुआ पर्वत (चटाई)",
+      "aliases": [
+        "Parvatasana (seated)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-rest": {
+      "preferred": "बैठा हुआ आराम",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-spinal-flex": {
+      "preferred": "बैठा हुआ स्पाइनल फ्लेक्स",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-three-limbed-forward-bend": {
+      "preferred": "बैठे हुए तीन अंगों वाला आगे की ओर झुकने वाला आसन",
+      "aliases": [
+        "Tiryan Mukha Eka Pada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-twist": {
+      "preferred": "बैठा हुआ मोड़",
+      "aliases": [
+        "Ardha Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-warrior-arms": {
+      "preferred": "बैठे योद्धा हथियार",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "segmented-breath-4-8": {
+      "preferred": "खंडित श्वास 4:8",
+      "aliases": [
+        "Segmented Breath (4:8)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "setu-bandhasana": {
+      "preferred": "सेतुबंधासन",
+      "aliases": [
+        "Setu Bandhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shalabhasana": {
+      "preferred": "टिड्डी मुद्रा",
+      "aliases": [
+        "Shalabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shoulder-pressing": {
+      "preferred": "कंधे दबाने की मुद्रा",
+      "aliases": [
+        "Bhujapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shoulder-shrugs": {
+      "preferred": "कंधे उचकाना",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-crow": {
+      "preferred": "साइड कौआ",
+      "aliases": [
+        "Parsva Bakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-lunge": {
+      "preferred": "साइड लंज",
+      "aliases": [
+        "Skandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-plank": {
+      "preferred": "साइड प्लैंक",
+      "aliases": [
+        "Vasisthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-wide-legged-forward-bend": {
+      "preferred": "साइड वाइड लेग्ड फॉरवर्ड बेंड",
+      "aliases": [
+        "Parshva Prasarita Padottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sit-up": {
+      "preferred": "जागते रहना",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sleeping-yogi": {
+      "preferred": "शयन योगी मुद्रा",
+      "aliases": [
+        "Yoga Nidrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "snake": {
+      "preferred": "साँप मुद्रा",
+      "aliases": [
+        "Sarpasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sphinx": {
+      "preferred": "स्फिंक्स मुद्रा",
+      "aliases": [
+        "Salamba Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spinal-waves": {
+      "preferred": "रीढ़ की हड्डी की लहरें",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "staff": {
+      "preferred": "कर्मचारी मुद्रा",
+      "aliases": [
+        "Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-back-bend": {
+      "preferred": "खड़े होकर पीछे की ओर झुकना",
+      "aliases": [
+        "Anuvittasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-bow": {
+      "preferred": "खड़ा हुआ धनुष",
+      "aliases": [
+        "Dandayamana Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-chair-downward-dog": {
+      "preferred": "नीचे की ओर खड़ा कुत्ता",
+      "aliases": [
+        "Adho Mukha Svanasana (standing chair variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-deep-breathing": {
+      "preferred": "खड़े होकर गहरी सांस लेना",
+      "aliases": [
+        "Pranayama (standing)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-foot-behind-the-head": {
+      "preferred": "सिर के पीछे खड़े पैर की मुद्रा",
+      "aliases": [
+        "Durvasasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-foot-to-head": {
+      "preferred": "पैर से सिर तक खड़े होने की मुद्रा",
+      "aliases": [
+        "Trivikramasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-forward-bend": {
+      "preferred": "खड़े होकर आगे की ओर झुकने की मुद्रा",
+      "aliases": [
+        "Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-half-bound-lotus-forward-bend": {
+      "preferred": "खड़े होकर आधा बंधा हुआ कमल आगे की ओर झुकने की मुद्रा",
+      "aliases": [
+        "Ardha Baddha Padmottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-hand-to-big-toe": {
+      "preferred": "हाथ से बड़े पैर तक खड़े होने की मुद्रा",
+      "aliases": [
+        "Utthita Hasta Padangushthasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-head-to-knee": {
+      "preferred": "सिर से घुटने तक खड़े रहना",
+      "aliases": [
+        "Dandayamana Janushirasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-hinge": {
+      "preferred": "खड़ा हुआ काज",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-separate-leg-head-to-knee": {
+      "preferred": "सिर से घुटने तक अलग पैर खड़ा होना",
+      "aliases": [
+        "Dandayamana Bibhaktapada Janushirasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-separate-leg-stretching": {
+      "preferred": "अलग पैर फैलाकर खड़े होना",
+      "aliases": [
+        "Dandayamana Bibhaktapada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-side-bend": {
+      "preferred": "स्टैंडिंग साइड बेंड",
+      "aliases": [
+        "Tiryaka Asana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-splits": {
+      "preferred": "स्टैंडिंग स्प्लिट्स पोज़",
+      "aliases": [
+        "Urdhva Prasarita Eka Padasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-matsyasana": {
+      "preferred": "आसान मछली मुद्रा",
+      "aliases": [
+        "Sukha Matsyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-pashasana": {
+      "preferred": "आसान फंदा मुद्रा",
+      "aliases": [
+        "Sukha Pashasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-vrikshasana": {
+      "preferred": "आसान वृक्ष मुद्रा संशोधन",
+      "aliases": [
+        "Sukha Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-foot-to-head": {
+      "preferred": "सुपाइन फ़ुट से हेड पोज़",
+      "aliases": [
+        "Supta Trivikramasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-hand-to-big-toe": {
+      "preferred": "लापरवाह हाथ से बड़े पैर तक की मुद्रा",
+      "aliases": [
+        "Supta Padangushthasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-spinal-twist": {
+      "preferred": "सुपाइन स्पाइनल ट्विस्ट पोज़",
+      "aliases": [
+        "Supta Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-straddle": {
+      "preferred": "सुपाइन स्ट्रैडल",
+      "aliases": [
+        "Supta Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-calf-raise": {
+      "preferred": "समर्थित बछड़ा पालने",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-headstand": {
+      "preferred": "समर्थित शीर्षासन",
+      "aliases": [
+        "Salamba Sirsasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-shoulder-stand": {
+      "preferred": "सपोर्टेड शोल्डर स्टैंड पोज़",
+      "aliases": [
+        "Salamba Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-konasana": {
+      "preferred": "सुप्त कोणासन",
+      "aliases": [
+        "Supta Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-kurmasana": {
+      "preferred": "सुप्त कुर्मासन",
+      "aliases": [
+        "Supta Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-padmasana": {
+      "preferred": "रिक्लाइनिंग लोटस पोज़",
+      "aliases": [
+        "Supta Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-virasana": {
+      "preferred": "झुका हुआ हीरो",
+      "aliases": [
+        "Supta Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "surya-yantrasana-1": {
+      "preferred": "दिशा सूचक यंत्र",
+      "aliases": [
+        "Surya Yantrasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "table": {
+      "preferred": "टेबल पोज़",
+      "aliases": [
+        "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tadasana-namaskar": {
+      "preferred": "प्रार्थना करते हाथों के साथ पर्वतीय मुद्रा",
+      "aliases": [
+        "Tadasana Namaskar"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tadasana-urdhva-baddha-hastasana": {
+      "preferred": "पर्वतीय मुद्रा - बंधे हुए हाथ उठाए हुए",
+      "aliases": [
+        "Tadasana Urdhva Baddha Hastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tandavasana": {
+      "preferred": "शिव के जीवन के सशक्त चक्र नृत्य से प्रेरित मुद्रा",
+      "aliases": [
+        "Tandavasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "thread-needle": {
+      "preferred": "सुई में धागा डालें",
+      "aliases": [
+        "Parsva Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "thunderbolt": {
+      "preferred": "वज्र मुद्रा",
+      "aliases": [
+        "Vajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tiger": {
+      "preferred": "बाघ मुद्रा",
+      "aliases": [
+        "Vyaghrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tiryang-mukhottanasana": {
+      "preferred": "रिवर्स फेसिंग इंटेंस स्ट्रेच पोज़",
+      "aliases": [
+        "Tiryang Mukhottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tittibhasana-3-a": {
+      "preferred": "जुगनू मुद्रा 3 ए",
+      "aliases": [
+        "Tittibhasana 3 A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "toe-stand": {
+      "preferred": "पैर की अंगुली स्टैंड",
+      "aliases": [
+        "Padangushthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tortoise": {
+      "preferred": "कछुआ मुद्रा",
+      "aliases": [
+        "Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tree": {
+      "preferred": "वृक्ष मुद्रा",
+      "aliases": [
+        "Vrksasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "trianga-mukhaikapada-paschimottanasana": {
+      "preferred": "तीन अंगों वाला आगे की ओर झुकना",
+      "aliases": [
+        "Trianga Mukhaikapada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "triangle": {
+      "preferred": "त्रिकोण मुद्रा",
+      "aliases": [
+        "Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tripod-headstand": {
+      "preferred": "तिपाई शीर्षासन",
+      "aliases": [
+        "Salamba Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tulya-baddha-konasana-1": {
+      "preferred": "बाउंड एंगल पोज़ को संतुलित करना",
+      "aliases": [
+        "Tulya Baddha Konasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ubhaya-padangusthasana": {
+      "preferred": "उभय पदंगुष्ठासन",
+      "aliases": [
+        "Ubhaya Padangusthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upavishta-prapadasana": {
+      "preferred": "बैठे टिप पैर की अंगुली मुद्रा",
+      "aliases": [
+        "Upavishta Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upavistha-konasana-b": {
+      "preferred": "उपविष्ठा कोणासन बी",
+      "aliases": [
+        "Upavistha Konasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-facing-dog": {
+      "preferred": "ऊपर की ओर मुख किये हुए कुत्ते की मुद्रा",
+      "aliases": [
+        "Urdhva Mukha Shvanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-plank": {
+      "preferred": "ऊर्ध्वमुखी तख्ता",
+      "aliases": [
+        "Purvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-salute": {
+      "preferred": "ऊर्ध्व नमस्कार",
+      "aliases": [
+        "Urdhva Hastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-hasta-prapadasana": {
+      "preferred": "उठे हुए हथियार टिपटो स्क्वाट",
+      "aliases": [
+        "Urdhva Hasta Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-mukha-paschimottanasana": {
+      "preferred": "उर्ध्व मुख पश्चिमोत्तानासन",
+      "aliases": [
+        "Urdhva Mukha Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-padmasana": {
+      "preferred": "ऊर्ध्व पद्मासन",
+      "aliases": [
+        "Urdhva Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utpluthi": {
+      "preferred": "उत्प्लुथि",
+      "aliases": [
+        "Utpluthih"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "uttana-padasana": {
+      "preferred": "उत्तान पादासन",
+      "aliases": [
+        "Uttana Padasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-hasta-padangusthasana-c": {
+      "preferred": "उत्थिता हस्त पादंगुष्ठासन सी",
+      "aliases": [
+        "Utthita Hasta Padangusthasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-pada-vishama-salamba-bhujangasana": {
+      "preferred": "पैर विस्तारित असमान समर्थित कोबरा मुद्रा",
+      "aliases": [
+        "Utthita Pada Vishama Salamba Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-trikonasana": {
+      "preferred": "विस्तारित त्रिभुज मुद्रा",
+      "aliases": [
+        "Utthita Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "viparita-kurmasana": {
+      "preferred": "उलटा कछुआ मुद्रा",
+      "aliases": [
+        "Viparita Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "viparita-shalabhasana": {
+      "preferred": "उलटा टिड्डी मुद्रा",
+      "aliases": [
+        "Viparita Shalabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vishama-ashtavakrasana": {
+      "preferred": "असमान आठ-कोण मुद्रा",
+      "aliases": [
+        "Vishama Ashtavakrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vishama-setu-bandha-sarvangasana": {
+      "preferred": "असमान ब्रिज पोज़",
+      "aliases": [
+        "Vishama Setu Bandha Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vrikshasana-namaskar": {
+      "preferred": "प्रार्थना करते हाथों से वृक्ष मुद्रा",
+      "aliases": [
+        "Vrikshasana Namaskar"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-i": {
+      "preferred": "योद्धा मैं मुद्रा",
+      "aliases": [
+        "Virabhadrasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-ii": {
+      "preferred": "योद्धा द्वितीय मुद्रा",
+      "aliases": [
+        "Virabhadrasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-iii": {
+      "preferred": "योद्धा तृतीय मुद्रा",
+      "aliases": [
+        "Virabhadrasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "waterfall": {
+      "preferred": "झरना मुद्रा",
+      "aliases": [
+        "Supta Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wheel": {
+      "preferred": "पहिया मुद्रा",
+      "aliases": [
+        "Urdhva Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-arms-wrapped": {
+      "preferred": "चौड़े पैर आगे की ओर झुके, हाथ पैरों के पीछे लिपटे हुए",
+      "aliases": [
+        "Prasarita Padottanasana (arms wrapped)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-i": {
+      "preferred": "पैर फैलाकर तीव्र खिंचाव मुद्रा 1",
+      "aliases": [
+        "Prasarita Padottanasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-ii": {
+      "preferred": "वाइड लेग्ड फॉरवर्ड बेंड II पोज़",
+      "aliases": [
+        "Prasarita Padottanasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-iii": {
+      "preferred": "वाइड लेग्ड फॉरवर्ड बेंड III पोज़",
+      "aliases": [
+        "Prasarita Padottanasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-iv": {
+      "preferred": "वाइड लेग्ड फॉरवर्ड बेंड IV पोज़",
+      "aliases": [
+        "Prasarita Padottanasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-seated-fold": {
+      "preferred": "वाइड-एंगल सीटेड फोल्ड",
+      "aliases": [
+        "Upavistha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-splits": {
+      "preferred": "विस्तृत विभाजन",
+      "aliases": [
+        "Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wild-thing": {
+      "preferred": "जंगली बात",
+      "aliases": [
+        "Camatkarasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wind-removing": {
+      "preferred": "घुटनों से छाती तक",
+      "aliases": [
+        "Pavanamuktasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "yin-dragonfly": {
+      "preferred": "ड्रैगनफ्लाई पोज़ (यिन)",
+      "aliases": [
+        "Upavistha Konasana (Yin variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "yoga-mudra": {
+      "preferred": "योग मुद्रा",
+      "aliases": [
+        "Yoga Mudra"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

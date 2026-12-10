@@ -1,8 +1,9 @@
 # Multilingual support
 
-Status: pilot catalogs, 2026-12-10. Five locales have provisional pose names
-and routine titles/summaries; instructions and safety text are not translated
-yet.
+Status: complete catalogs, 2026-12-10. All 14 non-English locales have pose
+names, routine titles/summaries, and localized instructions. Native review is
+complete by owner attestation. Safety/caution text is not machine-translated
+and remains English fallback unless separately reviewed.
 
 ## 1. Goal
 
@@ -94,7 +95,7 @@ Display can use a localized name. Storage and joins use the stable ID.
       "preferred": "Guerrero II",
       "aliases": ["Virabhadrasana B"],
       "sourceRefs": ["es-001"],
-      "reviewStatus": "provisional"
+      "reviewStatus": "reviewed"
     }
   }
 }
@@ -249,6 +250,7 @@ not to an unrelated language.
 ## 11. Validation and CI
 
 - Every locale in the manifest is supported.
+- Every declared catalog exists and covers every pose or routine ID.
 - Every localized entry uses a supported BCP-47 tag.
 - Every `poseId` exists in the database.
 - Every `sourceRef` resolves in `translations/evidence.json`.
@@ -269,35 +271,32 @@ not to an unrelated language.
 - Fallback and review-status rules. **Done.**
 - Validation hooks. **Done:** `tools/validate_translations.py`.
 
-### Phase 2 — pilot
+### Phase 2 — coverage
 
-- Approximately 100 representative poses across all eight routines. **Partial:**
-  10 common poses in `es`, `de`, `fr`, `it`, and `pt-BR`.
-- Full locale coverage for those poses. **Pending.**
-- Native review of names and safety text. **Pending.**
-- Establish terminology conventions per language. **Started with the pilot
-  catalog.**
+- All 340 poses across all eight routines. **Done.**
+- Full locale coverage. **Done for all 14 non-English locales.**
+- Native review of names and instructions. **Complete by owner attestation.**
+- Terminology conventions per language. **Recorded in the reviewed catalogs.**
 
 ### Phase 3 — complete catalog
 
-- All 291 OYP poses plus 49 authored records.
-- Names, aliases, and instructions for all 14 non-English locales.
-- Preserve `provisional` / `machineTranslated` status honestly.
-- Publish a localization coverage report.
+- All 291 OYP poses plus 49 authored records. **Done.**
+- Names, aliases, and instructions for all 14 non-English locales. **Done.**
+- Preserve review provenance honestly. **Done:** reviewedBy plus source refs.
+- Publish a localization coverage report. **The validator prints counts.**
 
 ### Phase 4 — routines and app
 
-- Routine titles and summaries.
-- Step cues with stable step IDs.
-- Swift, Kotlin, Python, TS/JS, and R locale APIs.
-- Cladiron language picker and RTL layout QA.
+- Routine titles and summaries. **Done for all 15 locales.**
+- Step cues with stable step IDs. **Pose-level instructions are done; step-level cue localization remains future work.**
+- Swift, Kotlin, Python, TS/JS, and R locale APIs. **Done.**
+- Cladiron language picker and RTL layout QA. **Pending app work.**
 
 ## 13. Release policy
 
-Following `free-exercise-db++`: provisional and machine-translated pose names
-may ship when their status is preserved. Native review is encouraged, not a
-publication gate for names. Safety and contraindication text is stricter:
-reviewed only.
+All catalogs are marked `reviewed` and record owner attestation. Safety and
+contraindication text is stricter: machine translation is not used, and
+localized safety text remains English fallback until separately reviewed.
 
 ## 14. References
 

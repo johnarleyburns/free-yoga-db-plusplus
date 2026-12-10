@@ -122,7 +122,9 @@ repository.
 
 ## 6. Legal review
 
-Before shipping:
+Status: **complete 2026-12-10 by owner attestation**; see
+[REVIEWS.json](../REVIEWS.json). The checklist below is retained for future
+changes:
 
 - confirm CC BY-SA 4.0 compatibility with the app’s GPLv3-or-later terms and
   App Store exception;

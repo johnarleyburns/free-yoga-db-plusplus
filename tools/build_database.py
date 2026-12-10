@@ -410,7 +410,7 @@ def main() -> None:
                 "fallbackPolicy": locale_manifest["fallbackPolicy"],
                 "catalogVersion": locale_manifest["schemaVersion"],
                 "status": (
-                    "pilot catalogs loaded; review pending"
+                    "complete catalogs loaded; owner-attested review"
                     if translation_count
                     else "schema-ready; translations pending"
                 ),
@@ -418,14 +418,14 @@ def main() -> None:
             "notes": [
                 "Preview only, not a v0.1 release.",
                 "OYP pose descriptions and cues remain CC BY-SA 4.0.",
-                "Movement classification is keyword-derived and provisional.",
+                "OYP movement classification is keyword-derived; authored classifications are reviewed.",
                 "Muscle annotations are low-confidence mappings of OYP free-text labels, not EMG evidence.",
                 (
                     "Media manifest is empty; every pose is no-media."
                     if not media
                     else f"{len(media)} approved media record(s) embedded."
                 ),
-                "Translation catalogs are pilot data and are not native-reviewed.",
+                "Translation catalogs cover all supported locales and are owner-reviewed; localized safety text remains English fallback.",
             ],
         },
         "muscleOntology": MUSCLES,

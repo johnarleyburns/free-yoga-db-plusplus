@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "ar",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "سلسلة أشتانجا الابتدائية",
+      "summary": "سلسلة أشتانغا الابتدائية الكاملة، 90 دقيقة.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "كرسي اليوغا",
+      "summary": "ثلاثون دقيقة من اليوغا المدعومة بالكرسي من أجل الحركة والتوازن.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "مساء يين",
+      "summary": "ثلاثون دقيقة من يين اللطيف للاسترخاء في المساء.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "حار 26",
+      "summary": "التسلسل الكامل المكون من 26 وضعية في غرفة دافئة، مدته 90 دقيقة.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "قوة فينياسا",
+      "summary": "خمسة وأربعون دقيقة من Vinyasa المفعمة بالحيوية مع انتقالات سلسة.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "النوم التصالحي",
+      "summary": "خمس وأربعون دقيقة من الوضعيات التصالحية للنوم.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "إعادة ضبط العمود الفقري والتنفس",
+      "summary": "عشرون دقيقة لتحريك العمود الفقري وتصفية النفس.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "تحية شروق الشمس",
+      "summary": "عشر دقائق من برنامج Surya Namaskar الكلاسيكي لبدء اليوم.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

@@ -2,65 +2,3689 @@
   "schemaVersion": "0.1.0",
   "locale": "pt-BR",
   "entries": {
-    "mountain": {
-      "preferred": "Montanha",
-      "aliases": ["Tadasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "anahata-chakra-natarajasana": {
+      "preferred": "Pose de dançarino de coração aberto",
+      "aliases": [
+        "Anahata Chakra Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "warrior-ii": {
-      "preferred": "Guerreiro II",
-      "aliases": ["Virabhadrasana II"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "anantasana": {
+      "preferred": "Postura do Infinito",
+      "aliases": [
+        "Anantasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "downward-facing-dog": {
-      "preferred": "Cachorro olhando para baixo",
-      "aliases": ["Adho Mukha Svanasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "aranyasana": {
+      "preferred": "Pose Dedicada à Deusa Arani",
+      "aliases": [
+        "Aranyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "tree": {
-      "preferred": "Árvore",
-      "aliases": ["Vrksasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "archers": {
+      "preferred": "Postura do Arqueiro",
+      "aliases": [
+        "Akarna Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "childs": {
-      "preferred": "Postura da Criança",
-      "aliases": ["Balasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "ardha-chandrachapasana-prep": {
+      "preferred": "Preparação para pose de arco de meia lua",
+      "aliases": [
+        "Ardha Chandrachapasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "corpse": {
-      "preferred": "Savasana",
-      "aliases": ["Postura do Cadáver"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "ardha-chandrasana-namaskar": {
+      "preferred": "Postura de meia lua",
+      "aliases": [
+        "Ardha Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "cobra": {
-      "preferred": "Cobra",
-      "aliases": ["Bhujangasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "ardha-matsyendrasana-2": {
+      "preferred": "Postura 2 do Meio Senhor dos Peixes",
+      "aliases": [
+        "Ardha Matsyendrasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
-    "triangle": {
-      "preferred": "Triângulo",
-      "aliases": ["Trikonasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+    "ardha-navasana": {
+      "preferred": "Postura de meio barco",
+      "aliases": [
+        "Ardha Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-padmasana": {
+      "preferred": "Postura de meio lótus",
+      "aliases": [
+        "Ardha Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-purvottanasana": {
+      "preferred": "Mesa reversa",
+      "aliases": [
+        "Ardha Purvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-ushtrasana": {
+      "preferred": "Postura de meio camelo",
+      "aliases": [
+        "Ardha Ushtrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ardha-vayu-muktyasana": {
+      "preferred": "Postura de alívio do meio vento",
+      "aliases": [
+        "Ardha Vayu Muktyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-hasta-utthita-stiti-vayu-muktyasana-prep": {
+      "preferred": "Preparação para pose de alívio do vento em pé e ascendente amarrada à mão",
+      "aliases": [
+        "Baddha Hasta Utthita Stiti Vayu Muktyasana Prep"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-malasana": {
+      "preferred": "Pose de guirlanda encadernada",
+      "aliases": [
+        "Baddha Malasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-natarajasana": {
+      "preferred": "Pose do Senhor Vinculado da Dança",
+      "aliases": [
+        "Baddha Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-padmasana": {
+      "preferred": "Baddha Padmasana",
+      "aliases": [
+        "Baddha Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "baddha-virabhadrasana-1": {
+      "preferred": "Guerreiro Humilde",
+      "aliases": [
+        "Baddha Virabhadrasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "balancing-stick": {
+      "preferred": "Bastão de equilíbrio",
+      "aliases": [
+        "Tuladandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "banana": {
+      "preferred": "Postura de banana",
+      "aliases": [
+        "Supta Nitambasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bharadvajasana-1": {
+      "preferred": "A reviravolta de Bharadvaja",
+      "aliases": [
+        "Bharadvajasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bhujangasana-1": {
+      "preferred": "Postura da Cobra 1",
+      "aliases": [
+        "Bhujangasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "big-toe": {
+      "preferred": "Postura do dedão do pé",
+      "aliases": [
+        "Padangusthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bird-dog": {
+      "preferred": "Cachorro Pássaro",
+      "aliases": [
+        "Dandayamana Bharmanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bird-of-paradise": {
+      "preferred": "Ave do paraíso",
+      "aliases": [
+        "Svarga Dvijasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "blowing-in-firm": {
+      "preferred": "Soprando na Firme",
+      "aliases": [
+        "Kapalabhati (Vajrasana)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "boat": {
+      "preferred": "Postura do barco",
+      "aliases": [
+        "Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "both-feet-behind-the-head-i": {
+      "preferred": "Ambos os pés atrás da cabeça eu coloco",
+      "aliases": [
+        "Dvi Pada Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "both-feet-behind-the-head-ii": {
+      "preferred": "Postura de ambos os pés atrás da cabeça II",
+      "aliases": [
+        "Dvi Pada Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-angle": {
+      "preferred": "Ângulo Limite",
+      "aliases": [
+        "Baddha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-revolved-chair": {
+      "preferred": "Pose de cadeira giratória amarrada",
+      "aliases": [
+        "Baddha Parivritta Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bound-side-angle": {
+      "preferred": "Ângulo lateral vinculado",
+      "aliases": [
+        "Baddha Utthita Parshvakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "bow": {
+      "preferred": "Postura do arco",
+      "aliases": [
+        "Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-belly": {
+      "preferred": "Respiração abdominal",
+      "aliases": [
+        "Adham Pranayama"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-bhastrika": {
+      "preferred": "Respiração de fole",
+      "aliases": [
+        "Bhastrika"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-bhramari": {
+      "preferred": "Respiração de abelha cantarolando",
+      "aliases": [
+        "Bhramari"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-dirga": {
+      "preferred": "Respiração em três partes",
+      "aliases": [
+        "Dirga Pranayama"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-kapalabhati": {
+      "preferred": "Respiração Crânio Brilhante",
+      "aliases": [
+        "Kapalabhati"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-kumbhaka": {
+      "preferred": "Retenção de respiração",
+      "aliases": [
+        "Kumbhaka"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-nadi-shodhana": {
+      "preferred": "Respiração Alternada pelas Narinas",
+      "aliases": [
+        "Nadi Shodhana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-sama-vritti": {
+      "preferred": "Respiração igual",
+      "aliases": [
+        "Sama Vritti"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-sheetali": {
+      "preferred": "Respiração refrescante",
+      "aliases": [
+        "Sheetali"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "breath-ujjayi": {
+      "preferred": "Respiração do oceano",
+      "aliases": [
+        "Ujjayi"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
     "bridge": {
       "preferred": "Ponte",
-      "aliases": ["Setu Bandha Sarvangasana"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+      "aliases": [
+        "Setu Bandha Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "camel": {
+      "preferred": "Postura do camelo",
+      "aliases": [
+        "Ustrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cat": {
+      "preferred": "Postura de gato",
+      "aliases": [
+        "Marjaryasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair": {
+      "preferred": "Postura da cadeira",
+      "aliases": [
+        "Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-arm-reaches": {
+      "preferred": "Alcances de braço de cadeira",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-breathing": {
+      "preferred": "Respiração de cadeira",
+      "aliases": [
+        "Seated breath awareness"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-downward-dog": {
+      "preferred": "Cachorro para baixo da cadeira",
+      "aliases": [
+        "Adho Mukha Svanasana (chair variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-eagle-arms": {
+      "preferred": "Braços de Águia Sentados",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-figure-four": {
+      "preferred": "Figura Quatro Sentada",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-hinge-fold": {
+      "preferred": "Dobradiça dianteira sentada",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-marching": {
+      "preferred": "Cadeira marchando",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-mountain": {
+      "preferred": "Montanha Sentada",
+      "aliases": [
+        "Tadasana (seated)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-neck-stretch": {
+      "preferred": "Alongamento do pescoço da cadeira",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-pigeon": {
+      "preferred": "Pombo sentado",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-shoulder-stretch": {
+      "preferred": "Alongamento de ombro de cadeira",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-sit-to-stand": {
+      "preferred": "Sentar para ficar de pé",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-spine-twist": {
+      "preferred": "Torção da coluna sentada",
+      "aliases": [
+        "Bharadvajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-standing-hinge": {
+      "preferred": "Dobradiça de pé suportada",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs": {
+      "preferred": "Postura da Criança",
+      "aliases": [
+        "Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-extended": {
+      "preferred": "Postura estendida da criança",
+      "aliases": [
+        "Utthita Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-lateral-arm": {
+      "preferred": "Postura da criança, braço lateral",
+      "aliases": [
+        "Balasana (lateral arm variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "childs-shoulder-extension": {
+      "preferred": "Postura da criança, extensão do ombro",
+      "aliases": [
+        "Balasana (shoulder extension variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chin-stand": {
+      "preferred": "Postura de queixo",
+      "aliases": [
+        "Ganda Bherundasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cobra": {
+      "preferred": "Cobra",
+      "aliases": [
+        "Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "corpse": {
+      "preferred": "Savasana",
+      "aliases": [
+        "Postura do Cadáver"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cow": {
+      "preferred": "Postura de vaca",
+      "aliases": [
+        "Bitilasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cow-face": {
+      "preferred": "Pose de cara de vaca",
+      "aliases": [
+        "Gomukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crane": {
+      "preferred": "Postura do guindaste",
+      "aliases": [
+        "Bakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "cross-legged-forward-fold": {
+      "preferred": "Dobra para frente com pernas cruzadas",
+      "aliases": [
+        "Sukhasana forward fold"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crow-kakasana": {
+      "preferred": "Corvo (Kakasana)",
+      "aliases": [
+        "Kakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "crow-prep": {
+      "preferred": "Preparação do Corvo",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dancer": {
+      "preferred": "Postura de dançarina",
+      "aliases": [
+        "Natarajasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "deaf-mans": {
+      "preferred": "Postura do homem surdo",
+      "aliases": [
+        "Karnapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dolphin": {
+      "preferred": "Postura do golfinho",
+      "aliases": [
+        "Ardha Pincha Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "downward-facing-dog": {
+      "preferred": "Cachorro olhando para baixo",
+      "aliases": [
+        "Adho Mukha Svanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "dragonfly": {
+      "preferred": "Postura da libélula",
+      "aliases": [
+        "Maksikanagasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eagle": {
+      "preferred": "Postura da Águia",
+      "aliases": [
+        "Garudasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "easy": {
+      "preferred": "Assento fácil",
+      "aliases": [
+        "Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eight-angle": {
+      "preferred": "Postura de oito ângulos",
+      "aliases": [
+        "Ashtavakrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eight-point": {
+      "preferred": "Postura de Oito Pontos",
+      "aliases": [
+        "Ashtangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-hasta-parshvasana": {
+      "preferred": "Pose de alongamento lateral com uma mão",
+      "aliases": [
+        "Eka Hasta Parshvasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-indudalasana": {
+      "preferred": "Postura crescente em pé com uma perna só",
+      "aliases": [
+        "Eka Pada Indudalasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-raja-kapotasana-1-b": {
+      "preferred": "Pose Rei Pombo de Uma Perna 1 Versão B",
+      "aliases": [
+        "Eka Pada Raja Kapotasana 1 B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-setu-bandhasana": {
+      "preferred": "Postura da ponte com uma perna só",
+      "aliases": [
+        "Eka Pada Setu Bandhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-utkatasana-1": {
+      "preferred": "Figura Quatro em Pé",
+      "aliases": [
+        "Eka Pada Utkatasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-utkatasana-2": {
+      "preferred": "Pose feroz de uma perna só 2",
+      "aliases": [
+        "Eka Pada Utkatasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-pada-uttanasana-2": {
+      "preferred": "Postura de alongamento intenso com uma perna 2",
+      "aliases": [
+        "Eka Pada Uttanasana 2"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "eka-padangushta-vasishtasana": {
+      "preferred": "Postura do dedão do pé dedicada ao sábio Vasishta",
+      "aliases": [
+        "Eka Padangushta Vasishtasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "elbow-balance": {
+      "preferred": "Postura de equilíbrio do cotovelo",
+      "aliases": [
+        "Shayanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "elephant-trunk": {
+      "preferred": "Postura da tromba do elefante",
+      "aliases": [
+        "Eka Hasta Bhujasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "embryo-in-womb": {
+      "preferred": "Embrião em pose do útero",
+      "aliases": [
+        "Garbha Pindasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-side-angle": {
+      "preferred": "Ângulo lateral estendido",
+      "aliases": [
+        "Utthita Parsvakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-side-plank": {
+      "preferred": "Prancha lateral estendida",
+      "aliases": [
+        "Utthita Vasisthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-standing-hand-to-big-toe": {
+      "preferred": "Postura da mão estendida em pé até o dedão do pé",
+      "aliases": [
+        "Utthita Hasta Padangushthasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "extended-supine-hand-to-big-toe": {
+      "preferred": "Pose da mão supina estendida até o dedão do pé",
+      "aliases": [
+        "Supta Padangushthasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "figure-four": {
+      "preferred": "Figura Quatro Reclinada",
+      "aliases": [
+        "Sucirandhrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fire-log": {
+      "preferred": "Postura do tronco de fogo",
+      "aliases": [
+        "Agnistambhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "firefly": {
+      "preferred": "Postura do vaga-lume",
+      "aliases": [
+        "Tittibhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fish": {
+      "preferred": "Postura de Peixe",
+      "aliases": [
+        "Matsyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "fixed-firm": {
+      "preferred": "Empresa Fixa",
+      "aliases": [
+        "Supta Vajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "floating-stick": {
+      "preferred": "Postura de vara flutuante",
+      "aliases": [
+        "Brahmacharyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-man": {
+      "preferred": "Postura do homem voador",
+      "aliases": [
+        "Eka Pada Koundinyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-pigeon": {
+      "preferred": "Postura do pombo voador",
+      "aliases": [
+        "Eka Pada Galavasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "flying-warrior": {
+      "preferred": "Postura do Guerreiro Voador",
+      "aliases": [
+        "Vishvamitrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "foot-behind-the-head-i": {
+      "preferred": "Pé atrás da cabeça que eu coloco",
+      "aliases": [
+        "Eka Pada Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "foot-behind-the-head-ii": {
+      "preferred": "Postura do pé atrás da cabeça II",
+      "aliases": [
+        "Eka Pada Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "forearm-balance": {
+      "preferred": "Equilíbrio do antebraço",
+      "aliases": [
+        "Pincha Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "four-limbed-staff": {
+      "preferred": "Postura de equipe de quatro membros",
+      "aliases": [
+        "Chaturanga Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "frog": {
+      "preferred": "Postura de sapo",
+      "aliases": [
+        "Bhekasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "front-splits": {
+      "preferred": "Divisões frontais",
+      "aliases": [
+        "Hanumanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "full-locust": {
+      "preferred": "Gafanhoto completo",
+      "aliases": [
+        "Poorna Salabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "garland": {
+      "preferred": "Postura da guirlanda",
+      "aliases": [
+        "Malasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gate": {
+      "preferred": "Postura do portão",
+      "aliases": [
+        "Parighasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gherandasana-6": {
+      "preferred": "Pose 6 do Sábio Gheranda",
+      "aliases": [
+        "Gherandasana 6"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "goddess": {
+      "preferred": "Postura da Deusa",
+      "aliases": [
+        "Utkata Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gorakshasana": {
+      "preferred": "Postura de vaqueiro",
+      "aliases": [
+        "Gorakshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "gorilla": {
+      "preferred": "Postura do gorila",
+      "aliases": [
+        "Padahastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-bow": {
+      "preferred": "Meio arco",
+      "aliases": [
+        "Ardha Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-handstand": {
+      "preferred": "Meio pino",
+      "aliases": [
+        "Ardha Adho Mukha Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-pigeon": {
+      "preferred": "Meio Pombo",
+      "aliases": [
+        "Ardha Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-shoelace-left": {
+      "preferred": "Meio cadarço, perna esquerda para frente",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-shoelace-right": {
+      "preferred": "Meio cadarço, perna direita para frente",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-splits": {
+      "preferred": "Postura de meia divisão",
+      "aliases": [
+        "Ardha Hanumanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-standing-forward-bend": {
+      "preferred": "Pose de flexão para frente meio em pé",
+      "aliases": [
+        "Ardha Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "half-tortoise": {
+      "preferred": "Meia Tartaruga",
+      "aliases": [
+        "Ardha Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "handstand": {
+      "preferred": "Parada de mão",
+      "aliases": [
+        "Adho Mukha Vrksasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "happy-baby": {
+      "preferred": "Bebê feliz",
+      "aliases": [
+        "Ananda Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hasta-pada-parivritta-ardha-chandrachapasana": {
+      "preferred": "Pose de arco de meia lua girada mão a pé",
+      "aliases": [
+        "Hasta Pada Parivritta Ardha Chandrachapasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee": {
+      "preferred": "Cabeça até o joelho eu poso",
+      "aliases": [
+        "Janu Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-i": {
+      "preferred": "Cabeça até o joelho eu poso",
+      "aliases": [
+        "Janu Shirshasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-ii": {
+      "preferred": "Postura da cabeça ao joelho II",
+      "aliases": [
+        "Janu Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "head-to-knee-iii": {
+      "preferred": "Postura da cabeça ao joelho III",
+      "aliases": [
+        "Janu Shirshasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "headstand-prep": {
+      "preferred": "Preparação para cabeceira",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hero": {
+      "preferred": "Pose de herói",
+      "aliases": [
+        "Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "heron": {
+      "preferred": "Postura da garça",
+      "aliases": [
+        "Kraunchasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "high-lunge": {
+      "preferred": "Estocada alta",
+      "aliases": [
+        "Ashta Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hindolasana": {
+      "preferred": "Postura do berço do bebê",
+      "aliases": [
+        "Hindolasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "horse": {
+      "preferred": "Postura de cavalo",
+      "aliases": [
+        "Vatayanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "humble-flamingo": {
+      "preferred": "Postura humilde do flamingo",
+      "aliases": [
+        "Vineeta Rajahamsasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "indudalasana": {
+      "preferred": "Postura crescente em pé",
+      "aliases": [
+        "Indudalasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "inverted-staff": {
+      "preferred": "Postura de equipe invertida",
+      "aliases": [
+        "Dvi Pada Viparita Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "janu-garudasana": {
+      "preferred": "Postura de águia ajoelhada",
+      "aliases": [
+        "Janu Garudasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "jatara-parivartanasana": {
+      "preferred": "Postura de estômago torcido",
+      "aliases": [
+        "Jatara Parivartanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kalyasana": {
+      "preferred": "Postura de Kali",
+      "aliases": [
+        "Kalyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kapotasana": {
+      "preferred": "Backbend de pombo ajoelhado",
+      "aliases": [
+        "Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "khanjanasana": {
+      "preferred": "Pose de pássaro alvéola",
+      "aliases": [
+        "Khanjanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "knee-lift": {
+      "preferred": "Elevação do joelho",
+      "aliases": [
+        "Hasta Padangusthasana prep"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "kneeling": {
+      "preferred": "Ajoelhado",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "konasana": {
+      "preferred": "Postura de ângulo",
+      "aliases": [
+        "Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "laghuvajrasana": {
+      "preferred": "Pose do pequeno raio",
+      "aliases": [
+        "Laghuvajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "legs-up-wall": {
+      "preferred": "Pernas para cima na parede",
+      "aliases": [
+        "Viparita Karani"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lizard": {
+      "preferred": "Postura do lagarto",
+      "aliases": [
+        "Utthan Pristhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-i": {
+      "preferred": "Gafanhoto que eu poso",
+      "aliases": [
+        "Shalabhasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-ii": {
+      "preferred": "Postura do gafanhoto II",
+      "aliases": [
+        "Shalabhasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "locust-iii": {
+      "preferred": "Postura do Gafanhoto III",
+      "aliases": [
+        "Shalabhasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lotus": {
+      "preferred": "Postura de Lótus",
+      "aliases": [
+        "Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "low-lunge": {
+      "preferred": "Estocada baixa",
+      "aliases": [
+        "Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "low-lunge-quad": {
+      "preferred": "Alongamento quádruplo de estocada baixa",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "lunge": {
+      "preferred": "Estocada Clássica",
+      "aliases": [
+        "Ashwa Sanchalanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "makara-dandasana": {
+      "preferred": "Prancha de antebraço",
+      "aliases": [
+        "Makara Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "makarasana": {
+      "preferred": "Postura do Crocodilo",
+      "aliases": [
+        "Makarasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "mat-eagle-arms": {
+      "preferred": "Braços de Águia Mat",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "morning-stretch": {
+      "preferred": "Alongamento matinal",
+      "aliases": [
+        "Supta Tadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "mountain": {
+      "preferred": "Montanha",
+      "aliases": [
+        "Tadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "neck-rolls": {
+      "preferred": "Rolos de pescoço",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "niralamba-sarvangasana": {
+      "preferred": "Suporte de ombro sem suporte",
+      "aliases": [
+        "Niralamba Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "niralamba-vyaghrasana": {
+      "preferred": "Postura de tigre não suportada",
+      "aliases": [
+        "Niralamba Vyaghrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "noose": {
+      "preferred": "Postura do laço",
+      "aliases": [
+        "Pasasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "one-legged-king-pigeon": {
+      "preferred": "Pose do rei pombo de uma perna",
+      "aliases": [
+        "Eka Pada Raja Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "padangushta-dhanurasana": {
+      "preferred": "Postura do arco do dedão do pé",
+      "aliases": [
+        "Padangushta Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-bhujangasana": {
+      "preferred": "Postura completa da cobra",
+      "aliases": [
+        "Paripurna Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-matsyendrasana": {
+      "preferred": "Senhor Pleno dos Peixes",
+      "aliases": [
+        "Paripurna Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paripurna-navasana": {
+      "preferred": "Postura completa do barco",
+      "aliases": [
+        "Paripurna Navasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-anjaneyasana": {
+      "preferred": "Estocada Baixa Revolvida",
+      "aliases": [
+        "Parivritta Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-baddha-sukhasana": {
+      "preferred": "Pose fácil de limite girado",
+      "aliases": [
+        "Parivritta Baddha Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-balasana": {
+      "preferred": "Pose de criança revolvida",
+      "aliases": [
+        "Parivritta Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-janu-shirshasana": {
+      "preferred": "Revolvido da cabeça aos joelhos",
+      "aliases": [
+        "Parivritta Janu Shirshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-krounchasana": {
+      "preferred": "Postura da Garça Revolvida",
+      "aliases": [
+        "Parivritta Krounchasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-parshva-konasana": {
+      "preferred": "Pose de ângulo lateral girado",
+      "aliases": [
+        "Parivritta Parshva Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-samakonasana": {
+      "preferred": "Pose de ângulo igual girado meio encadernado",
+      "aliases": [
+        "Parivritta Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-sukhasana": {
+      "preferred": "Pose Fácil Revolvida",
+      "aliases": [
+        "Parivritta Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parivritta-virasana": {
+      "preferred": "Pose de herói girado",
+      "aliases": [
+        "Parivritta Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-anjaneyasana": {
+      "preferred": "Estocada lateral baixa",
+      "aliases": [
+        "Parshva Anjaneyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-karnapidasana": {
+      "preferred": "Postura de pressão lateral da orelha",
+      "aliases": [
+        "Parshva Karnapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-kukkutasana": {
+      "preferred": "Postura lateral do galo",
+      "aliases": [
+        "Parshva Kukkutasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-sukhasana": {
+      "preferred": "Pose lateral fácil",
+      "aliases": [
+        "Parshva Sukhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-uttanasana": {
+      "preferred": "Alongamento lateral intenso",
+      "aliases": [
+        "Parshva Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshva-vrikshasana": {
+      "preferred": "Postura lateral da árvore",
+      "aliases": [
+        "Parshva Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "parshvasana": {
+      "preferred": "Postura de alongamento lateral",
+      "aliases": [
+        "Parshvasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "paschimottanasana-d": {
+      "preferred": "Paschimottanasana D",
+      "aliases": [
+        "Paschimottanasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "patan-vrikshasana": {
+      "preferred": "Postura de árvore derrubada",
+      "aliases": [
+        "Patan Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "peacock": {
+      "preferred": "Postura do Pavão",
+      "aliases": [
+        "Mayurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pendant": {
+      "preferred": "Pose do pingente",
+      "aliases": [
+        "Lolasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pigeon": {
+      "preferred": "Postura de pombo",
+      "aliases": [
+        "Eka Pada Rajakapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pindasana": {
+      "preferred": "Pindasana",
+      "aliases": [
+        "Pindasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "plank": {
+      "preferred": "Postura de prancha",
+      "aliases": [
+        "Phalakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "plow": {
+      "preferred": "Postura do arado",
+      "aliases": [
+        "Halasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prapada-utkatasana": {
+      "preferred": "Pose feroz da ponta dos pés",
+      "aliases": [
+        "Prapada Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prapadasana": {
+      "preferred": "Agachamento na ponta dos pés",
+      "aliases": [
+        "Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "prasarita-padottanasana-5": {
+      "preferred": "Flexão para frente com pernas largas V",
+      "aliases": [
+        "Prasarita Padottanasana 5"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "puppy": {
+      "preferred": "Postura de cachorrinho",
+      "aliases": [
+        "Uttana Shishosana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "pyramid": {
+      "preferred": "Postura da Pirâmide",
+      "aliases": [
+        "Parsvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "raja-kapotasana": {
+      "preferred": "Pose do Rei Pombo",
+      "aliases": [
+        "Raja Kapotasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reclined-bent-knees": {
+      "preferred": "Joelhos dobrados reclinados",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reclining-butterfly": {
+      "preferred": "Borboleta Reclinada",
+      "aliases": [
+        "Supta Baddha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reverse-corpse": {
+      "preferred": "Cadáver Reverso",
+      "aliases": [
+        "Advasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "reverse-warrior": {
+      "preferred": "Guerreiro Reverso",
+      "aliases": [
+        "Viparita Virabhadrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-bird-of-paradise": {
+      "preferred": "Pose da Ave do Paraíso Revolvida",
+      "aliases": [
+        "Parivritta Svarga Dvijasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-chair": {
+      "preferred": "Cadeira Girada",
+      "aliases": [
+        "Parivritta Utkatasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-half-moon": {
+      "preferred": "Meia Lua Revolvida",
+      "aliases": [
+        "Parivrtta Ardha Chandrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-standing-hand-to-big-toe": {
+      "preferred": "Postura da mão em pé girada para o dedão do pé",
+      "aliases": [
+        "Parivritta Hasta Padangushthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-triangle": {
+      "preferred": "Triângulo Revolvido",
+      "aliases": [
+        "Parivrtta Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "revolved-wide-legged-forward-bend": {
+      "preferred": "Curvatura para frente com pernas largas e giratórias",
+      "aliases": [
+        "Parivritta Prasarita Padottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "rooster": {
+      "preferred": "Postura do Galo",
+      "aliases": [
+        "Kukkutasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-gherandas": {
+      "preferred": "Sábio Geranda",
+      "aliases": [
+        "Gherandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-i": {
+      "preferred": "Eu Pose do Sábio Marichi",
+      "aliases": [
+        "Marichyasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-ii": {
+      "preferred": "Postura II do Sábio Marichi",
+      "aliases": [
+        "Marichyasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-iii": {
+      "preferred": "Postura III do Sábio Marichi",
+      "aliases": [
+        "Marichyasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sage-marichis-iv": {
+      "preferred": "Postura IV do Sábio Marichi",
+      "aliases": [
+        "Marichyasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "salamba-parivid-pada-bhujangasana": {
+      "preferred": "Postura de cobra com pernas torcidas apoiadas",
+      "aliases": [
+        "Salamba Parivid Pada Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sasangasana": {
+      "preferred": "Postura do coelho",
+      "aliases": [
+        "Sasangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "savasana-lateral-extension": {
+      "preferred": "Savasana com extensão lateral",
+      "aliases": [
+        "Savasana (lateral variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sayana-dandasana": {
+      "preferred": "Postura de repouso da equipe",
+      "aliases": [
+        "Sayana Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "scorpion": {
+      "preferred": "Postura do Escorpião",
+      "aliases": [
+        "Vrischikasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seal": {
+      "preferred": "Postura do selo",
+      "aliases": [
+        "Salamba Bhujangasana (Seal variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cactus-arms": {
+      "preferred": "Braços de cacto sentados",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cat": {
+      "preferred": "Gato sentado",
+      "aliases": [
+        "Marjaryasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-chandrasana": {
+      "preferred": "Chandrasana sentado",
+      "aliases": [
+        "Chandrasana (seated variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-cow": {
+      "preferred": "Vaca Sentada",
+      "aliases": [
+        "Bitilasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     },
     "seated-forward-bend-i": {
       "preferred": "Pinça sentada I",
-      "aliases": ["Paschimottanasana I"],
-      "sourceRefs": ["fydb:translation:pilot:2026-12-10"],
-      "reviewStatus": "provisional"
+      "aliases": [
+        "Paschimottanasana I"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-ii": {
+      "preferred": "Postura de curvatura para frente II sentada",
+      "aliases": [
+        "Paschimottanasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-forward-bend-iii": {
+      "preferred": "Postura de curvatura para frente III sentada",
+      "aliases": [
+        "Paschimottanasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-gate": {
+      "preferred": "Postura do portão sentado",
+      "aliases": [
+        "Upavistha Parighasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-half-bound-lotus-forward-bend": {
+      "preferred": "Pose de curvatura para frente de lótus meio amarrado sentado",
+      "aliases": [
+        "Ardha Baddha Padma Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-lateral-extension": {
+      "preferred": "Extensão lateral sentada",
+      "aliases": [
+        "Parighasana (seated variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-mindfulness": {
+      "preferred": "Atenção plena sentada",
+      "aliases": [
+        "Sukhasana (mindfulness variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-mountain-mat": {
+      "preferred": "Montanha Sentada (Tapete)",
+      "aliases": [
+        "Parvatasana (seated)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-rest": {
+      "preferred": "Descanso sentado",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-spinal-flex": {
+      "preferred": "Flexão espinhal sentada",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-three-limbed-forward-bend": {
+      "preferred": "Postura de flexão para frente com três membros sentado",
+      "aliases": [
+        "Tiryan Mukha Eka Pada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-twist": {
+      "preferred": "Torção Sentada",
+      "aliases": [
+        "Ardha Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "seated-warrior-arms": {
+      "preferred": "Braços de guerreiro sentado",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "segmented-breath-4-8": {
+      "preferred": "Respiração Segmentada 4:8",
+      "aliases": [
+        "Segmented Breath (4:8)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "setu-bandhasana": {
+      "preferred": "Setu Bandhasana",
+      "aliases": [
+        "Setu Bandhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shalabhasana": {
+      "preferred": "Postura de gafanhoto",
+      "aliases": [
+        "Shalabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shoulder-pressing": {
+      "preferred": "Postura de pressão de ombro",
+      "aliases": [
+        "Bhujapidasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "shoulder-shrugs": {
+      "preferred": "Encolhimento de ombros",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-crow": {
+      "preferred": "Corvo Lateral",
+      "aliases": [
+        "Parsva Bakasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-lunge": {
+      "preferred": "Estocada lateral",
+      "aliases": [
+        "Skandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-plank": {
+      "preferred": "Prancha lateral",
+      "aliases": [
+        "Vasisthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "side-wide-legged-forward-bend": {
+      "preferred": "Curvatura para frente com pernas largas laterais",
+      "aliases": [
+        "Parshva Prasarita Padottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sit-up": {
+      "preferred": "Abdominais",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sleeping-yogi": {
+      "preferred": "Postura de iogue dormindo",
+      "aliases": [
+        "Yoga Nidrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "snake": {
+      "preferred": "Postura de cobra",
+      "aliases": [
+        "Sarpasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sphinx": {
+      "preferred": "Postura da Esfinge",
+      "aliases": [
+        "Salamba Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spinal-waves": {
+      "preferred": "Ondas Espinhais",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "staff": {
+      "preferred": "Postura da equipe",
+      "aliases": [
+        "Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-back-bend": {
+      "preferred": "Curvatura para trás",
+      "aliases": [
+        "Anuvittasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-bow": {
+      "preferred": "Arco em pé",
+      "aliases": [
+        "Dandayamana Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-chair-downward-dog": {
+      "preferred": "Cadeira em pé para baixo, cachorro",
+      "aliases": [
+        "Adho Mukha Svanasana (standing chair variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-deep-breathing": {
+      "preferred": "Respiração profunda em pé",
+      "aliases": [
+        "Pranayama (standing)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-foot-behind-the-head": {
+      "preferred": "Postura de pé atrás da cabeça",
+      "aliases": [
+        "Durvasasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-foot-to-head": {
+      "preferred": "Postura pé na cabeça",
+      "aliases": [
+        "Trivikramasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-forward-bend": {
+      "preferred": "Postura de flexão para frente em pé",
+      "aliases": [
+        "Uttanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-half-bound-lotus-forward-bend": {
+      "preferred": "Pose de flexão para frente do lótus meio amarrado em pé",
+      "aliases": [
+        "Ardha Baddha Padmottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-hand-to-big-toe": {
+      "preferred": "Postura da mão em pé no dedão do pé",
+      "aliases": [
+        "Utthita Hasta Padangushthasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-head-to-knee": {
+      "preferred": "De pé, da cabeça aos joelhos",
+      "aliases": [
+        "Dandayamana Janushirasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-hinge": {
+      "preferred": "Dobradiça de pé",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-separate-leg-head-to-knee": {
+      "preferred": "Perna separada em pé, cabeça até o joelho",
+      "aliases": [
+        "Dandayamana Bibhaktapada Janushirasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-separate-leg-stretching": {
+      "preferred": "Alongamento de pernas separadas em pé",
+      "aliases": [
+        "Dandayamana Bibhaktapada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-side-bend": {
+      "preferred": "Curva lateral em pé",
+      "aliases": [
+        "Tiryaka Asana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "standing-splits": {
+      "preferred": "Postura de divisões em pé",
+      "aliases": [
+        "Urdhva Prasarita Eka Padasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-matsyasana": {
+      "preferred": "Postura fácil de peixe",
+      "aliases": [
+        "Sukha Matsyasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-pashasana": {
+      "preferred": "Postura fácil do laço",
+      "aliases": [
+        "Sukha Pashasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sukha-vrikshasana": {
+      "preferred": "Modificação fácil da pose da árvore",
+      "aliases": [
+        "Sukha Vrikshasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-foot-to-head": {
+      "preferred": "Postura supina do pé à cabeça",
+      "aliases": [
+        "Supta Trivikramasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-hand-to-big-toe": {
+      "preferred": "Postura supina da mão ao dedão do pé",
+      "aliases": [
+        "Supta Padangushthasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-spinal-twist": {
+      "preferred": "Postura de torção espinhal supina",
+      "aliases": [
+        "Supta Matsyendrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supine-straddle": {
+      "preferred": "Supino",
+      "aliases": [
+        "Supta Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-calf-raise": {
+      "preferred": "Aumento da panturrilha com suporte",
+      "aliases": [],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-headstand": {
+      "preferred": "Cabeceira Suportada",
+      "aliases": [
+        "Salamba Sirsasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supported-shoulder-stand": {
+      "preferred": "Postura de ombro apoiada",
+      "aliases": [
+        "Salamba Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-konasana": {
+      "preferred": "Supta Konasana",
+      "aliases": [
+        "Supta Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-kurmasana": {
+      "preferred": "Supta Kurmasana",
+      "aliases": [
+        "Supta Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-padmasana": {
+      "preferred": "Postura de Lótus Reclinada",
+      "aliases": [
+        "Supta Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "supta-virasana": {
+      "preferred": "Herói Reclinado",
+      "aliases": [
+        "Supta Virasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "surya-yantrasana-1": {
+      "preferred": "Bússola",
+      "aliases": [
+        "Surya Yantrasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "table": {
+      "preferred": "Postura da mesa",
+      "aliases": [
+        "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tadasana-namaskar": {
+      "preferred": "Pose da montanha com as mãos em oração",
+      "aliases": [
+        "Tadasana Namaskar"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tadasana-urdhva-baddha-hastasana": {
+      "preferred": "Postura da montanha – mãos amarradas levantadas",
+      "aliases": [
+        "Tadasana Urdhva Baddha Hastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tandavasana": {
+      "preferred": "Pose inspirada na dança vigorosa do ciclo da vida de Shiva",
+      "aliases": [
+        "Tandavasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "thread-needle": {
+      "preferred": "Passe a agulha",
+      "aliases": [
+        "Parsva Balasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "thunderbolt": {
+      "preferred": "Postura do raio",
+      "aliases": [
+        "Vajrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tiger": {
+      "preferred": "Postura do tigre",
+      "aliases": [
+        "Vyaghrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tiryang-mukhottanasana": {
+      "preferred": "Pose de alongamento intenso voltado para trás",
+      "aliases": [
+        "Tiryang Mukhottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tittibhasana-3-a": {
+      "preferred": "Pose do vaga-lume 3 A",
+      "aliases": [
+        "Tittibhasana 3 A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "toe-stand": {
+      "preferred": "Suporte de dedo do pé",
+      "aliases": [
+        "Padangushthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tortoise": {
+      "preferred": "Postura da tartaruga",
+      "aliases": [
+        "Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tree": {
+      "preferred": "Árvore",
+      "aliases": [
+        "Vrksasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "trianga-mukhaikapada-paschimottanasana": {
+      "preferred": "Curvatura para frente de três membros",
+      "aliases": [
+        "Trianga Mukhaikapada Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "triangle": {
+      "preferred": "Triângulo",
+      "aliases": [
+        "Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tripod-headstand": {
+      "preferred": "Suporte de cabeça de tripé",
+      "aliases": [
+        "Salamba Shirshasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "tulya-baddha-konasana-1": {
+      "preferred": "Pose de equilíbrio do ângulo limite",
+      "aliases": [
+        "Tulya Baddha Konasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "ubhaya-padangusthasana": {
+      "preferred": "Ubhaya Padangusthasana",
+      "aliases": [
+        "Ubhaya Padangusthasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upavishta-prapadasana": {
+      "preferred": "Postura sentada na ponta dos pés",
+      "aliases": [
+        "Upavishta Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upavistha-konasana-b": {
+      "preferred": "Upavistha Konasana B",
+      "aliases": [
+        "Upavistha Konasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-facing-dog": {
+      "preferred": "Postura de cachorro voltado para cima",
+      "aliases": [
+        "Urdhva Mukha Shvanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-plank": {
+      "preferred": "Prancha ascendente",
+      "aliases": [
+        "Purvottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "upward-salute": {
+      "preferred": "Saudação Ascendente",
+      "aliases": [
+        "Urdhva Hastasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-hasta-prapadasana": {
+      "preferred": "Agachamento na ponta dos pés com braços levantados",
+      "aliases": [
+        "Urdhva Hasta Prapadasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-mukha-paschimottanasana": {
+      "preferred": "Urdhva Mukha Paschimottanasana",
+      "aliases": [
+        "Urdhva Mukha Paschimottanasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "urdhva-padmasana": {
+      "preferred": "Urdhva Padmasana",
+      "aliases": [
+        "Urdhva Padmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utpluthi": {
+      "preferred": "Utpluthi",
+      "aliases": [
+        "Utpluthih"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "uttana-padasana": {
+      "preferred": "Uttana Padasana",
+      "aliases": [
+        "Uttana Padasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-hasta-padangusthasana-c": {
+      "preferred": "Utthita Hasta Padangusthasana C",
+      "aliases": [
+        "Utthita Hasta Padangusthasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-pada-vishama-salamba-bhujangasana": {
+      "preferred": "Postura da cobra com suporte irregular e perna estendida",
+      "aliases": [
+        "Utthita Pada Vishama Salamba Bhujangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "utthita-trikonasana": {
+      "preferred": "Postura de triângulo estendida",
+      "aliases": [
+        "Utthita Trikonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "viparita-kurmasana": {
+      "preferred": "Postura da tartaruga invertida",
+      "aliases": [
+        "Viparita Kurmasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "viparita-shalabhasana": {
+      "preferred": "Pose de gafanhoto invertida",
+      "aliases": [
+        "Viparita Shalabhasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vishama-ashtavakrasana": {
+      "preferred": "Postura irregular de oito ângulos",
+      "aliases": [
+        "Vishama Ashtavakrasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vishama-setu-bandha-sarvangasana": {
+      "preferred": "Pose irregular da ponte",
+      "aliases": [
+        "Vishama Setu Bandha Sarvangasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "vrikshasana-namaskar": {
+      "preferred": "Pose da árvore com as mãos em oração",
+      "aliases": [
+        "Vrikshasana Namaskar"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-i": {
+      "preferred": "Guerreiro eu poso",
+      "aliases": [
+        "Virabhadrasana A"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-ii": {
+      "preferred": "Guerreiro II",
+      "aliases": [
+        "Virabhadrasana II"
+      ],
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "warrior-iii": {
+      "preferred": "Postura do Guerreiro III",
+      "aliases": [
+        "Virabhadrasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "waterfall": {
+      "preferred": "Pose de cachoeira",
+      "aliases": [
+        "Supta Dandasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wheel": {
+      "preferred": "Postura da roda",
+      "aliases": [
+        "Urdhva Dhanurasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-arms-wrapped": {
+      "preferred": "Flexão para frente com pernas largas, braços enrolados atrás das pernas",
+      "aliases": [
+        "Prasarita Padottanasana (arms wrapped)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-i": {
+      "preferred": "Pés espalhados, postura de alongamento intenso 1",
+      "aliases": [
+        "Prasarita Padottanasana 1"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-ii": {
+      "preferred": "Postura de flexão para frente com pernas largas II",
+      "aliases": [
+        "Prasarita Padottanasana B"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-iii": {
+      "preferred": "Postura de flexão para frente III com pernas largas",
+      "aliases": [
+        "Prasarita Padottanasana D"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-legged-forward-bend-iv": {
+      "preferred": "Postura de flexão para frente com pernas largas IV",
+      "aliases": [
+        "Prasarita Padottanasana C"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-seated-fold": {
+      "preferred": "Dobra assentada em grande angular",
+      "aliases": [
+        "Upavistha Konasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wide-splits": {
+      "preferred": "Divisões amplas",
+      "aliases": [
+        "Samakonasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wild-thing": {
+      "preferred": "Coisa Selvagem",
+      "aliases": [
+        "Camatkarasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "wind-removing": {
+      "preferred": "Joelhos no peito",
+      "aliases": [
+        "Pavanamuktasana"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "yin-dragonfly": {
+      "preferred": "Postura da Libélula (Yin)",
+      "aliases": [
+        "Upavistha Konasana (Yin variation)"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "yoga-mudra": {
+      "preferred": "Ioga Mudra",
+      "aliases": [
+        "Yoga Mudra"
+      ],
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
     }
   }
 }

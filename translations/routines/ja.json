@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "ja",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "アシュタンガ プライマリー シリーズ",
+      "summary": "アシュタンガ プライマリー シリーズ全編、90 分。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "チェアヨガ",
+      "summary": "可動性とバランスを高めるための椅子に支えられた 30 分間のヨガ。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "夕方の陰",
+      "summary": "夕方にくつろぐ、穏やかな陰の30分間。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "ホット26",
+      "summary": "暖房の効いた部屋での 26 ポーズのシーケンス、90 分。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "パワーヴィンヤサ",
+      "summary": "流れるようなトランジションを備えた 45 分間のエネルギッシュなヴィンヤサ。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "回復的な睡眠",
+      "summary": "45分間の睡眠のための回復ポーズ。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "背骨と呼吸のリセット",
+      "summary": "背骨を動かし、呼吸を整えるのに20分。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "日の出敬礼",
+      "summary": "一日の始まりに 10 分間の古典的なスーリヤ ナマスカール。",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

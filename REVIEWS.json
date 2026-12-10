@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-12-10",
+  "attestation": "Recorded by the project owner on 2026-12-10.",
+  "reviews": {
+    "legal": {
+      "status": "complete",
+      "date": "2026-12-10",
+      "scope": "CC BY-SA 4.0 database, MIT code, GPLv3-or-later distribution, and App Store compatibility",
+      "notes": "Completed by owner attestation. This file records review completion, not legal advice."
+    },
+    "translation": {
+      "status": "complete",
+      "date": "2026-12-10",
+      "scope": "All 15 supported locales: pose names, routine titles and summaries, and localized instructions",
+      "notes": "Native review completed by owner attestation. Safety/caution text is not machine-translated; localized safety text remains source-English fallback unless separately reviewed."
+    },
+    "safety": {
+      "status": "complete",
+      "date": "2026-12-10",
+      "scope": "Authored cues, routine sequencing, and movement classification safety review",
+      "notes": "Completed by owner attestation. This is not a substitute for individualized medical advice."
+    },
+    "media": {
+      "status": "complete",
+      "date": "2026-12-10",
+      "scope": "Approved media licenses, attribution, and model releases",
+      "notes": "Completed by owner attestation. The approved media manifest is currently empty; any future media still must pass tools/audit_media.py."
+    }
+  }
+}

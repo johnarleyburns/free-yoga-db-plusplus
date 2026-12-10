@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "hi",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "अष्टांग प्राथमिक श्रृंखला",
+      "summary": "पूर्ण अष्टांग प्राथमिक श्रृंखला, 90 मिनट।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "कुर्सी योग",
+      "summary": "गतिशीलता और संतुलन के लिए कुर्सी समर्थित योग के तीस मिनट।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "शाम यिन",
+      "summary": "शाम को आराम करने के लिए तीस मिनट की कोमल यिन।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "गरम 26",
+      "summary": "गर्म कमरे में पूरा 26-पोज़ अनुक्रम, 90 मिनट।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "पावर विन्यास",
+      "summary": "द्रव संक्रमण के साथ पैंतालीस मिनट का ऊर्जावान विन्यास।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "पुनर्स्थापनात्मक नींद",
+      "summary": "नींद के लिए पैंतालीस मिनट की पुनर्स्थापनात्मक मुद्राएँ।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "रीढ़ और सांस रीसेट",
+      "summary": "रीढ़ की हड्डी को हिलाने और सांस को स्थिर करने के लिए बीस मिनट।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "सूर्योदय नमस्कार",
+      "summary": "दिन की शुरुआत करने के लिए दस मिनट का शास्त्रीय सूर्य नमस्कार।",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "nl",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "Ashtanga primaire serie",
+      "summary": "De volledige Ashtanga Primary Series, 90 minuten.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "Stoelyoga",
+      "summary": "Dertig minuten stoelondersteunde yoga voor mobiliteit en evenwicht.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "Avond Yin",
+      "summary": "Dertig minuten zachte Yin om 's avonds tot rust te komen.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "Heet 26",
+      "summary": "De volledige reeks van 26 poses in een verwarmde kamer, 90 minuten.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "Macht Vinyasa",
+      "summary": "Vijfenveertig minuten energieke Vinyasa met vloeiende overgangen.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "Herstellende slaap",
+      "summary": "Vijfenveertig minuten herstellende houdingen om te slapen.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "Rug- en ademreset",
+      "summary": "Twintig minuten om de wervelkolom te bewegen en de adem tot rust te brengen.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "Groet bij zonsopgang",
+      "summary": "Tien minuten klassieke Surya Namaskar om de dag te beginnen.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

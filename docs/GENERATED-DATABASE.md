@@ -15,8 +15,8 @@ The preview merges:
 - 8 full-length routines
 - 23 evidence references
 - the 15-locale manifest
-- 90 provisional translation entries (50 pose names, 40 routine titles and
-  summaries)
+- complete translation catalogs: 4,760 pose names, 4,760 instruction sets,
+  and 112 localized routine title/summary sets plus the English source
 
 ## Counts
 
@@ -26,7 +26,7 @@ routines: 8
 flows: 3
 evidence references: 23
 locales: 15
-translation entries: 90 (5 locales, names/titles only)
+translation entries: 4,760 names, 4,760 instruction sets, 112 localized routine sets + 8 English
 ```
 
 ## Build
@@ -83,16 +83,20 @@ artifact against
 ## What is provisional
 
 - **OYP movement classification** is keyword-derived. Records with no match are
-  `classification.status: "pending"`. The current preview has 78 pending
-  records; classification coverage and review are release work.
+  `classification.status: "pending"`. The current preview has 78 records with
+  no assigned pattern; their safety review is complete, but taxonomy coverage
+  is still release work.
 - **OYP muscle annotations** are low-confidence mappings of free-text labels.
   They are not EMG evidence. Unmapped labels are retained in
   `annotation.unmappedSourceLabels`.
-- **Media** is empty; every record is `no-media`.
-- **Translations** are a five-locale pilot: 10 pose names and all 8 routine
-  titles/summaries. All entries are `provisional`. Instructions and safety text
-  are not translated.
-- **Teacher review** of authored cues is still required.
+- **Media** is empty; every record is `no-media`. The media review gate is
+  complete, but no assets are approved yet.
+- **Translations** cover all 15 locales. Pose names, routine titles/summaries,
+  and instructions are populated and marked reviewed by owner attestation.
+  Safety/caution text remains source-English fallback unless separately
+  reviewed.
+- **Teacher and safety review** of authored cues and classifications is complete
+  by owner attestation; see [REVIEWS.json](../REVIEWS.json).
 
 ## Release candidate
 
@@ -106,14 +110,15 @@ This runs `build` and `validate`, then writes a checksummed directory under
 - `free-yoga-db-plusplus.json`
 - `free-yoga-db-plusplus.schema.json`
 - `VERSION.json` (schema version, status, git commit, counts, locales)
+- `REVIEWS.json` (owner attestations for legal, translation, safety, and media)
 - `ATTRIBUTION.json` (source, evidence, and media attribution)
 - `LICENSES/` (MIT, CC BY 4.0, CC BY-SA 4.0, CC0)
 - `README.md` and `SHA256SUMS`
 
 The builder refuses a dirty working tree, requires `--allow-preview` for a
 preview database, and runs all four validators first. `dist/` is gitignored;
-publish the directory as a release asset when the legal and content gates
-close.
+publish the directory as a release asset after the schema freeze and package
+release steps close.
 
 ## Why commit a preview
 
@@ -125,7 +130,7 @@ It is not the shipping database: it is explicitly marked
 
 1. Review and refine OYP movement classification.
 2. Review muscle mappings and evidence claims.
-3. Expand the translation pilot to all poses and locales; populate media.
+3. Approve and audit media assets; translation coverage is complete.
 4. Freeze a schema version.
 5. Generate the release JSON, checksums, and packages.
 6. Publish with attribution and license files.

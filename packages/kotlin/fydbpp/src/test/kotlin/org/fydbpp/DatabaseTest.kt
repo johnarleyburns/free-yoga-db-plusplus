@@ -121,23 +121,23 @@ class DatabaseTest {
     @Test
     fun fallsBackToEnglishTextForMissingLocale() {
         val pose = db.pose("mountain")
-        assertEquals(pose.source.stringAt("name"), pose.preferredName("ja"))
-        assertEquals(pose.source.stringAt("description"), pose.description("ja"))
-        assertEquals(pose.source.stringsAt("alignmentCues"), pose.alignmentCues("ja"))
+        assertEquals(pose.source.stringAt("name"), pose.preferredName("xx"))
+        assertEquals(pose.source.stringAt("description"), pose.description("xx"))
+        assertEquals(pose.source.stringsAt("alignmentCues"), pose.alignmentCues("xx"))
     }
 
     @Test
-    fun loadsPilotLocalizations() {
+    fun loadsLocalizations() {
         val mountain = db.pose("mountain")
         assertEquals("Montaña", mountain.preferredName("es"))
         assertEquals("Montaña", mountain.preferredName("es-MX"))
         assertEquals("Berg", mountain.preferredName("de"))
-        assertEquals(mountain.source.stringAt("name"), mountain.preferredName("ja"))
+        assertEquals(mountain.source.stringAt("name"), mountain.preferredName("xx"))
         assertTrue(mountain.aliases("es").contains("Tadasana"))
         val routine = db.routine("sunrise-salute")
         assertEquals("Saludo al Sol", routine.localizedTitle("es"))
         assertTrue(routine.localizedSummary("de").startsWith("Zehn Minut"))
-        assertEquals(routine.title, routine.localizedTitle("ja"))
+        assertEquals(routine.title, routine.localizedTitle("xx"))
     }
 
     @Test

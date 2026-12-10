@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1.0",
+  "locale": "ru",
+  "entries": {
+    "ashtanga-primary": {
+      "title": "Аштанга Первичная серия",
+      "summary": "Полная основная серия Аштанги, 90 минут.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "Стул Йога",
+      "summary": "Тридцать минут йоги на стуле для подвижности и равновесия.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "Вечерний Инь",
+      "summary": "Тридцать минут нежного Инь, чтобы расслабиться вечером.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "Горячее 26",
+      "summary": "Полная последовательность из 26 поз в отапливаемом помещении, 90 минут.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "Силовая Виньяса",
+      "summary": "Сорок пять минут энергичной виньясы с плавными переходами.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "Восстановительный сон",
+      "summary": "Сорок пять минут восстанавливающих поз для сна.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "Сброс позвоночника и дыхания",
+      "summary": "Двадцать минут, чтобы пошевелить позвоночником и успокоить дыхание.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "Салют восхода солнца",
+      "summary": "Десять минут классической Сурья Намаскар в начале дня.",
+      "sourceRefs": [
+        "fydb:translation:mt:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
+  }
+}

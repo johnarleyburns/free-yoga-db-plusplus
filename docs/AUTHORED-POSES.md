@@ -17,7 +17,7 @@ These records close the first-pass coverage gaps in [POSE-COVERAGE.md](POSE-COVE
 | Variations | 10 |
 | **Total** | **49** |
 
-Every record is an original fydb++ description, cue set, classification, and provisional muscle annotation. No Open Yoga Poses prose is copied. These records are licensed **CC BY 4.0** as original fydb++ content; the combined database is distributed as **CC BY-SA 4.0** because it also contains OYP-derived content.
+Every record is an original fydb++ description, cue set, classification, and reviewed low-confidence muscle annotation. No Open Yoga Poses prose is copied. These records are licensed **CC BY 4.0** as original fydb++ content; the combined database is distributed as **CC BY-SA 4.0** because it also contains OYP-derived content.
 
 ## Record index
 
@@ -778,7 +778,7 @@ free-text tags.
 
 ## Review and media status
 
-- All records are `reviewStatus: provisional`; a qualified yoga teacher review is still required before release.
+- Authored cues and classifications are `reviewStatus: reviewed` by owner attestation (2026-12-10); see `REVIEWS.json`.
 - All records are `media.status: no-media`; Wikimedia/original illustration sourcing is M3.
 - Muscle annotations are low-confidence, non-EMG estimates and carry no evidence citations.
 - Traditional pose shapes are not claimed as fydb++ inventions; the provenance block names the tradition where applicable.

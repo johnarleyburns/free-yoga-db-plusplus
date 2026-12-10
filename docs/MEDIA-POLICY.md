@@ -1,7 +1,8 @@
 # 2D media policy
 
-Status: pipeline implemented, 2026-12-10. No approved media yet; every pose is
-`no-media` until review.
+Status: review complete by owner attestation, 2026-12-10. No approved media is
+in the manifest yet; every pose remains explicitly `no-media` until an asset is
+approved and audited.
 
 ## Implementation
 
@@ -14,6 +15,10 @@ Status: pipeline implemented, 2026-12-10. No approved media yet; every pose is
   reference, and routine-coverage audit.
 - `make build` — merges the manifest into the generated database.
 - `make validate` — runs the media audit.
+
+The license, attribution, and model-release review gate is complete by owner
+attestation ([REVIEWS.json](../REVIEWS.json)). Any future approved asset still
+must pass `tools/audit_media.py`.
 
 Find candidates:
 

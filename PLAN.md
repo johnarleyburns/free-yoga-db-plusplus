@@ -2,8 +2,7 @@
 
 Status: planning and partial implementation. The authored pose records, eight
 routine JSON records, composite flows, OYP snapshot, validation tooling, and a
-generated preview database are in the repository; release packages and
-translations are not.
+generated preview database are in the repository; release packages are not.
 
 ## 1. Purpose
 
@@ -119,7 +118,8 @@ code and tooling are MIT.
 
 This is not a blocker for Cladiron (GPLv3-or-later), but it is a real
 obligation: attribution, a link to the license, and sharing of changes to the
-CC BY-SA content. Legal review is required before shipping.
+CC BY-SA content. Legal review is complete as of 2026-12-10 by owner
+attestation; see [REVIEWS.json](REVIEWS.json).
 
 ### 4.3 Per-file licensing
 
@@ -816,7 +816,8 @@ it from fydb++.
 
 - Public repo with README, PLAN, licensing docs.
 - Decide Track A (OYP-derived, CC BY-SA) vs Track B (clean-room, permissive).
-- Legal review of CC BY-SA 4.0 + GPLv3/App Store.
+- Legal review of CC BY-SA 4.0 + GPLv3/App Store. **Complete 2026-12-10 by
+  owner attestation.**
 
 ### M1 — schema and import
 
@@ -833,7 +834,8 @@ it from fydb++.
 - Routine-level evidence and safety IDs.
 - Validation that every step resolves and every routine totals its minutes.
 - Localization schema and 15-locale manifest. **Authored 2026-12-10.**
-- Translation catalogs and validator. **Five-locale pilot added 2026-12-10.**
+- Translation catalogs and validator. **All 14 non-English locales populated
+  and owner-reviewed 2026-12-10.**
 
 ### M3 — media
 
@@ -849,7 +851,7 @@ it from fydb++.
 - Python, Swift, Kotlin, TypeScript/JavaScript, and R packages. **All five
   reference packages added 2026-12-10.**
 - CSV and SQLite exports. **Python exporter added.**
-- 15-locale fallback APIs in every package.
+- 15-locale fallback APIs in every package. **Done.**
 - Pinned release + checksums. **Release-candidate builder added 2026-12-10.**
 - Cladiron integration PR.
 - Source/The Science/Attribution sheets.
@@ -857,7 +859,8 @@ it from fydb++.
 ### M5 — v1.0
 
 - Full media coverage or explicit no-media states.
-- Full localization catalogs for the 15 locales.
+- Full localization catalogs for the 15 locales. **Done; safety text remains
+  English fallback by policy.**
 - Release notes and public announcement.
 
 ## 15. Risks and open decisions

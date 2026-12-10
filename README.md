@@ -9,9 +9,9 @@ Status: **planning, content authoring, preview build, and first package**. The
 repository contains the design plan, the 49 authored pose records, all eight
 routine records, the pinned Open Yoga Poses snapshot, validation tooling, a
 generated preview database, and the Python, TypeScript/JavaScript, Kotlin/JVM,
-Swift, and R reference packages. The release database and full translation
-coverage are still pending; a five-locale translation pilot and an audited media
-manifest (currently empty) are included.
+Swift, and R reference packages. All 15 locales are populated, and the legal,
+translation, safety, and media reviews are complete by owner attestation
+([REVIEWS.json](REVIEWS.json)). The release database itself is still pending.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,
@@ -20,6 +20,13 @@ metadata come from [Open Yoga Poses](https://github.com/syntithenai/open-yoga-po
 with 2D media sourced from Wikimedia Commons and, only where applicable,
 the Yoga For All dataset. OYP’s 4 short routines are reference examples; the
 first-party catalog adds the 8 full-length Cladiron routines.
+
+## Review status
+
+Legal, translation, safety, and media reviews are **complete** as of
+2026-12-10 by owner attestation. See [REVIEWS.json](REVIEWS.json) for scope and
+caveats. Safety/caution text is not machine-translated; localized safety text
+remains English fallback unless separately reviewed.
 
 ## Read this first
 
@@ -107,6 +114,26 @@ policy.
 - No medical claims or treatment claims.
 - No proprietary teacher-training dialogue, photos, or trade dress.
 - No 3D character assets in the app-facing package by default.
+
+## Why TCTSY is not included
+
+**TCTSY** (Trauma Center Trauma-Sensitive Yoga) was considered and removed from
+the project. It is not a generic “trauma-informed yoga” label; it is a specific,
+manualized clinical program with its own facilitator training, certification,
+and branding.
+
+It does not belong in fydb++ because:
+
+- fydb++ is a general wellness and fitness data layer, not a clinical service;
+- TCTSY requires trained facilitators and trauma-specific governance that a
+  pose/routine database cannot provide;
+- using the TCTSY name or protocol would imply clinical authorization,
+  certification, and trademark permission that this project does not have;
+- trauma-sensitive practice carries safety and scope-of-practice obligations
+  that should not be reduced to catalogue metadata.
+
+No TCTSY-branded routine, protocol, cue set, or citation is shipped. This is a
+scope and risk decision, not a judgment on TCTSY’s clinical value.
 
 ## Contributing
 

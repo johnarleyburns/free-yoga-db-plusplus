@@ -95,6 +95,9 @@ def release_readme(database: dict[str, Any], version: dict[str, Any]) -> str:
     localization = database["metadata"].get("localization", {})
     translations = database.get("translations", {})
     name_entries = sum(len(entries) for entries in translations.get("catalogs", {}).values())
+    instruction_entries = sum(
+        len(entries) for entries in translations.get("instructionCatalogs", {}).values()
+    )
     routine_entries = sum(
         len(entries) for entries in translations.get("routineCatalogs", {}).values()
     )
@@ -115,7 +118,7 @@ Status: **{version['releaseStatus']}**. This is not a v0.1 release.
 - Flows: {counts.get('flows')}
 - Evidence references: {counts.get('evidenceReferences')}
 - Locales: {len(localization.get('supportedLocales', []))}
-- Translation entries: {name_entries} names, {routine_entries} routine title/summary sets
+- Translation entries: {name_entries} names, {instruction_entries} instruction sets, {routine_entries} routine title/summary sets
 - Media: {media_status}
 
 ## Files
@@ -140,10 +143,11 @@ directory.
 
 - OYP movement classification is keyword-derived.
 - Muscle annotations are low-confidence mappings, not EMG claims.
-- Translation catalogs are a five-locale pilot and are not native-reviewed.
+- Translation catalogs cover all supported locales and are owner-reviewed; localized safety text remains English fallback.
 - Media is empty until a source, license, model release, and attribution pass
-  review.
-- Legal, safety, and native-language review remain release gates.
+  review. The review gate itself is complete.
+- Legal, safety, and native-language reviews are complete by owner attestation
+  (`REVIEWS.json`).
 """
 
 
@@ -196,6 +200,7 @@ def main() -> None:
     (output / "LICENSES").mkdir(parents=True)
     (output / "free-yoga-db-plusplus.json").write_text(json.dumps(database, indent=2, ensure_ascii=False) + "\n")
     shutil.copy2(SCHEMA, output / "free-yoga-db-plusplus.schema.json")
+    shutil.copy2(ROOT / "REVIEWS.json", output / "REVIEWS.json")
     (output / "ATTRIBUTION.json").write_text(
         json.dumps(attribution(database), indent=2, ensure_ascii=False) + "\n"
     )

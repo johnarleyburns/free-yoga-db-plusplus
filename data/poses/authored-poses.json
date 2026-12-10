@@ -4,7 +4,7 @@
     "authoredAt": "2026-12-10",
     "license": "CC-BY-4.0",
     "databaseLicense": "CC-BY-SA-4.0",
-    "note": "Authored fydb++ pose records and variations. These are original descriptions, cues, classifications, and provisional annotations; they are not copied from Open Yoga Poses. The combined database is CC BY-SA 4.0 because it also contains OYP-derived content.",
+    "note": "Authored fydb++ pose records and variations. These are original descriptions, cues, classifications, and reviewed low-confidence annotations; they are not copied from Open Yoga Poses. The combined database is CC BY-SA 4.0 because it also contains OYP-derived content.",
     "counts": {
       "poses": 49,
       "missingPoseRecords": 39,
@@ -82,7 +82,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -100,7 +100,7 @@
           "blanket",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -122,7 +122,7 @@
           "osteoporosis_caution",
           "pregnancy_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -181,7 +181,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -199,7 +199,7 @@
           "blanket",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -221,7 +221,7 @@
           "osteoporosis_caution",
           "pregnancy_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -280,7 +280,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -298,7 +298,7 @@
           "blanket",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -320,7 +320,7 @@
           "osteoporosis_caution",
           "pregnancy_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -377,7 +377,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -393,7 +393,7 @@
         "props": [
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -416,7 +416,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -475,7 +475,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -493,7 +493,7 @@
           "strap",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -515,7 +515,7 @@
           "osteoporosis_caution",
           "pregnancy_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -575,7 +575,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "supine",
@@ -595,7 +595,7 @@
           "block",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -621,7 +621,7 @@
           "recent_surgery_caution",
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -679,7 +679,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -697,7 +697,7 @@
           "strap",
           "block"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -719,7 +719,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -779,7 +779,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "inverted",
@@ -797,7 +797,7 @@
           "blanket",
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -823,7 +823,7 @@
           "pregnancy_caution",
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -880,7 +880,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -897,7 +897,7 @@
           "mat",
           "strap"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -919,7 +919,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -976,7 +976,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -993,7 +993,7 @@
           "mat",
           "strap"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1015,7 +1015,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1074,7 +1074,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "supine",
@@ -1091,7 +1091,7 @@
           "mat",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1115,7 +1115,7 @@
           "neck_extension",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1174,7 +1174,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "inverted",
@@ -1192,7 +1192,7 @@
           "blanket",
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1218,7 +1218,7 @@
           "pregnancy_caution",
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1276,7 +1276,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "inverted",
@@ -1293,7 +1293,7 @@
           "mat",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1318,7 +1318,7 @@
           "pregnancy_caution",
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1376,7 +1376,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "supine",
@@ -1393,7 +1393,7 @@
           "mat",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1416,7 +1416,7 @@
           "neck_extension",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1474,7 +1474,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -1492,7 +1492,7 @@
           "strap",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1516,7 +1516,7 @@
           "knee_tracking",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1575,7 +1575,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -1593,7 +1593,7 @@
           "strap",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1616,7 +1616,7 @@
           "knee_tracking",
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1674,7 +1674,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "arm_balance",
@@ -1691,7 +1691,7 @@
           "mat",
           "block"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1716,7 +1716,7 @@
           "balance_risk",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1774,7 +1774,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -1793,7 +1793,7 @@
           "strap",
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1815,7 +1815,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1873,7 +1873,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -1892,7 +1892,7 @@
           "strap",
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -1915,7 +1915,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -1972,7 +1972,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -1989,7 +1989,7 @@
           "mat",
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2012,7 +2012,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2069,7 +2069,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -2086,7 +2086,7 @@
           "mat",
           "block"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2109,7 +2109,7 @@
           "balance_risk",
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2167,7 +2167,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -2185,7 +2185,7 @@
           "strap",
           "wall"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2207,7 +2207,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2265,7 +2265,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "supine",
@@ -2282,7 +2282,7 @@
           "mat",
           "strap"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2303,7 +2303,7 @@
         "safetyFlags": [
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2360,7 +2360,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "prone",
@@ -2376,7 +2376,7 @@
         "props": [
           "mat"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2400,7 +2400,7 @@
           "pregnancy_caution",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2459,7 +2459,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "kneeling",
@@ -2478,7 +2478,7 @@
           "block",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2502,7 +2502,7 @@
           "knee_tracking",
           "pregnancy_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2560,7 +2560,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "kneeling",
@@ -2578,7 +2578,7 @@
           "blanket",
           "block"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2599,7 +2599,7 @@
         "safetyFlags": [
           "knee_tracking"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2658,7 +2658,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -2676,7 +2676,7 @@
           "blanket",
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2698,7 +2698,7 @@
         "safetyFlags": [
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2757,7 +2757,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -2775,7 +2775,7 @@
           "blanket",
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2796,7 +2796,7 @@
         "safetyFlags": [
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2855,7 +2855,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -2873,7 +2873,7 @@
           "blanket",
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2894,7 +2894,7 @@
         "safetyFlags": [
           "osteoporosis_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -2950,7 +2950,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -2966,7 +2966,7 @@
           "mat",
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -2985,7 +2985,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3042,7 +3042,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -3059,7 +3059,7 @@
           "mat",
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3080,7 +3080,7 @@
         "safetyFlags": [
           "neck_extension"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3141,7 +3141,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -3156,7 +3156,7 @@
           "chair",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3176,7 +3176,7 @@
           "pregnancy_caution",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3232,7 +3232,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -3247,7 +3247,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3265,7 +3265,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3320,7 +3320,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -3335,7 +3335,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3355,7 +3355,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3410,7 +3410,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -3425,7 +3425,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3445,7 +3445,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3500,7 +3500,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -3516,7 +3516,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3536,7 +3536,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3592,7 +3592,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -3608,7 +3608,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3628,7 +3628,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3684,7 +3684,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -3700,7 +3700,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3722,7 +3722,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3778,7 +3778,7 @@
           "fydb:authored:2026-12-10"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -3794,7 +3794,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3816,7 +3816,7 @@
         "safetyFlags": [
           "balance_risk"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3875,7 +3875,7 @@
           "variant-of:sphinx"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "prone",
@@ -3892,7 +3892,7 @@
           "mat",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -3915,7 +3915,7 @@
           "pregnancy_caution",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -3973,7 +3973,7 @@
           "variant-of:breath-dirga"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "standing",
@@ -3987,7 +3987,7 @@
         "props": [
           "mat"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4004,7 +4004,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4069,7 +4069,7 @@
           "variant-of:breath-kapalabhati"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "kneeling",
@@ -4084,7 +4084,7 @@
           "mat",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4104,7 +4104,7 @@
           "pregnancy_caution",
           "recent_surgery_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4164,7 +4164,7 @@
           "variant-of:easy"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -4181,7 +4181,7 @@
           "blanket",
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4199,7 +4199,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4258,7 +4258,7 @@
           "variant-of:chair-mountain"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "seated",
@@ -4274,7 +4274,7 @@
           "mat",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4293,7 +4293,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4353,7 +4353,7 @@
           "variant-of:childs"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "kneeling",
@@ -4371,7 +4371,7 @@
           "blanket",
           "bolster"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4391,7 +4391,7 @@
         "safetyFlags": [
           "knee_tracking"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4450,7 +4450,7 @@
           "variant-of:childs"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "kneeling",
@@ -4466,7 +4466,7 @@
           "mat",
           "blanket"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4486,7 +4486,7 @@
         "safetyFlags": [
           "knee_tracking"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4547,7 +4547,7 @@
           "variant-of:childs"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "kneeling",
@@ -4566,7 +4566,7 @@
           "bolster",
           "block"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4587,7 +4587,7 @@
         "safetyFlags": [
           "knee_tracking"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4647,7 +4647,7 @@
           "variant-of:corpse"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "supine",
@@ -4664,7 +4664,7 @@
           "blanket",
           "pillow"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4683,7 +4683,7 @@
         "safetyFlags": [
           "pregnancy_caution"
         ],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,
@@ -4741,7 +4741,7 @@
           "variant-of:seated-rest"
         ],
         "license": "CC-BY-4.0",
-        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+        "provenance": "Original fydb++ description, cues, classification, and reviewed annotation authored 2026-12-10; no third-party prose copied."
       },
       "classification": {
         "bodyPosition": "chair",
@@ -4756,7 +4756,7 @@
         "props": [
           "chair"
         ],
-        "status": "provisional"
+        "status": "reviewed"
       },
       "annotation": {
         "directMuscles": [
@@ -4773,7 +4773,7 @@
         "confidence": "low",
         "evidenceRefs": [],
         "safetyFlags": [],
-        "reviewStatus": "provisional"
+        "reviewStatus": "reviewed"
       },
       "media": {
         "primaryMediaId": null,

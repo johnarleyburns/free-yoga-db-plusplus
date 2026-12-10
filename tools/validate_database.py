@@ -135,6 +135,18 @@ def main() -> None:
     if loc.get("fallbackPolicy") != "locale -> base language -> en":
         err("localization.fallbackPolicy mismatch")
 
+    reviews_path = ROOT / "REVIEWS.json"
+    if not reviews_path.is_file():
+        err("REVIEWS.json missing")
+    else:
+        reviews = json.loads(reviews_path.read_text())
+        for area in ("legal", "translation", "safety", "media"):
+            entry = reviews.get("reviews", {}).get(area, {})
+            if entry.get("status") != "complete":
+                err(f"REVIEWS.json: {area} review is not complete")
+            if not entry.get("date"):
+                err(f"REVIEWS.json: {area} review has no date")
+
     print(f"Database: {path}")
     print(f"Poses: {len(poses)} (OYP: {sum(1 for p in poses.values() if p['source']['license']=='CC-BY-SA-4.0')}, authored: {sum(1 for p in poses.values() if p['source']['license']=='CC-BY-4.0')})")
     print(f"Routines: {len(routines)}; flows: {len(flows)}; evidence: {len(evidence)}")

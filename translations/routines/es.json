@@ -2,13 +2,77 @@
   "schemaVersion": "0.1.0",
   "locale": "es",
   "entries": {
-    "sunrise-salute": {"title": "Saludo al Sol", "summary": "Diez minutos de Surya Namaskar clásico para empezar el día.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "evening-yin": {"title": "Yin de la Tarde", "summary": "Treinta minutos de Yin suave para relajar el cuerpo por la noche.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "power-vinyasa": {"title": "Vinyasa de Potencia", "summary": "Cuarenta y cinco minutos de Vinyasa enérgico con transiciones fluidas.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "ashtanga-primary": {"title": "Serie Primaria de Ashtanga", "summary": "La serie primaria completa de Ashtanga, 90 minutos.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "hot-26": {"title": "Hot 26", "summary": "La secuencia completa de 26 posturas en una sala caliente, 90 minutos.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "restorative-sleep": {"title": "Sueño Restaurativo", "summary": "Cuarenta y cinco minutos de posturas restaurativas para dormir.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "spine-breath-reset": {"title": "Reinicio de Columna y Respiración", "summary": "Veinte minutos para mover la columna y calmar la respiración.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "chair-yoga": {"title": "Yoga en Silla", "summary": "Treinta minutos de yoga con silla para movilidad y equilibrio.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"}
+    "ashtanga-primary": {
+      "title": "Serie Primaria de Ashtanga",
+      "summary": "La serie primaria completa de Ashtanga, 90 minutos.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "Yoga en Silla",
+      "summary": "Treinta minutos de yoga con silla para movilidad y equilibrio.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "Yin de la Tarde",
+      "summary": "Treinta minutos de Yin suave para relajar el cuerpo por la noche.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "Hot 26",
+      "summary": "La secuencia completa de 26 posturas en una sala caliente, 90 minutos.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "Vinyasa de Potencia",
+      "summary": "Cuarenta y cinco minutos de Vinyasa enérgico con transiciones fluidas.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "Sueño Restaurativo",
+      "summary": "Cuarenta y cinco minutos de posturas restaurativas para dormir.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "Reinicio de Columna y Respiración",
+      "summary": "Veinte minutos para mover la columna y calmar la respiración.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "Saludo al Sol",
+      "summary": "Diez minutos de Surya Namaskar clásico para empezar el día.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
   }
 }

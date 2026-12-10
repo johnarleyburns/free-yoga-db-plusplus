@@ -107,23 +107,24 @@ test("muscle and pattern filters", () => {
 
 test("falls back to English text for a missing locale", () => {
   const pose = db.pose("mountain");
-  assert.equal(pose.preferredName("ja"), pose.source.name);
-  assert.equal(pose.description("ja"), pose.source.description);
-  assert.deepEqual(pose.alignmentCues("ja"), pose.source.alignmentCues);
+  assert.equal(pose.preferredName("xx"), pose.source.name);
+  assert.equal(pose.description("xx"), pose.source.description);
+  assert.deepEqual(pose.alignmentCues("xx"), pose.source.alignmentCues);
 });
 
-test("loads pilot localizations", () => {
+test("loads localizations", () => {
   const mountain = db.pose("mountain");
   assert.equal(mountain.preferredName("es"), "Montaña");
   assert.equal(mountain.preferredName("es-MX"), "Montaña");
   assert.equal(mountain.preferredName("de"), "Berg");
-  assert.equal(mountain.preferredName("ja"), mountain.source.name);
+  assert.equal(mountain.preferredName("xx"), mountain.source.name);
   assert.ok(mountain.aliases("es").includes("Tadasana"));
   const routine = db.routine("sunrise-salute");
   assert.equal(routine.localizedTitle("es"), "Saludo al Sol");
   assert.ok(routine.localizedSummary("de").startsWith("Zehn Minut"));
-  assert.equal(routine.localizedTitle("ja"), routine.title);
+  assert.equal(routine.localizedTitle("xx"), routine.title);
   assert.ok(db.translations.catalogs.es);
+  assert.ok(db.translations.instructionCatalogs.es);
 });
 
 test("uses localized fields with per-field fallback", () => {

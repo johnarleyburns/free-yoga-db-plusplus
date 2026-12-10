@@ -2,13 +2,77 @@
   "schemaVersion": "0.1.0",
   "locale": "pt-BR",
   "entries": {
-    "sunrise-salute": {"title": "Saudação ao Sol", "summary": "Dez minutos de Surya Namaskar clássico para começar o dia.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "evening-yin": {"title": "Yin da Noite", "summary": "Trinta minutos de Yin suave para relaxar à noite.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "power-vinyasa": {"title": "Vinyasa Power", "summary": "Quarenta e cinco minutos de Vinyasa enérgico com transições fluidas.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "ashtanga-primary": {"title": "Série Primária de Ashtanga", "summary": "A série primária completa de Ashtanga, 90 minutos.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "hot-26": {"title": "Hot 26", "summary": "A sequência completa de 26 posturas em uma sala aquecida, 90 minutos.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "restorative-sleep": {"title": "Sono Restaurador", "summary": "Quarenta e cinco minutos de posturas restaurativas para dormir.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "spine-breath-reset": {"title": "Reset de Coluna e Respiração", "summary": "Vinte minutos para coluna e respiração.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"},
-    "chair-yoga": {"title": "Yoga na Cadeira", "summary": "Trinta minutos de yoga na cadeira para mobilidade e equilíbrio.", "sourceRefs": ["fydb:translation:pilot:2026-12-10"], "reviewStatus": "provisional"}
+    "ashtanga-primary": {
+      "title": "Série Primária de Ashtanga",
+      "summary": "A série primária completa de Ashtanga, 90 minutos.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "chair-yoga": {
+      "title": "Yoga na Cadeira",
+      "summary": "Trinta minutos de yoga na cadeira para mobilidade e equilíbrio.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "evening-yin": {
+      "title": "Yin da Noite",
+      "summary": "Trinta minutos de Yin suave para relaxar à noite.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "hot-26": {
+      "title": "Hot 26",
+      "summary": "A sequência completa de 26 posturas em uma sala aquecida, 90 minutos.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "power-vinyasa": {
+      "title": "Vinyasa Power",
+      "summary": "Quarenta e cinco minutos de Vinyasa enérgico com transições fluidas.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "restorative-sleep": {
+      "title": "Sono Restaurador",
+      "summary": "Quarenta e cinco minutos de posturas restaurativas para dormir.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "spine-breath-reset": {
+      "title": "Reset de Coluna e Respiração",
+      "summary": "Vinte minutos para coluna e respiração.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    },
+    "sunrise-salute": {
+      "title": "Saudação ao Sol",
+      "summary": "Dez minutos de Surya Namaskar clássico para começar o dia.",
+      "sourceRefs": [
+        "fydb:translation:pilot:2026-12-10"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewedBy": "owner-attested 2026-12-10"
+    }
   }
 }

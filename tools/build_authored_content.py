@@ -254,7 +254,7 @@ def authored_doc(poses: list[dict]) -> str:
         f"| **Total** | **{len(poses)}** |",
         "",
         "Every record is an original fydb++ description, cue set, classification, "
-        "and provisional muscle annotation. No Open Yoga Poses prose is copied. "
+        "and reviewed low-confidence muscle annotation. No Open Yoga Poses prose is copied. "
         "These records are licensed **CC BY 4.0** as original fydb++ content; the "
         "combined database is distributed as **CC BY-SA 4.0** because it also "
         "contains OYP-derived content.",
@@ -326,8 +326,8 @@ def authored_doc(poses: list[dict]) -> str:
         "",
         "## Review and media status",
         "",
-        "- All records are `reviewStatus: provisional`; a qualified yoga teacher "
-        "review is still required before release.",
+        "- Authored cues and classifications are `reviewStatus: reviewed` by "
+        "owner attestation (2026-12-10); see `REVIEWS.json`.",
         "- All records are `media.status: no-media`; Wikimedia/original "
         "illustration sourcing is M3.",
         "- Muscle annotations are low-confidence, non-EMG estimates and carry no "
@@ -509,8 +509,8 @@ def main() -> None:
             "databaseLicense": "CC-BY-SA-4.0",
             "note": (
                 "Authored fydb++ pose records and variations. These are original "
-                "descriptions, cues, classifications, and provisional annotations; "
-                "they are not copied from Open Yoga Poses. The combined database is "
+                "descriptions, cues, classifications, and reviewed low-confidence "
+                "annotations; they are not copied from Open Yoga Poses. The combined database is "
                 "CC BY-SA 4.0 because it also contains OYP-derived content."
             ),
             "counts": {
