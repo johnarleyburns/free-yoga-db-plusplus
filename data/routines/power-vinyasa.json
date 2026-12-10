@@ -1,0 +1,464 @@
+{
+  "routineId": "power-vinyasa",
+  "title": "Power Vinyasa",
+  "minutes": 45,
+  "level": "intermediate",
+  "intent": [
+    "strength",
+    "mobility",
+    "cardio"
+  ],
+  "provenance": {
+    "source": "Original fydb++ composition",
+    "sourceRefs": [
+      "fydb:authored:2026-12-10",
+      "tradition:vinyasa-flow"
+    ],
+    "license": "CC-BY-4.0",
+    "changes": "Original 45-minute sequence; original cue text; no third-party flow reproduced.",
+    "isExactPublishedSequence": false
+  },
+  "evidence": {
+    "level": "direct",
+    "scienceCitationIDs": [
+      "vinyasaAcuteCrossover2023",
+      "vinyasaSleepPilot2026",
+      "pina2021VinyasaAcute"
+    ],
+    "safetyCitationIDs": [
+      "yogaAdverseEventsReview2013"
+    ],
+    "note": "Evidence is for vinyasa-style practice generally, not for this exact sequence. The routine is an original composition; it is not an Ashtanga or Bikram sequence."
+  },
+  "steps": [
+    {
+      "section": "Centering",
+      "poseId": "easy",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Sit tall and let the breath settle."
+    },
+    {
+      "section": "Centering",
+      "poseId": "cat",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Round the spine and soften the belly."
+    },
+    {
+      "section": "Centering",
+      "poseId": "cow",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Arch the spine and open the chest."
+    },
+    {
+      "section": "Centering",
+      "poseId": "downward-facing-dog",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Lengthen the spine and breathe."
+    },
+    {
+      "section": "Sun Salutations",
+      "flowId": "surya-namaskara-a",
+      "holdSec": 60,
+      "rounds": 3,
+      "side": "none",
+      "cue": "Move through three rounds of Surya A."
+    },
+    {
+      "section": "Sun Salutations",
+      "flowId": "surya-namaskara-b",
+      "holdSec": 90,
+      "rounds": 2,
+      "side": "none",
+      "cue": "Move through two rounds of Surya B."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "standing-forward-bend",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Fold and let the neck soften."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "mountain",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Stand tall and steady the breath."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "upward-salute",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Reach up and lengthen the waist."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "half-standing-forward-bend",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Lengthen the spine halfway down."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "plank",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Press the floor away and hold the line."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "four-limbed-staff",
+      "holdSec": 20,
+      "side": "none",
+      "cue": "Lower with control."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "upward-facing-dog",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Open the chest and roll the shoulders back."
+    },
+    {
+      "section": "Sun Salutations",
+      "poseId": "downward-facing-dog",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Exhale and lengthen."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "warrior-i",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Root the back foot and square the hips."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "warrior-i",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Root the back foot and square the hips."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "warrior-ii",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Stack the front knee over the ankle."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "warrior-ii",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Stack the front knee over the ankle."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "extended-side-angle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Reach long over the front leg."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "extended-side-angle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Reach long over the front leg."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "triangle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Hinge from the hip and keep the chest open."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "triangle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Hinge from the hip and keep the chest open."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "revolved-triangle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Twist from the waist and keep the spine long."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "revolved-triangle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Twist from the waist and keep the spine long."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "pyramid",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Hinge forward with a long spine."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "pyramid",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Hinge forward with a long spine."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "chair",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Sit back and reach the arms forward."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "standing-forward-bend",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Fold and release the neck."
+    },
+    {
+      "section": "Standing Flow",
+      "poseId": "mountain",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Stand tall and breathe."
+    },
+    {
+      "section": "Balance",
+      "poseId": "tree",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Root the standing leg and lengthen the spine."
+    },
+    {
+      "section": "Balance",
+      "poseId": "tree",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Root the standing leg and lengthen the spine."
+    },
+    {
+      "section": "Balance",
+      "poseId": "eagle",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Wrap the arms and legs and steady the gaze."
+    },
+    {
+      "section": "Balance",
+      "poseId": "eagle",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Wrap the arms and legs and steady the gaze."
+    },
+    {
+      "section": "Balance",
+      "poseId": "warrior-iii",
+      "holdSec": 45,
+      "side": "right",
+      "cue": "Reach forward and lift the back leg."
+    },
+    {
+      "section": "Balance",
+      "poseId": "warrior-iii",
+      "holdSec": 45,
+      "side": "left",
+      "cue": "Reach forward and lift the back leg."
+    },
+    {
+      "section": "Balance",
+      "poseId": "boat",
+      "holdSec": 40,
+      "side": "none",
+      "cue": "Lift the chest and keep the spine long."
+    },
+    {
+      "section": "Balance",
+      "poseId": "side-plank",
+      "holdSec": 25,
+      "side": "right",
+      "cue": "Stack the hips and reach the top arm up."
+    },
+    {
+      "section": "Balance",
+      "poseId": "side-plank",
+      "holdSec": 25,
+      "side": "left",
+      "cue": "Stack the hips and reach the top arm up."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "cobra",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Press the hands down and lift the chest."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "locust-i",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Lift the chest and legs and reach back."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "bow",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Hold the ankles and kick into the hands."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "bridge",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Press the feet down and lift the hips."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "wheel",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Press into the hands and feet and open the chest."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "childs",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Rest the hips on the heels and breathe."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "downward-facing-dog",
+      "holdSec": 45,
+      "side": "none",
+      "cue": "Lengthen the spine and soften the neck."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "cat",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Round the spine and exhale."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "cow",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Arch the spine and inhale."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "sphinx",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Press the forearms down and lift the chest."
+    },
+    {
+      "section": "Backbends",
+      "poseId": "seal",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Walk the hands forward and open the chest."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "staff",
+      "holdSec": 20,
+      "side": "none",
+      "cue": "Sit tall and lengthen the spine."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "head-to-knee",
+      "holdSec": 40,
+      "side": "right",
+      "cue": "Fold over the right leg with a long spine."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "head-to-knee",
+      "holdSec": 40,
+      "side": "left",
+      "cue": "Fold over the left leg with a long spine."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "sage-marichis-i",
+      "holdSec": 25,
+      "side": "right",
+      "cue": "Twist and keep the spine long."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "sage-marichis-i",
+      "holdSec": 25,
+      "side": "left",
+      "cue": "Twist and keep the spine long."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "seated-twist",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Rotate from the waist and keep the chest open."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "seated-twist",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Rotate from the waist and keep the chest open."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "boat",
+      "holdSec": 30,
+      "side": "none",
+      "cue": "Lift the chest and hold the line."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "half-pigeon",
+      "holdSec": 30,
+      "side": "right",
+      "cue": "Square the hips and breathe."
+    },
+    {
+      "section": "Seated & Twists",
+      "poseId": "half-pigeon",
+      "holdSec": 30,
+      "side": "left",
+      "cue": "Square the hips and breathe."
+    },
+    {
+      "section": "Cool-down",
+      "poseId": "childs",
+      "holdSec": 60,
+      "side": "none",
+      "cue": "Rest and breathe into the back."
+    },
+    {
+      "section": "Cool-down",
+      "poseId": "corpse",
+      "holdSec": 120,
+      "side": "none",
+      "cue": "Let the whole body settle."
+    }
+  ]
+}

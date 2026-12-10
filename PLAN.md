@@ -97,7 +97,7 @@ This is the most important design decision.
 | Layer | License |
 |---|---|
 | Code, schemas, tools, packages | **MIT** |
-| Original fydb++ annotations, evidence notes, movement taxonomy | **CC BY 4.0** |
+| Original fydb++ pose records, cues, routines, annotations, evidence notes, movement taxonomy | **CC BY 4.0** |
 | Content copied/adapted from Open Yoga Poses | **CC BY-SA 4.0** |
 | Wikimedia Commons media | per-file CC/PD license |
 | Yoga For All media | **CC BY 4.0** |
@@ -277,12 +277,17 @@ free-yoga-db-plusplus/
   },
   "media": {
     "primaryMediaId": "wikimedia-warrior-ii-01",
-    "mediaIds": ["wikimedia-warrior-ii-01"]
+    "mediaIds": ["wikimedia-warrior-ii-01"],
+    "status": "approved"
   },
   "localizedNames": {},
   "localizedInstructions": {}
 }
 ```
+
+Variation records add `variantOf` and `variantNote`. The base record remains
+canonical; the variation record carries only the changed shape, cues, and
+safety notes. Media `status` is `no-media`, `queued`, or `approved`.
 
 ### 6.3 Routine record
 
@@ -312,10 +317,22 @@ free-yoga-db-plusplus/
       "holdSec": 30,
       "side": "none",
       "cue": "…"
+    },
+    {
+      "section": "Sun Salutations",
+      "flowId": "surya-namaskara-a",
+      "holdSec": 60,
+      "rounds": 3,
+      "side": "none",
+      "cue": "Move through three rounds of Surya A."
     }
   ]
 }
 ```
+
+A step has either `poseId` or `flowId`. For a flow step, `holdSec` is seconds
+per round and total time is `holdSec × rounds`. The flow record lists the
+ordered pose IDs in `data/flows/`.
 
 ### 6.4 Media record
 
@@ -439,6 +456,9 @@ elbow_extension
 hip_abduction
 hip_adduction
 hip_extension
+hip_flexion
+hip_external_rotation
+hip_internal_rotation
 knee_extension
 knee_flexion
 ankle_dorsiflexion
@@ -459,7 +479,18 @@ arm_balance
 breathwork
 rest
 transition
+core
+shoulder_elevation
+shoulder_depression
+neck_flexion
+neck_extension
+neck_rotation
+neck_lateral_flexion
 ```
+
+`core`, `shoulder_elevation`, `shoulder_depression`, and the neck patterns are
+authored extensions needed by the Hot 26, Spine & Breath, and Chair Yoga
+records. They are documented in [docs/AUTHORED-POSES.md](docs/AUTHORED-POSES.md).
 
 ### 8.3 Other classification fields
 
@@ -613,20 +644,27 @@ Rules:
 - Cues are original fydb++ text; do not copy OYP cues or third-party dialogue.
 
 **Coverage status:** [docs/POSE-COVERAGE.md](docs/POSE-COVERAGE.md) maps every
-documented step to OYP. First pass: **39 pose records missing**, **10
-variations to add/verify**, and **Power Vinyasa has no pose-by-pose sequence
-yet**. The routines are not shippable until those gaps close.
+documented step to OYP. The first-pass gaps — **39 missing pose records** and
+**10 variations** — are authored in
+[`data/poses/authored-poses.json`](data/poses/authored-poses.json), and
+**Power Vinyasa** has a complete 45-minute sequence in
+[`data/routines/power-vinyasa.json`](data/routines/power-vinyasa.json). See
+[docs/AUTHORED-POSES.md](docs/AUTHORED-POSES.md) and
+[docs/POWER-VINYASA.md](docs/POWER-VINYASA.md).
 
 ## 12. Validation and CI
 
 ### 12.1 Schema validation
 
-- JSON Schema for the database, media manifest, and routine format.
-- Unique pose IDs and routine IDs.
-- Every routine step resolves to a pose.
+- JSON Schema for the database, media manifest, flow, and routine formats.
+- Unique pose IDs, flow IDs, and routine IDs.
+- Every routine step has exactly one of `poseId` or `flowId`.
+- Every pose, flow step, and `variantOf` reference resolves.
 - Every science/safety citation resolves to an evidence reference.
 - Every media record has source URL, author, license, license URL, and
   attribution.
+- Every flow’s step total equals `estimatedSec`; every routine’s
+  `holdSec × rounds` total equals its declared minutes.
 - Every OYP-derived record has `sourceRefs` and `license: CC-BY-SA-4.0`.
 
 ### 12.2 Content validation
@@ -650,6 +688,12 @@ make test           # unit tests
 ```
 
 ## 13. Packages and app integration
+
+The language-support decision is in
+[docs/LANGUAGE-SUPPORT.md](docs/LANGUAGE-SUPPORT.md). First-class packages:
+Python, Swift, Kotlin/JVM, TypeScript/JavaScript, and R, plus JSON/CSV/SQLite
+exports. C, Julia, Go, Rust, Java, WebAssembly, and Kotlin Multiplatform are
+deferred until demand.
 
 ### 13.1 Python
 
@@ -681,7 +725,31 @@ Package split:
 If a single package embeds both, its metadata must say “MIT code; CC BY-SA 4.0
 data,” and it is not an MIT-only package.
 
-### 13.3 Cladiron
+### 13.3 Kotlin, JavaScript/TypeScript, and R
+
+```kotlin
+val db = Database.load(File("free-yoga-db-plusplus.json"))
+val routine = db.routine("sunrise-salute")
+```
+
+```ts
+import { loadDatabase } from "@fydbpp/core";
+import data from "@fydbpp/data";
+
+const db = loadDatabase(data);
+const routine = db.routine("sunrise-salute");
+```
+
+```r
+db <- load_database()       # bundled data package
+routine <- routine(db, "sunrise-salute")
+```
+
+Working package names and the feature matrix are in
+[docs/LANGUAGE-SUPPORT.md](docs/LANGUAGE-SUPPORT.md). Code remains MIT; data
+remains CC BY-SA 4.0.
+
+### 13.4 Cladiron
 
 Cladiron bundles a pinned fydb++ release:
 

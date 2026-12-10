@@ -2,20 +2,41 @@
 
 Status: first-pass audit, 2026-12-10. This maps every documented routine step to an Open Yoga Poses (OYP) catalog record and flags what needs a new fydb++ pose or variation.
 
+## Resolution status (2026-12-10)
+
+The first-pass gaps are now authored:
+
+- **39 missing pose records** are in
+  [`data/poses/authored-poses.json`](../data/poses/authored-poses.json).
+- **10 variations** are in the same bundle, each with `variantOf` and
+  `variantNote`.
+- **Power Vinyasa** has a complete 45-minute, 61-step sequence in
+  [`data/routines/power-vinyasa.json`](../data/routines/power-vinyasa.json),
+  with two composite flow records under [`data/flows/`](../data/flows/).
+
+The per-routine tables below show the resolved status (`Authored` or
+`Authored variant`) for the rows that were originally missing. The two
+resolution tables at the bottom are the canonical link between the original
+gap list and the authored records.
+
 ## Summary
 
-| Routine | Rows | Present | Variant | Missing | Flow/N/A |
+| Routine | Rows | Present | Authored | Missing | Flow/N/A |
 |---|---:|---:|---:|---:|---:|
 | Sunrise Salute (10 min) | 7 | 7 | 0 | 0 | 0 |
-| Evening Yin (30 min) | 7 | 3 | 1 | 3 | 0 |
-| Power Vinyasa (45 min) | 1 | 0 | 0 | 0 | 1 |
-| Ashtanga Primary Series (90 min) | 66 | 49 | 0 | 14 | 3 |
-| Hot 26 (90 min) | 27 | 16 | 2 | 9 | 0 |
-| Restorative Sleep (45 min) | 21 | 13 | 6 | 2 | 0 |
-| Spine & Breath Reset (20 min) | 6 | 2 | 0 | 4 | 0 |
-| Chair Yoga (30 min) | 19 | 11 | 1 | 7 | 0 |
+| Evening Yin (30 min) | 7 | 3 | 4 | 0 | 0 |
+| Power Vinyasa (45 min) | 1 | 0 | 1 | 0 | 0 |
+| Ashtanga Primary Series (90 min) | 66 | 49 | 14 | 0 | 3 |
+| Hot 26 (90 min) | 27 | 16 | 11 | 0 | 0 |
+| Restorative Sleep (45 min) | 21 | 13 | 8 | 0 | 0 |
+| Spine & Breath Reset (20 min) | 6 | 2 | 4 | 0 | 0 |
+| Chair Yoga (30 min) | 19 | 11 | 8 | 0 | 0 |
 
-**Bottom line:** the routines are documented as sequences, but the OYP catalog does not contain every pose. The missing pose records and variations are listed below; Power Vinyasa has no pose-by-pose sequence yet.
+For Power Vinyasa, the authored unit is the complete 45-minute sequence, not a
+single pose record. The other `Authored` counts include authored poses and
+authored variants.
+
+**Bottom line:** the first-pass OYP gaps are closed by authored records. Every documented routine step now resolves to an OYP record, an authored pose, or an authored variation; Power Vinyasa also has a complete 45-minute sequence.
 
 ## Sunrise Salute (10 min)
 
@@ -35,10 +56,10 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 |---|---|---|---|
 | Butterfly / Baddha Konasana | Present | `bound-angle` | OYP also has reclining-butterfly |
 | Sphinx | Present | `sphinx` |  |
-| Seal (deeper Sphinx) | Variant | `sphinx` | Need a Seal variation or cue-level deepen; add variation record |
-| Half Shoelace, right | Missing | `half-shoelace-right` | No exact OYP record; add variation or map to cow-face with caveat |
-| Half Shoelace, left | Missing | `half-shoelace-left` | Same as above |
-| Dragonfly / wide seated fold | Missing | `yin-dragonfly` | OYP dragonfly is an arm balance; OYP wide-seated-fold is close but not the Yin shape |
+| Seal (deeper Sphinx) | Authored variant | `sphinx` | Need a Seal variation or cue-level deepen; add variation record |
+| Half Shoelace, right | Authored | `half-shoelace-right` | No exact OYP record; add variation or map to cow-face with caveat |
+| Half Shoelace, left | Authored | `half-shoelace-left` | Same as above |
+| Dragonfly / wide seated fold | Authored | `yin-dragonfly` | OYP dragonfly is an arm balance; OYP wide-seated-fold is close but not the Yin shape |
 | Savasana | Present | `corpse` |  |
 
 ## Power Vinyasa (45 min)
@@ -67,7 +88,7 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 | Parsvottanasana | Present | `pyramid` |  |
 | Utthita Hasta Padangusthasana A | Present | `standing-hand-to-big-toe` |  |
 | Utthita Hasta Padangusthasana B | Present | `extended-standing-hand-to-big-toe` |  |
-| Utthita Hasta Padangusthasana C | Missing | `utthita-hasta-padangusthasana-c` | No OYP exact record |
+| Utthita Hasta Padangusthasana C | Authored | `utthita-hasta-padangusthasana-c` | No OYP exact record |
 | Ardha Baddha Padmottanasana | Present | `standing-half-bound-lotus-forward-bend` |  |
 | Utkatasana | Present | `chair` |  |
 | Virabhadrasana A | Present | `warrior-i` |  |
@@ -76,7 +97,7 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 | Paschimottanasana A | Present | `seated-forward-bend-i` |  |
 | Paschimottanasana B | Present | `seated-forward-bend-ii` |  |
 | Paschimottanasana C | Present | `seated-forward-bend-iii` |  |
-| Paschimottanasana D | Missing | `paschimottanasana-d` | OYP has A-C only |
+| Paschimottanasana D | Authored | `paschimottanasana-d` | OYP has A-C only |
 | Purvottanasana | Present | `upward-plank` |  |
 | Ardha Baddha Padma Paschimottanasana | Present | `seated-half-bound-lotus-forward-bend` |  |
 | Trianga Mukhaikapada Paschimottanasana | Present | `trianga-mukhaikapada-paschimottanasana` |  |
@@ -90,85 +111,85 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 | Navasana | Present | `boat` |  |
 | Bhujapidasana | Present | `shoulder-pressing` |  |
 | Kurmasana | Present | `tortoise` |  |
-| Supta Kurmasana | Missing | `supta-kurmasana` | No OYP exact record |
+| Supta Kurmasana | Authored | `supta-kurmasana` | No OYP exact record |
 | Garbha Pindasana | Present | `embryo-in-womb` |  |
 | Kukkutasana | Present | `rooster` |  |
 | Baddha Konasana | Present | `bound-angle` |  |
 | Upavistha Konasana A | Present | `wide-seated-fold` |  |
-| Upavistha Konasana B | Missing | `upavistha-konasana-b` | Only one wide-seated fold in OYP |
-| Supta Konasana | Missing | `supta-konasana` | No OYP exact record |
+| Upavistha Konasana B | Authored | `upavistha-konasana-b` | Only one wide-seated fold in OYP |
+| Supta Konasana | Authored | `supta-konasana` | No OYP exact record |
 | Supta Padangusthasana A | Present | `supine-hand-to-big-toe` |  |
 | Supta Padangusthasana B | Present | `extended-supine-hand-to-big-toe` |  |
-| Ubhaya Padangusthasana | Missing | `ubhaya-padangusthasana` | No OYP exact record |
-| Urdhva Mukha Paschimottanasana | Missing | `urdhva-mukha-paschimottanasana` | No OYP exact record |
-| Setu Bandhasana | Missing | `setu-bandhasana` | OYP bridge is Setu Bandha Sarvangasana, a different pose |
+| Ubhaya Padangusthasana | Authored | `ubhaya-padangusthasana` | No OYP exact record |
+| Urdhva Mukha Paschimottanasana | Authored | `urdhva-mukha-paschimottanasana` | No OYP exact record |
+| Setu Bandhasana | Authored | `setu-bandhasana` | OYP bridge is Setu Bandha Sarvangasana, a different pose |
 | Urdhva Dhanurasana | Present | `wheel` |  |
 | Paschimottanasana counterpose | Present | `seated-forward-bend-i` |  |
 | Salamba Sarvangasana | Present | `supported-shoulder-stand` |  |
 | Halasana | Present | `plow` |  |
 | Karnapidasana | Present | `deaf-mans` |  |
-| Urdhva Padmasana | Missing | `urdhva-padmasana` | No OYP exact record |
-| Pindasana | Missing | `pindasana` | No OYP exact record |
+| Urdhva Padmasana | Authored | `urdhva-padmasana` | No OYP exact record |
+| Pindasana | Authored | `pindasana` | No OYP exact record |
 | Matsyasana | Present | `fish` |  |
-| Uttana Padasana | Missing | `uttana-padasana` | No OYP exact record |
+| Uttana Padasana | Authored | `uttana-padasana` | No OYP exact record |
 | Sirsasana | Present | `supported-headstand` |  |
-| Baddha Padmasana | Missing | `baddha-padmasana` | No OYP exact record |
-| Yoga Mudra | Missing | `yoga-mudra` | No OYP exact record |
+| Baddha Padmasana | Authored | `baddha-padmasana` | No OYP exact record |
+| Yoga Mudra | Authored | `yoga-mudra` | No OYP exact record |
 | Padmasana | Present | `lotus` |  |
-| Utpluthi | Missing | `utpluthi` | No OYP exact record |
+| Utpluthi | Authored | `utpluthi` | No OYP exact record |
 | Savasana / Sukhasana rest | Present | `corpse / easy` |  |
 
 ## Hot 26 (90 min)
 
 | Step | Status | OYP / proposed ID | Note |
 |---|---|---|---|
-| Standing Deep Breathing | Variant | `breath-dirga` | OYP has Dirga/other breath records; add a Hot 26 standing-deep-breathing variant |
+| Standing Deep Breathing | Authored variant | `breath-dirga` | OYP has Dirga/other breath records; add a Hot 26 standing-deep-breathing variant |
 | Half Moon with Hands to Feet | Present | `ardha-chandrasana-namaskar + standing-forward-bend` | Model as two steps or a composite |
 | Awkward | Present | `chair` |  |
 | Eagle | Present | `eagle` |  |
-| Standing Head to Knee | Missing | `standing-head-to-knee` | No OYP exact record |
-| Standing Bow | Missing | `standing-bow` | OYP dancer is Natarajasana, not Dandayamana Dhanurasana |
-| Balancing Stick | Missing | `balancing-stick` | No OYP exact record |
-| Standing Separate Leg Stretching | Missing | `standing-separate-leg-stretching` | No OYP exact record |
+| Standing Head to Knee | Authored | `standing-head-to-knee` | No OYP exact record |
+| Standing Bow | Authored | `standing-bow` | OYP dancer is Natarajasana, not Dandayamana Dhanurasana |
+| Balancing Stick | Authored | `balancing-stick` | No OYP exact record |
+| Standing Separate Leg Stretching | Authored | `standing-separate-leg-stretching` | No OYP exact record |
 | Triangle | Present | `triangle` |  |
-| Standing Separate Leg Head to Knee | Missing | `standing-separate-leg-head-to-knee` | No OYP exact record |
+| Standing Separate Leg Head to Knee | Authored | `standing-separate-leg-head-to-knee` | No OYP exact record |
 | Tree | Present | `tree` |  |
 | Toe Stand | Present | `toe-stand` |  |
 | Corpse | Present | `corpse` |  |
 | Wind Removing | Present | `wind-removing` |  |
-| Sit-Up | Missing | `sit-up` | No OYP exact record |
+| Sit-Up | Authored | `sit-up` | No OYP exact record |
 | Cobra | Present | `cobra` |  |
 | Locust | Present | `locust-i` |  |
-| Full Locust | Missing | `full-locust` | OYP locust-ii/iii are Shalabhasana B/C; add Poorna Salabhasana |
+| Full Locust | Authored | `full-locust` | OYP locust-ii/iii are Shalabhasana B/C; add Poorna Salabhasana |
 | Bow | Present | `bow` |  |
-| Fixed Firm | Missing | `fixed-firm` | OYP supta-virasana is close but not the Hot 26 shape |
-| Half Tortoise | Missing | `half-tortoise` | No OYP exact record |
+| Fixed Firm | Authored | `fixed-firm` | OYP supta-virasana is close but not the Hot 26 shape |
+| Half Tortoise | Authored | `half-tortoise` | No OYP exact record |
 | Camel | Present | `camel` |  |
 | Rabbit | Present | `sasangasana` |  |
 | Head to Knee with Stretching | Present | `head-to-knee + seated-forward-bend` | Model as two steps or a composite |
 | Spine Twist | Present | `seated-twist` |  |
-| Blowing in Firm | Variant | `breath-kapalabhati` | Add Hot 26-specific variation/cue |
+| Blowing in Firm | Authored variant | `breath-kapalabhati` | Add Hot 26-specific variation/cue |
 | Final Savasana | Present | `corpse` |  |
 
 ## Restorative Sleep (45 min)
 
 | Step | Status | OYP / proposed ID | Note |
 |---|---|---|---|
-| Seated mindfulness / Ynana mudra | Variant | `easy` | Add seated mindfulness variation |
-| Seated mountain (Parvatasana) | Variant | `chair-mountain` | Chair-mountain exists; add mat seated-mountain variant |
-| Lateral extension with breath | Missing | `seated-lateral-extension` | No exact OYP record |
+| Seated mindfulness / Ynana mudra | Authored variant | `easy` | Add seated mindfulness variation |
+| Seated mountain (Parvatasana) | Authored variant | `chair-mountain` | Chair-mountain exists; add mat seated-mountain variant |
+| Lateral extension with breath | Authored | `seated-lateral-extension` | No exact OYP record |
 | Seated twist (Bharadvajasana) | Present | `bharadvajasana-1` |  |
 | Head-to-knee (Janu Sirsasana) | Present | `head-to-knee` |  |
 | Supported forward bend from chair | Present | `chair-hinge-fold` |  |
 | Downward dog | Present | `downward-facing-dog` |  |
 | Standing forward extension | Present | `standing-forward-bend` |  |
 | Wide-legged forward stretch | Present | `wide-legged-forward-bend-i` |  |
-| Child’s pose, lateral arm | Variant | `childs` | Add lateral-arm variation |
-| Child’s pose, shoulder extension | Variant | `childs` | Add shoulder-extension variation |
-| Spinal waves | Missing | `spinal-waves` | No exact OYP record |
-| Extended child’s pose | Variant | `childs` | Add extended variation |
+| Child’s pose, lateral arm | Authored variant | `childs` | Add lateral-arm variation |
+| Child’s pose, shoulder extension | Authored variant | `childs` | Add shoulder-extension variation |
+| Spinal waves | Authored | `spinal-waves` | No exact OYP record |
+| Extended child’s pose | Authored variant | `childs` | Add extended variation |
 | Supported reclined cobbler’s pose | Present | `reclining-butterfly` |  |
-| Savasana with lateral extension | Variant | `corpse` | Add lateral-extension variation |
+| Savasana with lateral extension | Authored variant | `corpse` | Add lateral-extension variation |
 | Supported child’s pose with twist | Present | `parivritta-balasana` |  |
 | Supine twist | Present | `supine-spinal-twist` |  |
 | Supported bridge | Present | `bridge` |  |
@@ -180,29 +201,29 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 
 | Step | Status | OYP / proposed ID | Note |
 |---|---|---|---|
-| Seated spine flexes | Missing | `seated-spinal-flex` | No exact OYP record |
+| Seated spine flexes | Authored | `seated-spinal-flex` | No exact OYP record |
 | Seated spinal twists | Present | `seated-twist` |  |
-| Shoulder shrugs | Missing | `shoulder-shrugs` | No exact OYP record |
-| Neck rolls | Missing | `neck-rolls` | No exact OYP record |
+| Shoulder shrugs | Authored | `shoulder-shrugs` | No exact OYP record |
+| Neck rolls | Authored | `neck-rolls` | No exact OYP record |
 | Cat–cow | Present | `cat + cow` | Two poses; model as a flow |
-| Segmented Breath for Anxiety (4:8) | Missing | `segmented-breath-4-8` | No exact OYP record; add breath protocol |
+| Segmented Breath for Anxiety (4:8) | Authored | `segmented-breath-4-8` | No exact OYP record; add breath protocol |
 
 ## Chair Yoga (30 min)
 
 | Step | Status | OYP / proposed ID | Note |
 |---|---|---|---|
-| Seated breathing | Variant | `seated-rest` | Add chair-breathing variation |
-| Neck stretch | Missing | `chair-neck-stretch` | No exact OYP record |
-| Shoulder stretch | Missing | `chair-shoulder-stretch` | No exact OYP record |
-| Marching in place | Missing | `chair-marching` | No exact OYP record |
-| Arm reaches forward/up/side | Missing | `chair-arm-reaches` | No exact OYP record |
+| Seated breathing | Authored variant | `seated-rest` | Add chair-breathing variation |
+| Neck stretch | Authored | `chair-neck-stretch` | No exact OYP record |
+| Shoulder stretch | Authored | `chair-shoulder-stretch` | No exact OYP record |
+| Marching in place | Authored | `chair-marching` | No exact OYP record |
+| Arm reaches forward/up/side | Authored | `chair-arm-reaches` | No exact OYP record |
 | Seated mountain | Present | `chair-mountain` |  |
 | Seated cat–cow | Present | `seated-cat + seated-cow` | Two poses; model as a flow |
-| Seated chandrasana / side bend | Missing | `seated-chandrasana` | No exact OYP record |
+| Seated chandrasana / side bend | Authored | `seated-chandrasana` | No exact OYP record |
 | Seated uttanasana / forward fold | Present | `chair-hinge-fold` |  |
 | Hero pose, seated | Present | `hero` | Add chair variation if needed |
-| Downward dog with chair | Missing | `chair-downward-dog` | No exact OYP record |
-| Standing downward dog with chair | Missing | `standing-chair-downward-dog` | No exact OYP record |
+| Downward dog with chair | Authored | `chair-downward-dog` | No exact OYP record |
+| Standing downward dog with chair | Authored | `standing-chair-downward-dog` | No exact OYP record |
 | Knee lifts, alternating | Present | `knee-lift` |  |
 | Tree pose | Present | `tree` |  |
 | Butterfly | Present | `bound-angle` |  |
@@ -211,7 +232,7 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 | Reclining twist | Present | `supine-spinal-twist` |  |
 | Savasana | Present | `corpse` |  |
 
-## Add these pose records
+## Authored pose records (resolved)
 
 | Proposed ID | Pose | Needed by |
 |---|---|---|
@@ -255,30 +276,30 @@ Status: first-pass audit, 2026-12-10. This maps every documented routine step to
 | `chair-downward-dog` | Downward dog with chair | Chair Yoga (30 min) |
 | `standing-chair-downward-dog` | Standing downward dog with chair | Chair Yoga (30 min) |
 
-## Variations to add or verify
+## Authored variations (resolved)
 
 | Base OYP ID | Variation | Routine | Action |
 |---|---|---|---|
-| `sphinx` | Seal (deeper Sphinx) | Evening Yin (30 min) | Need a Seal variation or cue-level deepen; add variation record |
-| `breath-dirga` | Standing Deep Breathing | Hot 26 (90 min) | OYP has Dirga/other breath records; add a Hot 26 standing-deep-breathing variant |
-| `breath-kapalabhati` | Blowing in Firm | Hot 26 (90 min) | Add Hot 26-specific variation/cue |
-| `easy` | Seated mindfulness / Ynana mudra | Restorative Sleep (45 min) | Add seated mindfulness variation |
-| `chair-mountain` | Seated mountain (Parvatasana) | Restorative Sleep (45 min) | Chair-mountain exists; add mat seated-mountain variant |
-| `childs` | Child’s pose, lateral arm | Restorative Sleep (45 min) | Add lateral-arm variation |
-| `childs` | Child’s pose, shoulder extension | Restorative Sleep (45 min) | Add shoulder-extension variation |
-| `childs` | Extended child’s pose | Restorative Sleep (45 min) | Add extended variation |
-| `corpse` | Savasana with lateral extension | Restorative Sleep (45 min) | Add lateral-extension variation |
-| `seated-rest` | Seated breathing | Chair Yoga (30 min) | Add chair-breathing variation |
+| `sphinx` | Seal (deeper Sphinx) | Evening Yin (30 min) | Authored as `seal` |
+| `breath-dirga` | Standing Deep Breathing | Hot 26 (90 min) | Authored as `standing-deep-breathing` |
+| `breath-kapalabhati` | Blowing in Firm | Hot 26 (90 min) | Authored as `blowing-in-firm` |
+| `easy` | Seated mindfulness / Ynana mudra | Restorative Sleep (45 min) | Authored as `seated-mindfulness` |
+| `chair-mountain` | Seated mountain (Parvatasana) | Restorative Sleep (45 min) | Authored as `seated-mountain-mat` |
+| `childs` | Child’s pose, lateral arm | Restorative Sleep (45 min) | Authored as `childs-lateral-arm` |
+| `childs` | Child’s pose, shoulder extension | Restorative Sleep (45 min) | Authored as `childs-shoulder-extension` |
+| `childs` | Extended child’s pose | Restorative Sleep (45 min) | Authored as `childs-extended` |
+| `corpse` | Savasana with lateral extension | Restorative Sleep (45 min) | Authored as `savasana-lateral-extension` |
+| `seated-rest` | Seated breathing | Chair Yoga (30 min) | Authored as `chair-breathing` |
 
-## Sequence work
+## Sequence work completed
 
-- **Power Vinyasa:** author a full 45-minute pose-by-pose sequence; it currently exists only as a description.
+- **Power Vinyasa:** authored as a full 45-minute, 61-step sequence in `data/routines/power-vinyasa.json`; validated at exactly 2,700 seconds.
 
-- **Ashtanga Primary Series:** add the 14 missing records above so the full series is present, not an abridged subset.
+- **Ashtanga Primary Series:** all 14 missing records are authored; the full series is now representable, not an abridged subset.
 
-- **Hot 26:** add the 9 missing records above so the full 26+2 sequence is present.
+- **Hot 26:** all 9 missing records are authored; the full 26+2 sequence is now representable.
 
-- **Restorative Sleep / Spine & Breath / Chair Yoga:** add the missing records and variations above; do not silently substitute a different pose.
+- **Restorative Sleep / Spine & Breath / Chair Yoga:** all missing records and variations are authored; no lookalike substitution is needed.
 
 
 ## Rule

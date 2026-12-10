@@ -1,0 +1,75 @@
+{
+  "flowId": "surya-namaskara-a",
+  "title": "Surya Namaskara A",
+  "estimatedSec": 60,
+  "source": "Ashtanga tradition",
+  "license": "CC-BY-4.0",
+  "steps": [
+    {
+      "poseId": "mountain",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Stand tall and steady."
+    },
+    {
+      "poseId": "upward-salute",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Inhale and reach up."
+    },
+    {
+      "poseId": "standing-forward-bend",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Exhale and fold."
+    },
+    {
+      "poseId": "half-standing-forward-bend",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Inhale, lengthen the spine."
+    },
+    {
+      "poseId": "four-limbed-staff",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Exhale and lower with control."
+    },
+    {
+      "poseId": "upward-facing-dog",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Inhale and open the chest."
+    },
+    {
+      "poseId": "downward-facing-dog",
+      "holdSec": 10,
+      "side": "none",
+      "cue": "Exhale and lengthen the spine."
+    },
+    {
+      "poseId": "half-standing-forward-bend",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Inhale and step forward."
+    },
+    {
+      "poseId": "standing-forward-bend",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Exhale and fold."
+    },
+    {
+      "poseId": "upward-salute",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Inhale and reach up."
+    },
+    {
+      "poseId": "mountain",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Exhale and return to center."
+    }
+  ]
+}

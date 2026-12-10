@@ -1,0 +1,123 @@
+{
+  "flowId": "surya-namaskara-b",
+  "title": "Surya Namaskara B",
+  "estimatedSec": 90,
+  "source": "Ashtanga tradition",
+  "license": "CC-BY-4.0",
+  "steps": [
+    {
+      "poseId": "mountain",
+      "holdSec": 5,
+      "side": "none",
+      "cue": "Stand tall."
+    },
+    {
+      "poseId": "chair",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and sit back."
+    },
+    {
+      "poseId": "standing-forward-bend",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Exhale and fold."
+    },
+    {
+      "poseId": "half-standing-forward-bend",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and lengthen."
+    },
+    {
+      "poseId": "four-limbed-staff",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Exhale and lower."
+    },
+    {
+      "poseId": "upward-facing-dog",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and open the chest."
+    },
+    {
+      "poseId": "downward-facing-dog",
+      "holdSec": 8,
+      "side": "none",
+      "cue": "Exhale and lengthen."
+    },
+    {
+      "poseId": "warrior-i",
+      "holdSec": 5,
+      "side": "right",
+      "cue": "Step the right foot forward."
+    },
+    {
+      "poseId": "four-limbed-staff",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Exhale and lower."
+    },
+    {
+      "poseId": "upward-facing-dog",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and open."
+    },
+    {
+      "poseId": "downward-facing-dog",
+      "holdSec": 8,
+      "side": "none",
+      "cue": "Exhale and lengthen."
+    },
+    {
+      "poseId": "warrior-i",
+      "holdSec": 5,
+      "side": "left",
+      "cue": "Step the left foot forward."
+    },
+    {
+      "poseId": "four-limbed-staff",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Exhale and lower."
+    },
+    {
+      "poseId": "upward-facing-dog",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and open."
+    },
+    {
+      "poseId": "downward-facing-dog",
+      "holdSec": 8,
+      "side": "none",
+      "cue": "Exhale and lengthen."
+    },
+    {
+      "poseId": "half-standing-forward-bend",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and step forward."
+    },
+    {
+      "poseId": "standing-forward-bend",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Exhale and fold."
+    },
+    {
+      "poseId": "chair",
+      "holdSec": 4,
+      "side": "none",
+      "cue": "Inhale and sit back."
+    },
+    {
+      "poseId": "mountain",
+      "holdSec": 3,
+      "side": "none",
+      "cue": "Exhale and return to center."
+    }
+  ]
+}

@@ -8,7 +8,7 @@ keeps the license of its source.
 | Path / layer | License | Notes |
 |---|---|---|
 | `tools/`, `packages/`, `schemas/` | **MIT** | Code and schema tooling |
-| Original fydb++ annotations, evidence notes, movement taxonomy | **CC BY 4.0** | Authored by fydb++ contributors |
+| Original fydb++ pose records, cues, routines, annotations, evidence notes, movement taxonomy | **CC BY 4.0** | Authored by fydb++ contributors |
 | Content copied/adapted from Open Yoga Poses | **CC BY-SA 4.0** | Share-alike; attribution required |
 | Wikimedia Commons media | per-file CC/PD | Recorded in `media-manifest.json` |
 | Yoga For All media | **CC BY 4.0** | Only its 10 asanas |

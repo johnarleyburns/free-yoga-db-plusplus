@@ -24,7 +24,13 @@ first-party catalog adds the 8 full-length Cladiron routines.
 - [docs/MEDIA-POLICY.md](docs/MEDIA-POLICY.md) — Wikimedia/Yoga For All rules.
 - [docs/ROUTINES.md](docs/ROUTINES.md) — the eight full-length routines to port.
 - [docs/POSE-COVERAGE.md](docs/POSE-COVERAGE.md) — every routine step mapped to
-  Open Yoga Poses, with the missing records/variations flagged.
+  Open Yoga Poses; the first-pass gaps are now authored.
+- [docs/AUTHORED-POSES.md](docs/AUTHORED-POSES.md) — the 39 missing pose
+  records and 10 variations, with cues, classification, and safety notes.
+- [docs/POWER-VINYASA.md](docs/POWER-VINYASA.md) — the full 45-minute,
+  61-step Power Vinyasa sequence.
+- [docs/LANGUAGE-SUPPORT.md](docs/LANGUAGE-SUPPORT.md) — Python, Swift,
+  Kotlin, TypeScript/JavaScript, and R packages, plus CSV/SQLite exports.
 - [docs/APP-INTEGRATION.md](docs/APP-INTEGRATION.md) — how Cladiron consumes it.
 
 ## License summary
@@ -32,7 +38,7 @@ first-party catalog adds the 8 full-length Cladiron routines.
 | Layer | License |
 |---|---|
 | Code, schemas, tools, packages | **MIT** |
-| Original fydb++ annotations, evidence notes, movement taxonomy | **CC BY 4.0** |
+| Original fydb++ pose records, cues, routines, annotations, evidence notes, movement taxonomy | **CC BY 4.0** |
 | Content copied or adapted from Open Yoga Poses | **CC BY-SA 4.0** |
 | Wikimedia Commons media | per-file CC/PD license |
 | Yoga For All media | **CC BY 4.0** |
@@ -43,6 +49,24 @@ license of its source. **The library can be MIT while the database is
 CC BY-SA 4.0**, as long as the package boundary is clean: a code-only MIT
 package and a separate CC BY-SA data package. See
 [docs/LICENSING.md](docs/LICENSING.md).
+
+## Language packages
+
+The planned first-class packages are:
+
+| Language | Role |
+|---|---|
+| Python | Reference implementation, CLI, research |
+| Swift | Cladiron and Apple platforms |
+| Kotlin/JVM | Android and JVM |
+| TypeScript / JavaScript | Web, Node/Deno/Bun, browser demos |
+| R | Biostatistics and research |
+
+JSON, JSON Schema, CSV, and SQLite are the language-neutral exports for Julia,
+SAS, SPSS, Stata, Excel, and ad-hoc analysis. See
+[docs/LANGUAGE-SUPPORT.md](docs/LANGUAGE-SUPPORT.md) for the feature matrix,
+package names, and build order. C, Julia, Go, Rust, Java, WebAssembly, and Kotlin
+Multiplatform are deferred until there is real demand.
 
 ## Non-goals
 

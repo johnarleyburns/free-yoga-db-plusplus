@@ -35,6 +35,9 @@ loads them from fydb++.
 | `AsanaCatalog` | `poses` |
 | `YogaRoutine` | `routines[routineId]` |
 | `YogaStep` | `routines[routineId].steps[]` |
+| flow step | `steps[].flowId` + `data/flows/` record |
+| step rounds | `steps[].rounds`; total time is `holdSec × rounds` |
+| pose variation | `poses[poseId].variantOf` + `variantNote` |
 | `RoutineProvenance` | `routines[routineId].provenance` |
 | `scienceCitationIDs` | `routines[routineId].evidence.scienceCitationIDs` |
 | `safetyCitationIDs` | `routines[routineId].evidence.safetyCitationIDs` |

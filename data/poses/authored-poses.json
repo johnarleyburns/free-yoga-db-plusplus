@@ -1,0 +1,4719 @@
+{
+  "metadata": {
+    "schemaVersion": "0.1.0",
+    "authoredAt": "2026-12-10",
+    "license": "CC-BY-4.0",
+    "databaseLicense": "CC-BY-SA-4.0",
+    "note": "Authored fydb++ pose records and variations. These are original descriptions, cues, classifications, and provisional annotations; they are not copied from Open Yoga Poses. The combined database is CC BY-SA 4.0 because it also contains OYP-derived content.",
+    "counts": {
+      "poses": 49,
+      "missingPoseRecords": 39,
+      "variations": 10
+    }
+  },
+  "poses": {
+    "half-shoelace-right": {
+      "poseId": "half-shoelace-right",
+      "source": {
+        "name": "Half Shoelace, Right Leg Forward",
+        "sanskrit": "",
+        "altNames": [
+          "Half Shoelace Right",
+          "Ardha Shoelace Right"
+        ],
+        "category": "floor",
+        "description": "Sit with the right leg extended forward and the left knee bent, the left foot resting near the right inner thigh. Hinge forward over the right leg with a long spine, letting the back round only as far as comfortable. Rest the hands on the right leg, a bolster, or the floor. Breathe slowly and let the right hamstring soften.",
+        "goodFor": "A long, quiet Yin hold for the right hamstring, glute, and lower back.",
+        "breathCue": "Slow nasal breath; exhale to soften the right hamstring.",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ],
+        "modifications": [
+          "Sit on a folded blanket.",
+          "Place a bolster under the chest.",
+          "Bend the right knee slightly."
+        ],
+        "deepen": [
+          "Walk the hands a little forward.",
+          "Let the belly rest toward the thigh."
+        ],
+        "avoidIf": [
+          "Acute hamstring tear",
+          "Sciatica that worsens with forward folding",
+          "Late pregnancy"
+        ],
+        "commonMistakes": [
+          "Rounding the lower back before the hips hinge.",
+          "Pulling with the arms.",
+          "Lifting the right heel."
+        ],
+        "alignmentCues": [
+          "Right leg long, left foot near the inner right thigh.",
+          "Hinge from the hips, not the neck.",
+          "Keep the right foot flexed.",
+          "Let the back soften with each exhale."
+        ],
+        "defaultHoldSec": 300,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_opening",
+          "spinal_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "glutes",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "adductors",
+          "calves"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "hip_flexors"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution",
+          "pregnancy_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "half-shoelace-left": {
+      "poseId": "half-shoelace-left",
+      "source": {
+        "name": "Half Shoelace, Left Leg Forward",
+        "sanskrit": "",
+        "altNames": [
+          "Half Shoelace Left",
+          "Ardha Shoelace Left"
+        ],
+        "category": "floor",
+        "description": "Sit with the left leg extended forward and the right knee bent, the right foot resting near the left inner thigh. Hinge forward over the left leg with a long spine, letting the back round only as far as comfortable. Rest the hands on the left leg, a bolster, or the floor. Breathe slowly and let the left hamstring soften.",
+        "goodFor": "A long, quiet Yin hold for the left hamstring, glute, and lower back.",
+        "breathCue": "Slow nasal breath; exhale to soften the left hamstring.",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ],
+        "modifications": [
+          "Sit on a folded blanket.",
+          "Place a bolster under the chest.",
+          "Bend the left knee slightly."
+        ],
+        "deepen": [
+          "Walk the hands a little forward.",
+          "Let the belly rest toward the thigh."
+        ],
+        "avoidIf": [
+          "Acute hamstring tear",
+          "Sciatica that worsens with forward folding",
+          "Late pregnancy"
+        ],
+        "commonMistakes": [
+          "Rounding the lower back before the hips hinge.",
+          "Pulling with the arms.",
+          "Lifting the left heel."
+        ],
+        "alignmentCues": [
+          "Left leg long, right foot near the inner left thigh.",
+          "Hinge from the hips, not the neck.",
+          "Keep the left foot flexed.",
+          "Let the back soften with each exhale."
+        ],
+        "defaultHoldSec": 300,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_opening",
+          "spinal_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "glutes",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "adductors",
+          "calves"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "hip_flexors"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution",
+          "pregnancy_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "yin-dragonfly": {
+      "poseId": "yin-dragonfly",
+      "source": {
+        "name": "Dragonfly Pose (Yin)",
+        "sanskrit": "Upavistha Konasana (Yin variation)",
+        "altNames": [
+          "Yin Dragonfly",
+          "Wide Seated Fold (Yin)"
+        ],
+        "category": "floor",
+        "description": "Sit with the legs wide and the feet flexed. Let the knees soften slightly and hinge forward from the hips, allowing the spine to round. Rest the hands, forearms, or a bolster in front. Keep the sit bones grounded and breathe into the back of the body.",
+        "goodFor": "A Yin-style wide fold for the inner thighs, hamstrings, and lower back.",
+        "breathCue": "Slow, soft breath into the back ribs.",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ],
+        "modifications": [
+          "Sit on a folded blanket.",
+          "Place a bolster under the chest.",
+          "Keep the knees generously bent."
+        ],
+        "deepen": [
+          "Walk the hands a little farther forward.",
+          "Let the belly and chest settle toward the floor."
+        ],
+        "avoidIf": [
+          "Groin or inner-thigh injury",
+          "Acute hamstring tear",
+          "Late pregnancy"
+        ],
+        "commonMistakes": [
+          "Forcing the legs wider than the hips allow.",
+          "Pulling with the arms.",
+          "Lifting the sit bones."
+        ],
+        "alignmentCues": [
+          "Sit bones grounded.",
+          "Legs wide with the feet flexed.",
+          "Hinge forward and let the spine round.",
+          "Breathe into the back of the body."
+        ],
+        "defaultHoldSec": 300,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_opening",
+          "spinal_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "adductors",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "hip_flexors"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution",
+          "pregnancy_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "utthita-hasta-padangusthasana-c": {
+      "poseId": "utthita-hasta-padangusthasana-c",
+      "source": {
+        "name": "Utthita Hasta Padangusthasana C",
+        "sanskrit": "Utthita Hasta Padangusthasana C",
+        "altNames": [
+          "Extended Hand to Big Toe C",
+          "Standing Hand to Big Toe C"
+        ],
+        "category": "standing",
+        "description": "Stand tall on the left leg. Lift the right leg forward and up, keeping it straight, and bring both hands to the hips. Keep the pelvis level and the standing leg strong. Hold, then lower the leg with control and repeat on the other side.",
+        "goodFor": "Builds standing balance, hip flexion strength, and core control.",
+        "breathCue": "Steady breath; do not hold the breath while balancing.",
+        "props": [
+          "wall"
+        ],
+        "modifications": [
+          "Use a wall for balance.",
+          "Bend the lifted knee.",
+          "Keep the leg lower than hip height."
+        ],
+        "deepen": [
+          "Lift the leg a little higher without tilting the pelvis.",
+          "Straighten the standing leg and lift the crown of the head."
+        ],
+        "avoidIf": [
+          "Balance issues or dizziness",
+          "Acute hamstring or hip injury",
+          "Recent lower-limb surgery"
+        ],
+        "commonMistakes": [
+          "Leaning the torso back to lift the leg.",
+          "Letting the lifted hip rise.",
+          "Gripping the toes or lifting the standing heel."
+        ],
+        "alignmentCues": [
+          "Stand tall with the standing foot rooted.",
+          "Lift the right leg forward without leaning back.",
+          "Keep both hips level.",
+          "Bring the hands to the hips and steady the gaze."
+        ],
+        "defaultHoldSec": 25,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "balance",
+          "hip_flexion",
+          "knee_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors",
+          "quadriceps"
+        ],
+        "indirectMuscles": [
+          "hamstrings",
+          "glutes",
+          "calves"
+        ],
+        "stabilizers": [
+          "lower_back",
+          "shoulders",
+          "tibialis"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "paschimottanasana-d": {
+      "poseId": "paschimottanasana-d",
+      "source": {
+        "name": "Paschimottanasana D",
+        "sanskrit": "Paschimottanasana D",
+        "altNames": [
+          "Seated Forward Bend D",
+          "Intense West Stretch D"
+        ],
+        "category": "floor",
+        "description": "Sit with both legs straight and the feet flexed. Fold forward and reach beyond the feet, taking the right wrist with the left hand or using a strap. Keep the spine long as you fold, then soften the neck and breathe.",
+        "goodFor": "A deep seated forward fold with a wrist clasp beyond the feet.",
+        "breathCue": "Inhale to lengthen; exhale to fold a little deeper.",
+        "props": [
+          "mat",
+          "strap",
+          "blanket"
+        ],
+        "modifications": [
+          "Loop a strap around the feet.",
+          "Bend the knees slightly.",
+          "Sit on a folded blanket."
+        ],
+        "deepen": [
+          "Draw the belly toward the thighs.",
+          "Bend the elbows gently out to the sides."
+        ],
+        "avoidIf": [
+          "Acute hamstring tear",
+          "Osteoporosis",
+          "Late pregnancy"
+        ],
+        "commonMistakes": [
+          "Rounding the upper back before the hips hinge.",
+          "Pulling the neck down.",
+          "Letting the feet go slack."
+        ],
+        "alignmentCues": [
+          "Sit bones grounded.",
+          "Fold from the hips with a long spine.",
+          "Clasp the wrist beyond the feet.",
+          "Keep the feet flexed and the neck soft."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "forward_fold",
+          "spinal_flexion",
+          "hip_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "lower_back",
+          "calves"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "lats"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "hip_flexors"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution",
+          "pregnancy_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "supta-kurmasana": {
+      "poseId": "supta-kurmasana",
+      "source": {
+        "name": "Supta Kurmasana",
+        "sanskrit": "Supta Kurmasana",
+        "altNames": [
+          "Sleeping Tortoise Pose"
+        ],
+        "category": "floor",
+        "description": "From Kurmasana, bring the feet together and cross the ankles behind the head. Reach the arms around the legs and bind the hands behind the back. Rest the forehead or chin near the floor and breathe. Exit slowly and carefully.",
+        "goodFor": "The deepest forward fold of the Primary Series; advanced hip and shoulder mobility.",
+        "breathCue": "Slow, steady breath; never force the fold.",
+        "props": [
+          "mat",
+          "strap",
+          "block",
+          "blanket"
+        ],
+        "modifications": [
+          "Practice the primary form with the ankles crossed on a block.",
+          "Use a strap for the hand bind.",
+          "Keep the head supported on a blanket."
+        ],
+        "deepen": [
+          "Draw the belly in and lengthen the spine before folding.",
+          "Walk the hands closer together behind the back."
+        ],
+        "avoidIf": [
+          "Neck or shoulder injury",
+          "Hip or hamstring tear",
+          "Pregnancy",
+          "Recent surgery"
+        ],
+        "commonMistakes": [
+          "Pulling the head or neck with the feet.",
+          "Forcing the ankles behind the head.",
+          "Collapsing into the fold without support."
+        ],
+        "alignmentCues": [
+          "Move slowly and keep the neck long.",
+          "Cross the ankles behind the head only if the hips allow.",
+          "Bind the hands behind the back or use a strap.",
+          "Keep the feet active and the breath steady."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "supine",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_opening",
+          "shoulder_extension",
+          "spinal_flexion"
+        ],
+        "plane": "multi",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "block",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "adductors",
+          "lower_back",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "chest",
+          "lats"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck",
+          "traps"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "pregnancy_caution",
+          "recent_surgery_caution",
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "upavistha-konasana-b": {
+      "poseId": "upavistha-konasana-b",
+      "source": {
+        "name": "Upavistha Konasana B",
+        "sanskrit": "Upavistha Konasana B",
+        "altNames": [
+          "Wide-Angle Seated Balance B"
+        ],
+        "category": "floor",
+        "description": "From Upavistha Konasana A, lift the chest and rock onto the sitting bones. Raise both legs wide and hold the big toes. Keep the chest lifted and the legs active, balancing on the sit bones.",
+        "goodFor": "A wide-legged seated balance for the hip flexors, adductors, and core.",
+        "breathCue": "Steady breath; keep the chest lifted.",
+        "props": [
+          "mat",
+          "strap",
+          "block"
+        ],
+        "modifications": [
+          "Keep the legs lower.",
+          "Bend the knees.",
+          "Hold the shins or use a strap."
+        ],
+        "deepen": [
+          "Lift the chest a little higher.",
+          "Straighten the legs without rounding the back."
+        ],
+        "avoidIf": [
+          "Acute hamstring or groin injury",
+          "Balance issues",
+          "Recent abdominal surgery"
+        ],
+        "commonMistakes": [
+          "Rounding the lower back.",
+          "Letting the legs drop while the chest collapses.",
+          "Pulling the toes with straight arms and tense shoulders."
+        ],
+        "alignmentCues": [
+          "Balance just behind the sit bones.",
+          "Hold the big toes.",
+          "Lift the chest and lengthen the spine.",
+          "Keep the legs straight and active."
+        ],
+        "defaultHoldSec": 25,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "balance",
+          "hip_abduction",
+          "hip_flexion"
+        ],
+        "plane": "frontal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "block"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors",
+          "adductors"
+        ],
+        "indirectMuscles": [
+          "hamstrings",
+          "glutes",
+          "quadriceps"
+        ],
+        "stabilizers": [
+          "lower_back",
+          "shoulders"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "supta-konasana": {
+      "poseId": "supta-konasana",
+      "source": {
+        "name": "Supta Konasana",
+        "sanskrit": "Supta Konasana",
+        "altNames": [
+          "Sleeping Angle Pose",
+          "Reclining Wide-Angle Pose"
+        ],
+        "category": "floor",
+        "description": "Lie on the back and roll the legs overhead into a shoulderstand-like shape. Open the legs wide and hold the feet, balancing on the shoulder blades rather than the neck. Keep the chest open and breathe.",
+        "goodFor": "A wide-legged shoulderstand variation that prepares the finishing inversions.",
+        "breathCue": "Soft, steady breath; exit if the neck feels compressed.",
+        "props": [
+          "mat",
+          "blanket",
+          "wall"
+        ],
+        "modifications": [
+          "Practice legs-up-the-wall instead.",
+          "Keep the feet on a chair.",
+          "Use a blanket under the shoulders."
+        ],
+        "deepen": [
+          "Bring the feet a little closer to the head.",
+          "Lift the chest and lengthen the spine."
+        ],
+        "avoidIf": [
+          "Neck injury",
+          "Glaucoma or uncontrolled blood pressure",
+          "Pregnancy",
+          "Osteoporosis"
+        ],
+        "commonMistakes": [
+          "Rolling into the pose with momentum.",
+          "Weight resting on the skull.",
+          "Turning the head while inverted."
+        ],
+        "alignmentCues": [
+          "Weight on the shoulder blades, not the neck.",
+          "Hold the feet and keep the legs wide.",
+          "Lift the chest and keep the neck still.",
+          "Do not turn the head while inverted."
+        ],
+        "defaultHoldSec": 25,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "inverted",
+        "movementPatterns": [
+          "inversion",
+          "hip_abduction",
+          "forward_fold"
+        ],
+        "plane": "frontal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "adductors",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "abdominals"
+        ],
+        "stabilizers": [
+          "neck",
+          "shoulders",
+          "traps"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "inversion",
+          "neck_extension",
+          "pregnancy_caution",
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "ubhaya-padangusthasana": {
+      "poseId": "ubhaya-padangusthasana",
+      "source": {
+        "name": "Ubhaya Padangusthasana",
+        "sanskrit": "Ubhaya Padangusthasana",
+        "altNames": [
+          "Both Big Toes Pose"
+        ],
+        "category": "floor",
+        "description": "Sit and roll onto the sitting bones. Lift both straight legs and hold the big toes. Keep the chest lifted and the spine long, balancing behind the sit bones.",
+        "goodFor": "A compact seated balance that builds core and hip-flexor strength.",
+        "breathCue": "Steady breath; keep the face and jaw soft.",
+        "props": [
+          "mat",
+          "strap"
+        ],
+        "modifications": [
+          "Bend the knees.",
+          "Use a strap around the feet.",
+          "Keep the legs lower."
+        ],
+        "deepen": [
+          "Lift the chest a little higher.",
+          "Straighten the legs without collapsing the low back."
+        ],
+        "avoidIf": [
+          "Acute hamstring or low-back injury",
+          "Balance issues",
+          "Recent abdominal surgery"
+        ],
+        "commonMistakes": [
+          "Rounding the back to reach the toes.",
+          "Letting the legs drop.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hold both big toes.",
+          "Lift the chest and lengthen the spine.",
+          "Keep the legs straight.",
+          "Balance on the sit bones."
+        ],
+        "defaultHoldSec": 25,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "balance",
+          "hip_flexion",
+          "forward_fold"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors",
+          "hamstrings"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "quadriceps",
+          "lower_back"
+        ],
+        "stabilizers": [
+          "shoulders",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "urdhva-mukha-paschimottanasana": {
+      "poseId": "urdhva-mukha-paschimottanasana",
+      "source": {
+        "name": "Urdhva Mukha Paschimottanasana",
+        "sanskrit": "Urdhva Mukha Paschimottanasana",
+        "altNames": [
+          "Upward-Facing Intense West Stretch"
+        ],
+        "category": "floor",
+        "description": "Balance on the sitting bones with both legs lifted. Hold the feet and fold the torso toward the legs, keeping the gaze forward. This is a compact, strength-based balance; move slowly.",
+        "goodFor": "An upward-facing seated balance and deep fold for advanced practitioners.",
+        "breathCue": "Steady breath; do not strain the neck.",
+        "props": [
+          "mat",
+          "strap"
+        ],
+        "modifications": [
+          "Bend the knees.",
+          "Use a strap around the feet.",
+          "Keep the legs lower."
+        ],
+        "deepen": [
+          "Draw the belly in and lift the chest.",
+          "Fold a little closer without rounding the upper back."
+        ],
+        "avoidIf": [
+          "Acute hamstring or low-back injury",
+          "Balance issues",
+          "Recent abdominal surgery"
+        ],
+        "commonMistakes": [
+          "Bending the knees to force the fold.",
+          "Releasing the toes.",
+          "Collapsing the chest."
+        ],
+        "alignmentCues": [
+          "Hold the feet.",
+          "Fold the torso toward the legs.",
+          "Keep the gaze forward.",
+          "Use the breath to stay steady."
+        ],
+        "defaultHoldSec": 25,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "balance",
+          "forward_fold",
+          "hip_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hamstrings",
+          "hip_flexors"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "lower_back",
+          "lats"
+        ],
+        "stabilizers": [
+          "shoulders",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "setu-bandhasana": {
+      "poseId": "setu-bandhasana",
+      "source": {
+        "name": "Setu Bandhasana",
+        "sanskrit": "Setu Bandhasana",
+        "altNames": [
+          "Bridge on the Head",
+          "Sirsa Setu Bandhasana"
+        ],
+        "category": "floor",
+        "description": "Lie on the back with the knees bent and the feet and heels together. Press into the feet and lift the hips, then roll onto the top of the head or forehead with the arms crossed. Keep the weight spread across the forearms and head, and breathe steadily. This is an advanced neck-loading backbend.",
+        "goodFor": "The final backbend of the Primary Series; advanced neck and spinal extension.",
+        "breathCue": "Slow, steady breath; exit if the neck feels compressed.",
+        "props": [
+          "mat",
+          "blanket"
+        ],
+        "modifications": [
+          "Stay in a supported bridge with the head on the floor.",
+          "Use a blanket under the shoulders.",
+          "Keep the hips low and skip the head support."
+        ],
+        "deepen": [
+          "Straighten the legs as the hips lift.",
+          "Roll toward the forehead only if the neck is strong and pain-free."
+        ],
+        "avoidIf": [
+          "Neck injury or pain",
+          "Osteoporosis",
+          "Recent spinal surgery",
+          "Dizziness"
+        ],
+        "commonMistakes": [
+          "Rolling onto the head before the hips lift.",
+          "Turning the head under load.",
+          "Letting the knees splay."
+        ],
+        "alignmentCues": [
+          "Feet and heels together.",
+          "Lift the hips first.",
+          "Cross the arms and support the neck.",
+          "Do not turn the head."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "supine",
+        "movementPatterns": [
+          "backbend",
+          "spinal_extension",
+          "hip_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "glutes",
+          "hamstrings"
+        ],
+        "indirectMuscles": [
+          "quadriceps",
+          "chest",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck",
+          "traps"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "neck_extension",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "urdhva-padmasana": {
+      "poseId": "urdhva-padmasana",
+      "source": {
+        "name": "Urdhva Padmasana",
+        "sanskrit": "Urdhva Padmasana",
+        "altNames": [
+          "Upward Lotus Pose"
+        ],
+        "category": "inversion",
+        "description": "From shoulderstand, bind the legs into lotus and bring the hands to the knees. Balance on the shoulders, keep the neck still, and breathe. Exit by releasing the lotus and lowering with control.",
+        "goodFor": "A shoulderstand with lotus legs; advanced balance and hip mobility.",
+        "breathCue": "Soft, steady breath; never turn the head.",
+        "props": [
+          "mat",
+          "blanket",
+          "wall"
+        ],
+        "modifications": [
+          "Use half lotus.",
+          "Practice legs-up-the-wall.",
+          "Use a supported shoulderstand with a chair."
+        ],
+        "deepen": [
+          "Lift the chest and lengthen the spine.",
+          "Press the knees into the hands to stabilize."
+        ],
+        "avoidIf": [
+          "Neck injury",
+          "Pregnancy",
+          "Glaucoma",
+          "Osteoporosis"
+        ],
+        "commonMistakes": [
+          "Weight on the skull instead of the shoulders.",
+          "Forcing the lotus bind.",
+          "Turning the head while inverted."
+        ],
+        "alignmentCues": [
+          "Establish shoulderstand first.",
+          "Bind lotus without using the hands if possible.",
+          "Press the knees into the hands.",
+          "Keep the neck still."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "inverted",
+        "movementPatterns": [
+          "inversion",
+          "hip_opening",
+          "balance"
+        ],
+        "plane": "multi",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "quadriceps",
+          "adductors",
+          "lower_back"
+        ],
+        "stabilizers": [
+          "neck",
+          "traps",
+          "glutes"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "inversion",
+          "neck_extension",
+          "pregnancy_caution",
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "pindasana": {
+      "poseId": "pindasana",
+      "source": {
+        "name": "Pindasana",
+        "sanskrit": "Pindasana",
+        "altNames": [
+          "Embryo Pose in Shoulderstand"
+        ],
+        "category": "inversion",
+        "description": "From Urdhva Padmasana, fold the lotus toward the chest and bind the hands around the legs. Stay compact and balanced on the shoulders, keeping the neck still. Breathe slowly and release with control.",
+        "goodFor": "A compact inverted lotus; advanced shoulderstand and forward-fold control.",
+        "breathCue": "Slow, steady breath; exit if the neck feels compressed.",
+        "props": [
+          "mat",
+          "blanket"
+        ],
+        "modifications": [
+          "Use half lotus.",
+          "Practice legs-up-the-wall.",
+          "Skip the bind and hug the knees."
+        ],
+        "deepen": [
+          "Draw the knees closer to the chest.",
+          "Keep the spine long and the neck still."
+        ],
+        "avoidIf": [
+          "Neck injury",
+          "Pregnancy",
+          "Glaucoma",
+          "Osteoporosis"
+        ],
+        "commonMistakes": [
+          "Compressing the neck.",
+          "Letting the lotus slip.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hug the lotus to the chest.",
+          "Bind the hands around the legs.",
+          "Keep the weight on the shoulders.",
+          "Do not turn the head."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "inverted",
+        "movementPatterns": [
+          "inversion",
+          "forward_fold",
+          "hip_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "quadriceps",
+          "adductors",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "neck",
+          "traps"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "inversion",
+          "neck_extension",
+          "pregnancy_caution",
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "uttana-padasana": {
+      "poseId": "uttana-padasana",
+      "source": {
+        "name": "Uttana Padasana",
+        "sanskrit": "Uttana Padasana",
+        "altNames": [
+          "Raised Legs Pose",
+          "Extended Feet Pose"
+        ],
+        "category": "floor",
+        "description": "Lie on the back and lift the chest and head, extending the arms and legs straight. Keep the sacrum grounded and the neck long. Breathe steadily, then lower with control.",
+        "goodFor": "A supine chest lift with straight arms and legs; a finishing counterpose.",
+        "breathCue": "Steady breath; keep the jaw and neck soft.",
+        "props": [
+          "mat",
+          "blanket"
+        ],
+        "modifications": [
+          "Bend the knees.",
+          "Keep the head on the floor.",
+          "Support the chest with a bolster."
+        ],
+        "deepen": [
+          "Lift the chest a little higher.",
+          "Reach strongly through the arms and legs."
+        ],
+        "avoidIf": [
+          "Neck injury",
+          "Acute low-back pain",
+          "Recent abdominal surgery"
+        ],
+        "commonMistakes": [
+          "Cranking the neck.",
+          "Letting the low back arch off the floor.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Lift the chest and legs.",
+          "Keep the arms and legs straight.",
+          "Keep the neck long.",
+          "Lower with control."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "supine",
+        "movementPatterns": [
+          "backbend",
+          "hip_flexion",
+          "spinal_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors",
+          "quadriceps"
+        ],
+        "indirectMuscles": [
+          "lower_back",
+          "chest",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "glutes",
+          "hamstrings"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "neck_extension",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "baddha-padmasana": {
+      "poseId": "baddha-padmasana",
+      "source": {
+        "name": "Baddha Padmasana",
+        "sanskrit": "Baddha Padmasana",
+        "altNames": [
+          "Bound Lotus Pose"
+        ],
+        "category": "floor",
+        "description": "Sit in lotus. Bring the arms behind the back and hold the opposite big toes. Lift the chest and keep the spine tall. If the bind is unavailable, use a strap or hold the elbows.",
+        "goodFor": "Bound lotus; advanced hip and shoulder mobility with an upright spine.",
+        "breathCue": "Slow breath; do not strain the shoulders.",
+        "props": [
+          "mat",
+          "strap",
+          "blanket"
+        ],
+        "modifications": [
+          "Use a strap to bridge the hands.",
+          "Use half lotus.",
+          "Hold the opposite elbows."
+        ],
+        "deepen": [
+          "Lift the chest a little higher.",
+          "Draw the shoulder blades down the back."
+        ],
+        "avoidIf": [
+          "Knee or hip injury",
+          "Shoulder injury",
+          "Recent surgery"
+        ],
+        "commonMistakes": [
+          "Forcing the lotus.",
+          "Rounding the back.",
+          "Pulling the shoulders forward."
+        ],
+        "alignmentCues": [
+          "Sit in a comfortable lotus or half lotus.",
+          "Reach behind and hold the toes.",
+          "Lift the chest.",
+          "Keep the neck long."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "hip_opening",
+          "shoulder_extension",
+          "spinal_extension"
+        ],
+        "plane": "multi",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "shoulders",
+          "chest",
+          "adductors",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "lats",
+          "traps",
+          "glutes"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "yoga-mudra": {
+      "poseId": "yoga-mudra",
+      "source": {
+        "name": "Yoga Mudra",
+        "sanskrit": "Yoga Mudra",
+        "altNames": [
+          "Seal of Yoga",
+          "Yoga Mudrasana"
+        ],
+        "category": "floor",
+        "description": "From Baddha Padmasana, fold forward over the legs while keeping the hands bound behind the back. Let the forehead come toward the floor and breathe. Rise slowly.",
+        "goodFor": "A bound-lotus forward fold; advanced hip, shoulder, and spinal flexion.",
+        "breathCue": "Exhale to fold; inhale to rise.",
+        "props": [
+          "mat",
+          "strap",
+          "blanket"
+        ],
+        "modifications": [
+          "Use half lotus.",
+          "Use a strap for the bind.",
+          "Stay upright and only hinge slightly."
+        ],
+        "deepen": [
+          "Fold a little deeper while keeping the bind.",
+          "Soften the neck and jaw."
+        ],
+        "avoidIf": [
+          "Knee or hip injury",
+          "Shoulder injury",
+          "Osteoporosis"
+        ],
+        "commonMistakes": [
+          "Releasing the bind to force the fold.",
+          "Collapsing the chest.",
+          "Cranking the neck."
+        ],
+        "alignmentCues": [
+          "Keep the bind.",
+          "Fold from the hips.",
+          "Let the forehead soften down.",
+          "Rise slowly."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_opening",
+          "shoulder_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "hamstrings",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "adductors",
+          "lats"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking",
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "utpluthi": {
+      "poseId": "utpluthi",
+      "source": {
+        "name": "Utpluthi",
+        "sanskrit": "Utpluthih",
+        "altNames": [
+          "Lifted Lotus",
+          "Tolasana"
+        ],
+        "category": "arm-balance",
+        "description": "From lotus, place the hands on the floor beside the thighs. Press down and lift the whole lotus off the floor, rounding the back and gazing forward. Hold, then lower with control.",
+        "goodFor": "A lifted-lotus arm balance; advanced wrist, shoulder, and core strength.",
+        "breathCue": "Steady breath; keep the face smooth.",
+        "props": [
+          "mat",
+          "block"
+        ],
+        "modifications": [
+          "Use blocks under the hands.",
+          "Lift only the hips.",
+          "Cross the legs simply."
+        ],
+        "deepen": [
+          "Lift a little higher.",
+          "Round the back and draw the knees toward the chest."
+        ],
+        "avoidIf": [
+          "Wrist or shoulder injury",
+          "Knee or hip injury",
+          "Recent surgery"
+        ],
+        "commonMistakes": [
+          "Bending the elbows.",
+          "Sinking the shoulders.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hands beside the thighs.",
+          "Press the floor away.",
+          "Lift the lotus.",
+          "Round the back and look forward."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "arm_balance",
+        "movementPatterns": [
+          "arm_balance",
+          "hip_opening",
+          "core"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "vigorous",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "block"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "shoulders",
+          "triceps"
+        ],
+        "indirectMuscles": [
+          "hip_flexors",
+          "quadriceps",
+          "chest"
+        ],
+        "stabilizers": [
+          "forearms",
+          "lower_back",
+          "traps"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "wrist_load",
+          "balance_risk",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "standing-head-to-knee": {
+      "poseId": "standing-head-to-knee",
+      "source": {
+        "name": "Standing Head to Knee",
+        "sanskrit": "Dandayamana Janushirasana",
+        "altNames": [
+          "Standing Head to Knee Pose"
+        ],
+        "category": "standing",
+        "description": "Stand on the left leg. Lift the right knee and clasp the hands under the right foot. Slowly kick the right leg straight and fold the forehead toward the knee. Keep the standing leg strong and the spine long. Repeat on the other side.",
+        "goodFor": "A standing balance and hamstring stretch from the Hot 26 standing series.",
+        "breathCue": "Steady breath; keep the standing leg strong.",
+        "props": [
+          "mat",
+          "strap",
+          "wall"
+        ],
+        "modifications": [
+          "Use a strap around the foot.",
+          "Keep the lifted knee bent.",
+          "Hold a wall for balance."
+        ],
+        "deepen": [
+          "Straighten the lifted leg a little more.",
+          "Fold the forehead closer to the knee."
+        ],
+        "avoidIf": [
+          "Acute hamstring tear",
+          "Balance issues",
+          "Knee injury"
+        ],
+        "commonMistakes": [
+          "Rounding the back to reach the knee.",
+          "Locking the standing knee.",
+          "Letting the lifted hip rise."
+        ],
+        "alignmentCues": [
+          "Stand tall on the standing leg.",
+          "Clasp the hands under the foot.",
+          "Kick the lifted leg straight.",
+          "Bring the forehead toward the knee."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "balance",
+          "forward_fold",
+          "hip_flexion",
+          "knee_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "quadriceps",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "lower_back"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "shoulders"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "standing-bow": {
+      "poseId": "standing-bow",
+      "source": {
+        "name": "Standing Bow",
+        "sanskrit": "Dandayamana Dhanurasana",
+        "altNames": [
+          "Standing Bow Pose"
+        ],
+        "category": "standing",
+        "description": "Stand on the left leg. Bend the right knee and hold the right ankle behind you. Reach the left arm forward and kick the right foot back as you bow forward. Keep the chest open and the standing leg strong. Repeat on the other side.",
+        "goodFor": "A standing backbend and balance from the Hot 26 standing series.",
+        "breathCue": "Steady breath; keep the chest open.",
+        "props": [
+          "mat",
+          "strap",
+          "wall"
+        ],
+        "modifications": [
+          "Use a strap around the ankle.",
+          "Keep the kick small.",
+          "Hold a wall for balance."
+        ],
+        "deepen": [
+          "Kick the foot a little higher.",
+          "Reach the free arm farther forward."
+        ],
+        "avoidIf": [
+          "Low-back injury",
+          "Knee injury",
+          "Balance issues"
+        ],
+        "commonMistakes": [
+          "Twisting the hips open.",
+          "Collapsing the chest.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hold the ankle behind you.",
+          "Kick the foot back into the hand.",
+          "Reach the free arm forward.",
+          "Keep the standing leg strong."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "balance",
+          "backbend",
+          "hip_extension",
+          "shoulder_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "glutes",
+          "lower_back",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "quadriceps",
+          "chest",
+          "abdominals"
+        ],
+        "stabilizers": [
+          "calves",
+          "hip_flexors"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "balancing-stick": {
+      "poseId": "balancing-stick",
+      "source": {
+        "name": "Balancing Stick",
+        "sanskrit": "Tuladandasana",
+        "altNames": [
+          "Balancing Stick Pose"
+        ],
+        "category": "standing",
+        "description": "Stand tall, then hinge forward as the right leg lifts behind you. Reach both arms forward and make one long line from the right heel through the crown of the head. Keep the standing leg strong. Repeat on the other side.",
+        "goodFor": "A standing balance that strengthens the posterior chain and core.",
+        "breathCue": "Steady breath; do not lock the standing knee.",
+        "props": [
+          "mat",
+          "wall"
+        ],
+        "modifications": [
+          "Keep the hands on a wall.",
+          "Lift the leg lower.",
+          "Bend the standing knee slightly."
+        ],
+        "deepen": [
+          "Lift the back leg a little higher.",
+          "Reach the arms farther forward."
+        ],
+        "avoidIf": [
+          "Balance issues",
+          "Low-back pain",
+          "Hamstring injury"
+        ],
+        "commonMistakes": [
+          "Lifting the torso too high.",
+          "Bending the standing knee.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "One long line from heel to crown.",
+          "Reach both arms forward.",
+          "Lift the back leg.",
+          "Keep the standing leg strong."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "balance",
+          "hip_extension",
+          "shoulder_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "glutes",
+          "hamstrings",
+          "lower_back",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "quadriceps",
+          "abdominals",
+          "calves"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "standing-separate-leg-stretching": {
+      "poseId": "standing-separate-leg-stretching",
+      "source": {
+        "name": "Standing Separate Leg Stretching",
+        "sanskrit": "Dandayamana Bibhaktapada Paschimottanasana",
+        "altNames": [
+          "Standing Wide-Legged Forward Bend"
+        ],
+        "category": "standing",
+        "description": "Step the feet wide. Fold forward and slide the hands under the feet, palms up, or hold the ankles. Keep the legs straight and the spine long. Breathe and hold.",
+        "goodFor": "A wide-legged standing forward fold from the Hot 26 standing series.",
+        "breathCue": "Exhale to fold; breathe steadily in the hold.",
+        "props": [
+          "mat",
+          "block"
+        ],
+        "modifications": [
+          "Bend the knees.",
+          "Place the hands on blocks.",
+          "Keep the fold shallow."
+        ],
+        "deepen": [
+          "Draw the belly toward the thighs.",
+          "Walk the hands a little farther under the feet."
+        ],
+        "avoidIf": [
+          "Hamstring tear",
+          "Low-back injury",
+          "Osteoporosis"
+        ],
+        "commonMistakes": [
+          "Rounding the upper back.",
+          "Locking the knees.",
+          "Letting the feet roll inward."
+        ],
+        "alignmentCues": [
+          "Feet wide and parallel.",
+          "Fold from the hips.",
+          "Slide the hands under the feet.",
+          "Keep the legs straight."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_abduction",
+          "spinal_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "block"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "adductors",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "lats"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "quadriceps"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk",
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "standing-separate-leg-head-to-knee": {
+      "poseId": "standing-separate-leg-head-to-knee",
+      "source": {
+        "name": "Standing Separate Leg Head to Knee",
+        "sanskrit": "Dandayamana Bibhaktapada Janushirasana",
+        "altNames": [
+          "Standing Wide-Legged Head to Knee"
+        ],
+        "category": "standing",
+        "description": "Step the feet wide. Turn the right foot slightly out and bend the right knee. Fold forward and bring the forehead toward the right knee, clasping the hands under the right foot. Keep the left leg straight. Repeat on the other side.",
+        "goodFor": "A wide-legged standing fold with a head-to-knee focus.",
+        "breathCue": "Exhale to fold; keep the breath steady.",
+        "props": [
+          "mat",
+          "strap",
+          "wall"
+        ],
+        "modifications": [
+          "Use a strap around the foot.",
+          "Keep the knee bent.",
+          "Hold a wall for balance."
+        ],
+        "deepen": [
+          "Fold a little closer to the knee.",
+          "Straighten the extended leg."
+        ],
+        "avoidIf": [
+          "Hamstring tear",
+          "Low-back injury",
+          "Balance issues"
+        ],
+        "commonMistakes": [
+          "Twisting the hips.",
+          "Rounding the upper back.",
+          "Letting the standing foot roll inward."
+        ],
+        "alignmentCues": [
+          "Wide stance.",
+          "Bend one knee.",
+          "Bring the forehead toward the knee.",
+          "Clasp the hands under the foot."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_flexion",
+          "spinal_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "unilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap",
+          "wall"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "lower_back",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "quadriceps"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "shoulders"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "sit-up": {
+      "poseId": "sit-up",
+      "source": {
+        "name": "Sit-Up",
+        "sanskrit": "",
+        "altNames": [
+          "Hot 26 Sit-Up",
+          "Transition Sit-Up"
+        ],
+        "category": "floor",
+        "description": "Lie on the back with the arms overhead. Exhale, press the arms forward, and sit up with a long spine. Fold forward over the legs, then inhale and roll up. This is a controlled transition, not a momentum swing.",
+        "goodFor": "A controlled sit-up transition used between the Hot 26 floor poses.",
+        "breathCue": "Exhale to rise; inhale at the top.",
+        "props": [
+          "mat",
+          "strap"
+        ],
+        "modifications": [
+          "Bend the knees.",
+          "Use a strap around the feet.",
+          "Keep the range small."
+        ],
+        "deepen": [
+          "Sit up without swinging the arms.",
+          "Fold a little deeper at the top."
+        ],
+        "avoidIf": [
+          "Acute low-back pain",
+          "Recent abdominal surgery",
+          "Neck strain"
+        ],
+        "commonMistakes": [
+          "Using momentum.",
+          "Cranking the neck.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Arms overhead.",
+          "Exhale to sit up.",
+          "Fold forward.",
+          "Inhale to rise."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "supine",
+        "movementPatterns": [
+          "forward_fold",
+          "hip_flexion",
+          "core"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "strap"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "hip_flexors"
+        ],
+        "indirectMuscles": [
+          "quadriceps",
+          "lower_back",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "neck",
+          "glutes"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "full-locust": {
+      "poseId": "full-locust",
+      "source": {
+        "name": "Full Locust",
+        "sanskrit": "Poorna Salabhasana",
+        "altNames": [
+          "Full Locust Pose",
+          "Poorna Shalabhasana"
+        ],
+        "category": "floor",
+        "description": "Lie face down with the arms out to the sides like wings. Lift the chest and both legs, keeping the neck long and the gaze forward. Reach the arms back and hold. Lower with control.",
+        "goodFor": "A prone backbend that strengthens the entire posterior chain.",
+        "breathCue": "Inhale to lift; exhale to lower.",
+        "props": [
+          "mat"
+        ],
+        "modifications": [
+          "Lift only the chest.",
+          "Lift one leg at a time.",
+          "Keep the hands under the shoulders."
+        ],
+        "deepen": [
+          "Lift a little higher.",
+          "Reach the arms farther back."
+        ],
+        "avoidIf": [
+          "Pregnancy",
+          "Recent abdominal surgery",
+          "Acute low-back pain"
+        ],
+        "commonMistakes": [
+          "Cranking the neck up.",
+          "Splaying the legs.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Arms out like wings.",
+          "Lift the chest and legs.",
+          "Keep the neck long.",
+          "Reach the arms back."
+        ],
+        "defaultHoldSec": 20,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "prone",
+        "movementPatterns": [
+          "backbend",
+          "spinal_extension",
+          "hip_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "glutes",
+          "hamstrings",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "middle_back",
+          "chest",
+          "quadriceps"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "pregnancy_caution",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "fixed-firm": {
+      "poseId": "fixed-firm",
+      "source": {
+        "name": "Fixed Firm",
+        "sanskrit": "Supta Vajrasana",
+        "altNames": [
+          "Fixed Firm Pose",
+          "Reclined Thunderbolt"
+        ],
+        "category": "floor",
+        "description": "Kneel with the knees together and the feet apart. Sit between the heels, then lean back onto the elbows and slowly lower the back toward the floor. Keep the knees together and the breath steady. Rise slowly.",
+        "goodFor": "A reclined hero backbend from the Hot 26 floor series.",
+        "breathCue": "Slow exhale as you recline; steady breath in the hold.",
+        "props": [
+          "mat",
+          "block",
+          "bolster"
+        ],
+        "modifications": [
+          "Sit on a block.",
+          "Lean back only partway.",
+          "Use a bolster under the back."
+        ],
+        "deepen": [
+          "Lower the back a little closer to the floor.",
+          "Bring the arms overhead if the shoulders allow."
+        ],
+        "avoidIf": [
+          "Knee or ankle injury",
+          "Low-back injury",
+          "Pregnancy"
+        ],
+        "commonMistakes": [
+          "Letting the knees splay.",
+          "Dropping back too quickly.",
+          "Compressing the neck."
+        ],
+        "alignmentCues": [
+          "Knees together.",
+          "Sit between the heels.",
+          "Lean back slowly.",
+          "Keep the knees down."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "kneeling",
+        "movementPatterns": [
+          "backbend",
+          "spinal_extension",
+          "hip_extension",
+          "knee_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "block",
+          "bolster"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "quadriceps",
+          "hip_flexors",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "hamstrings",
+          "chest"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "shoulders",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking",
+          "pregnancy_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "half-tortoise": {
+      "poseId": "half-tortoise",
+      "source": {
+        "name": "Half Tortoise",
+        "sanskrit": "Ardha Kurmasana",
+        "altNames": [
+          "Half Tortoise Pose"
+        ],
+        "category": "floor",
+        "description": "Kneel with the hips on the heels. Stretch the arms forward, palms together, and fold the torso over the thighs. Rest the forehead on the floor and breathe. Rise slowly.",
+        "goodFor": "A kneeling forward fold that stretches the back and shoulders.",
+        "breathCue": "Slow breath into the back ribs.",
+        "props": [
+          "mat",
+          "blanket",
+          "block"
+        ],
+        "modifications": [
+          "Place a blanket under the knees.",
+          "Keep the forehead on a block.",
+          "Keep the hips slightly lifted."
+        ],
+        "deepen": [
+          "Reach the arms a little farther forward.",
+          "Let the chest soften toward the thighs."
+        ],
+        "avoidIf": [
+          "Knee injury",
+          "Ankle injury",
+          "Recent abdominal surgery"
+        ],
+        "commonMistakes": [
+          "Lifting the hips off the heels.",
+          "Shrugging the shoulders.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hips on the heels.",
+          "Arms forward with palms together.",
+          "Forehead down.",
+          "Breathe into the back."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "kneeling",
+        "movementPatterns": [
+          "forward_fold",
+          "shoulder_flexion",
+          "spinal_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "block"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lats",
+          "shoulders",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "hamstrings",
+          "abdominals"
+        ],
+        "stabilizers": [
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "seated-lateral-extension": {
+      "poseId": "seated-lateral-extension",
+      "source": {
+        "name": "Seated Lateral Extension",
+        "sanskrit": "Parighasana (seated variation)",
+        "altNames": [
+          "Seated Side Bend",
+          "Lateral Extension with Breath"
+        ],
+        "category": "floor",
+        "description": "Sit tall and reach one arm overhead. Hinge to the opposite side, keeping both sit bones grounded. Breathe into the lengthened side, then return and repeat.",
+        "goodFor": "A gentle seated side bend for the ribs, lats, and shoulders.",
+        "breathCue": "Inhale to lengthen; exhale into the side bend.",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ],
+        "modifications": [
+          "Keep the hand on the thigh.",
+          "Sit against a wall.",
+          "Reduce the side bend."
+        ],
+        "deepen": [
+          "Reach through the top arm a little more.",
+          "Lengthen the top side of the waist."
+        ],
+        "avoidIf": [
+          "Acute low-back pain",
+          "Shoulder injury",
+          "Osteoporosis"
+        ],
+        "commonMistakes": [
+          "Lifting one sit bone.",
+          "Collapsing the chest.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Sit tall.",
+          "Reach one arm overhead.",
+          "Hinge to the side.",
+          "Keep both sit bones grounded."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "side_bend",
+          "lateral_flexion",
+          "shoulder_flexion"
+        ],
+        "plane": "frontal",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lats",
+          "abdominals",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "lower_back",
+          "traps",
+          "neck"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "glutes"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "spinal-waves": {
+      "poseId": "spinal-waves",
+      "source": {
+        "name": "Spinal Waves",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Spinal Wave",
+          "Spinal Flexion Wave"
+        ],
+        "category": "floor",
+        "description": "Sit tall with the hands on the thighs. Inhale and gently arch the spine, then exhale and round it forward. Move slowly, one vertebra at a time, and let the breath lead.",
+        "goodFor": "A slow seated spinal wave for mobility and breath awareness.",
+        "breathCue": "Inhale arch; exhale round.",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ],
+        "modifications": [
+          "Sit against a wall.",
+          "Keep the movement small.",
+          "Use a chair."
+        ],
+        "deepen": [
+          "Move a little more slowly.",
+          "Pause at the top and bottom of each wave."
+        ],
+        "avoidIf": [
+          "Acute back pain",
+          "Recent spinal surgery",
+          "Dizziness"
+        ],
+        "commonMistakes": [
+          "Rushing the movement.",
+          "Forcing the end range.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Inhale to arch.",
+          "Exhale to round.",
+          "Move slowly.",
+          "Let the breath lead."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "spinal_flexion",
+          "spinal_extension",
+          "breathwork"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "middle_back",
+          "neck",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "glutes"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "seated-spinal-flex": {
+      "poseId": "seated-spinal-flex",
+      "source": {
+        "name": "Seated Spinal Flex",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Cat-Cow",
+          "Seated Spine Flexes"
+        ],
+        "category": "floor",
+        "description": "Sit tall with the hands on the knees. Inhale and arch the spine, lifting the chest; exhale and round the spine, drawing the chin toward the chest. Repeat slowly with the breath.",
+        "goodFor": "A seated cat-cow-like spinal warm-up for the Spine & Breath Reset.",
+        "breathCue": "Inhale arch; exhale round.",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ],
+        "modifications": [
+          "Sit on a chair.",
+          "Keep the range small.",
+          "Support the low back."
+        ],
+        "deepen": [
+          "Move a little more slowly.",
+          "Pause at the top and bottom."
+        ],
+        "avoidIf": [
+          "Acute back pain",
+          "Recent spinal surgery",
+          "Dizziness"
+        ],
+        "commonMistakes": [
+          "Rushing the movement.",
+          "Forcing the end range.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hands on the knees.",
+          "Inhale to arch.",
+          "Exhale to round.",
+          "Move with the breath."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "spinal_flexion",
+          "spinal_extension",
+          "breathwork"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "middle_back",
+          "neck",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "glutes"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "osteoporosis_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "shoulder-shrugs": {
+      "poseId": "shoulder-shrugs",
+      "source": {
+        "name": "Shoulder Shrugs",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Shoulder Shrugs"
+        ],
+        "category": "floor",
+        "description": "Sit tall. Inhale and lift the shoulders toward the ears; exhale and let them drop. Move slowly and keep the jaw soft.",
+        "goodFor": "A simple seated release for the shoulders and neck.",
+        "breathCue": "Inhale lift; exhale drop.",
+        "props": [
+          "mat",
+          "chair"
+        ],
+        "modifications": [
+          "One shoulder at a time.",
+          "Keep the arms relaxed.",
+          "Sit against a wall."
+        ],
+        "deepen": [
+          "Pause at the top for one breath.",
+          "Let the shoulders drop farther on the exhale."
+        ],
+        "avoidIf": [
+          "Acute shoulder injury",
+          "Neck pain that worsens"
+        ],
+        "commonMistakes": [
+          "Rushing the movement.",
+          "Tensing the jaw.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Inhale lift.",
+          "Exhale drop.",
+          "Keep the jaw soft.",
+          "Move slowly."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "shoulder_elevation",
+          "shoulder_depression"
+        ],
+        "plane": "frontal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "traps",
+          "shoulders",
+          "neck"
+        ],
+        "indirectMuscles": [
+          "chest",
+          "middle_back"
+        ],
+        "stabilizers": [
+          "lower_back",
+          "abdominals"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "neck-rolls": {
+      "poseId": "neck-rolls",
+      "source": {
+        "name": "Neck Rolls",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Neck Rolls"
+        ],
+        "category": "floor",
+        "description": "Sit tall and drop the chin toward the chest. Roll the head slowly to one side, then the other, keeping the shoulders relaxed. Do not force the neck or roll through pain.",
+        "goodFor": "A slow seated neck release; keep the range small and pain-free.",
+        "breathCue": "Breathe slowly; do not hold the breath.",
+        "props": [
+          "mat",
+          "chair"
+        ],
+        "modifications": [
+          "Make half circles only.",
+          "Keep the eyes open.",
+          "Skip extension if the neck is sensitive."
+        ],
+        "deepen": [
+          "Pause at a comfortable end range.",
+          "Let the shoulders soften more on each exhale."
+        ],
+        "avoidIf": [
+          "Neck injury",
+          "Cervical disc disease",
+          "Dizziness"
+        ],
+        "commonMistakes": [
+          "Forcing the neck.",
+          "Shrugging the shoulders.",
+          "Rolling through pain."
+        ],
+        "alignmentCues": [
+          "Drop the chin.",
+          "Roll slowly.",
+          "Keep the shoulders relaxed.",
+          "Do not force the range."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "neck_flexion",
+          "neck_extension",
+          "neck_rotation"
+        ],
+        "plane": "multi",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "neck",
+          "traps",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "middle_back",
+          "chest"
+        ],
+        "stabilizers": [
+          "lower_back",
+          "abdominals"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "neck_extension"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "segmented-breath-4-8": {
+      "poseId": "segmented-breath-4-8",
+      "source": {
+        "name": "Segmented Breath 4:8",
+        "sanskrit": "Segmented Breath (4:8)",
+        "altNames": [
+          "4:8 Breath",
+          "Segmented Breath for Anxiety"
+        ],
+        "category": "breath",
+        "description": "Sit tall. Inhale through the nose for a count of four, then exhale for a count of eight. Keep the breath smooth and silent, with no retention. If you feel dizzy or tingling, return to normal breathing.",
+        "goodFor": "The 4:8 segmented breath used in the 20-minute GAD-trial home practice.",
+        "breathCue": "Inhale 4; exhale 8; no retention.",
+        "props": [
+          "chair",
+          "blanket"
+        ],
+        "modifications": [
+          "Use a 3:6 count.",
+          "Breathe normally if anxious.",
+          "Keep the eyes open."
+        ],
+        "deepen": [
+          "Keep the breath smooth rather than forcing a longer count.",
+          "Return to natural breath between rounds."
+        ],
+        "avoidIf": [
+          "Pregnancy",
+          "Uncontrolled hypertension",
+          "Epilepsy",
+          "Psychosis",
+          "Recent abdominal surgery",
+          "Dizziness or hyperventilation"
+        ],
+        "commonMistakes": [
+          "Breath retention.",
+          "Forcing a longer count.",
+          "Continuing through dizziness."
+        ],
+        "alignmentCues": [
+          "Inhale for four.",
+          "Exhale for eight.",
+          "No breath retention.",
+          "Stop if dizzy or tingling."
+        ],
+        "defaultHoldSec": 660,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "breathwork"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "chair",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "chest"
+        ],
+        "indirectMuscles": [
+          "shoulders",
+          "neck"
+        ],
+        "stabilizers": [
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "pregnancy_caution",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "chair-neck-stretch": {
+      "poseId": "chair-neck-stretch",
+      "source": {
+        "name": "Chair Neck Stretch",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Neck Stretch"
+        ],
+        "category": "chair",
+        "description": "Sit tall in a sturdy chair. Tilt the right ear toward the right shoulder, keeping the left shoulder down. Hold, then switch sides. Move slowly and stop for pain.",
+        "goodFor": "A seated neck stretch for chair yoga warm-ups.",
+        "breathCue": "Breathe slowly; do not hold the breath.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Use a smaller range.",
+          "Support the head with a hand.",
+          "Keep the eyes open."
+        ],
+        "deepen": [
+          "Pause for a breath at a comfortable end range.",
+          "Soften the shoulder farther on each exhale."
+        ],
+        "avoidIf": [
+          "Neck injury",
+          "Dizziness",
+          "Recent cervical surgery"
+        ],
+        "commonMistakes": [
+          "Pulling the head.",
+          "Lifting the opposite shoulder.",
+          "Forcing the range."
+        ],
+        "alignmentCues": [
+          "Sit tall.",
+          "Ear to shoulder.",
+          "Keep the opposite shoulder down.",
+          "Switch slowly."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "neck_lateral_flexion",
+          "neck_rotation"
+        ],
+        "plane": "frontal",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "neck",
+          "traps",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "middle_back",
+          "chest"
+        ],
+        "stabilizers": [
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "chair-shoulder-stretch": {
+      "poseId": "chair-shoulder-stretch",
+      "source": {
+        "name": "Chair Shoulder Stretch",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Shoulder Stretch"
+        ],
+        "category": "chair",
+        "description": "Sit tall. Bring one arm across the chest and hold it gently with the other hand. Keep the shoulder down and breathe. Switch sides.",
+        "goodFor": "A seated cross-body shoulder stretch for chair yoga.",
+        "breathCue": "Breathe slowly; do not pull the shoulder.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Use less pressure.",
+          "Stretch one arm at a time.",
+          "Keep the back supported."
+        ],
+        "deepen": [
+          "Draw the arm a little closer without pain.",
+          "Soften the shoulder on each exhale."
+        ],
+        "avoidIf": [
+          "Shoulder injury",
+          "Recent shoulder surgery"
+        ],
+        "commonMistakes": [
+          "Pulling too hard.",
+          "Shrugging the shoulder.",
+          "Twisting the neck."
+        ],
+        "alignmentCues": [
+          "Arm across the chest.",
+          "Keep the shoulder down.",
+          "Breathe.",
+          "Switch sides."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "shoulder_flexion",
+          "shoulder_extension"
+        ],
+        "plane": "transverse",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "shoulders",
+          "chest",
+          "traps"
+        ],
+        "indirectMuscles": [
+          "lats",
+          "biceps",
+          "triceps"
+        ],
+        "stabilizers": [
+          "neck",
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "chair-marching": {
+      "poseId": "chair-marching",
+      "source": {
+        "name": "Chair Marching",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Marching"
+        ],
+        "category": "chair",
+        "description": "Sit tall with the feet flat. Lift the right knee, then lower it; lift the left knee, then lower it. March slowly and keep the spine tall. Use the chair arms if needed.",
+        "goodFor": "A seated marching warm-up for hip mobility and circulation.",
+        "breathCue": "Breathe steadily; keep the jaw soft.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Hold the chair seat.",
+          "Lift the foot only slightly.",
+          "Move one leg at a time."
+        ],
+        "deepen": [
+          "Lift the knee a little higher.",
+          "Slow the movement and add a pause at the top."
+        ],
+        "avoidIf": [
+          "Recent hip or knee surgery",
+          "Pain with lifting"
+        ],
+        "commonMistakes": [
+          "Leaning back.",
+          "Rushing the movement.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Sit tall.",
+          "Lift one knee.",
+          "Lower with control.",
+          "Alternate slowly."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "hip_flexion",
+          "knee_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "alternating",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hip_flexors",
+          "quadriceps",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "lower_back"
+        ],
+        "stabilizers": [
+          "shoulders",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "chair-arm-reaches": {
+      "poseId": "chair-arm-reaches",
+      "source": {
+        "name": "Chair Arm Reaches",
+        "sanskrit": "",
+        "altNames": [
+          "Seated Arm Reaches"
+        ],
+        "category": "chair",
+        "description": "Sit tall. Reach the arms forward, then overhead, then out to the sides. Move slowly and keep the shoulders soft. Breathe with each reach.",
+        "goodFor": "A seated arm-mobility sequence for chair yoga warm-ups.",
+        "breathCue": "Inhale to reach; exhale to return.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "One arm at a time.",
+          "Keep the range small.",
+          "Rest between reaches."
+        ],
+        "deepen": [
+          "Reach a little farther on each exhale.",
+          "Add gentle wrist circles."
+        ],
+        "avoidIf": [
+          "Shoulder injury",
+          "Dizziness"
+        ],
+        "commonMistakes": [
+          "Shrugging the shoulders.",
+          "Rushing the movement.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Reach forward.",
+          "Reach up.",
+          "Reach out.",
+          "Keep the shoulders soft."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "shoulder_flexion",
+          "shoulder_abduction",
+          "shoulder_extension"
+        ],
+        "plane": "multi",
+        "symmetry": "alternating",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "shoulders",
+          "lats",
+          "traps"
+        ],
+        "indirectMuscles": [
+          "chest",
+          "biceps",
+          "triceps"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "seated-chandrasana": {
+      "poseId": "seated-chandrasana",
+      "source": {
+        "name": "Seated Chandrasana",
+        "sanskrit": "Chandrasana (seated variation)",
+        "altNames": [
+          "Seated Half Moon Side Bend",
+          "Chair Side Bend"
+        ],
+        "category": "chair",
+        "description": "Sit tall and reach one arm overhead. Hinge to the opposite side, keeping both sit bones grounded. Breathe into the side body, then return and switch.",
+        "goodFor": "A seated half-moon side bend for chair yoga.",
+        "breathCue": "Inhale to lengthen; exhale into the side bend.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Keep the hand on the thigh.",
+          "Reduce the range.",
+          "Sit against the backrest."
+        ],
+        "deepen": [
+          "Reach through the top arm a little more.",
+          "Lengthen the top waist on each inhale."
+        ],
+        "avoidIf": [
+          "Acute low-back pain",
+          "Shoulder injury"
+        ],
+        "commonMistakes": [
+          "Lifting one sit bone.",
+          "Collapsing the chest.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Sit tall.",
+          "Reach one arm up.",
+          "Hinge to the side.",
+          "Keep both sit bones down."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "side_bend",
+          "lateral_flexion",
+          "shoulder_flexion"
+        ],
+        "plane": "frontal",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lats",
+          "abdominals",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "lower_back",
+          "traps",
+          "neck"
+        ],
+        "stabilizers": [
+          "hip_flexors",
+          "glutes"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "chair-downward-dog": {
+      "poseId": "chair-downward-dog",
+      "source": {
+        "name": "Chair Downward Dog",
+        "sanskrit": "Adho Mukha Svanasana (chair variation)",
+        "altNames": [
+          "Downward Dog with Chair"
+        ],
+        "category": "chair",
+        "description": "Place the hands on the seat of a sturdy chair and step the feet back. Hinge at the hips, lengthen the spine, and let the head relax. Keep the knees soft and the chair stable.",
+        "goodFor": "A supported downward-dog shape for chair yoga.",
+        "breathCue": "Breathe steadily; soften the neck.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Move the chair closer.",
+          "Keep the feet under the hips.",
+          "Bend the knees."
+        ],
+        "deepen": [
+          "Walk the feet a little farther back.",
+          "Lengthen the spine a little more."
+        ],
+        "avoidIf": [
+          "Dizziness",
+          "Shoulder injury",
+          "Unstable chair"
+        ],
+        "commonMistakes": [
+          "Using a wheeled chair.",
+          "Rounding the upper back.",
+          "Pushing through shoulder pain."
+        ],
+        "alignmentCues": [
+          "Hands on the chair.",
+          "Step the feet back.",
+          "Hinge at the hips.",
+          "Keep the knees soft."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "forward_fold",
+          "shoulder_flexion",
+          "hip_hinge"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "shoulders",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "lats"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "standing-chair-downward-dog": {
+      "poseId": "standing-chair-downward-dog",
+      "source": {
+        "name": "Standing Chair Downward Dog",
+        "sanskrit": "Adho Mukha Svanasana (standing chair variation)",
+        "altNames": [
+          "Standing Downward Dog with Chair"
+        ],
+        "category": "chair",
+        "description": "Stand facing a sturdy chair and place the hands on the backrest or seat. Walk the feet back and hinge forward, keeping the spine long. Press the chair away gently and breathe.",
+        "goodFor": "A standing supported forward fold for chair yoga.",
+        "breathCue": "Breathe steadily; keep the neck soft.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Use the backrest for a higher support.",
+          "Keep the feet closer.",
+          "Bend the knees."
+        ],
+        "deepen": [
+          "Step the feet a little farther back.",
+          "Press the chair away and lengthen the spine."
+        ],
+        "avoidIf": [
+          "Dizziness",
+          "Shoulder injury",
+          "Unstable chair"
+        ],
+        "commonMistakes": [
+          "Using a wheeled chair.",
+          "Locking the knees.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Stand facing the chair.",
+          "Hands on the chair.",
+          "Hinge forward.",
+          "Keep the spine long."
+        ],
+        "defaultHoldSec": 30,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "forward_fold",
+          "shoulder_flexion",
+          "hip_hinge"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "hamstrings",
+          "shoulders",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "calves",
+          "lats"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "balance_risk"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {}
+    },
+    "seal": {
+      "poseId": "seal",
+      "source": {
+        "name": "Seal Pose",
+        "sanskrit": "Salamba Bhujangasana (Seal variation)",
+        "altNames": [
+          "Seal",
+          "Deeper Sphinx"
+        ],
+        "category": "floor",
+        "description": "From Sphinx, walk the forearms forward and straighten the arms as much as comfortable. Let the chest open and the low back lengthen. Keep the neck long and breathe.",
+        "goodFor": "A deeper, passive Sphinx variation for the front body and low back.",
+        "breathCue": "Slow breath into the belly and chest; do not force the backbend.",
+        "props": [
+          "mat",
+          "bolster"
+        ],
+        "modifications": [
+          "Stay in Sphinx.",
+          "Use a bolster under the chest.",
+          "Keep the elbows bent."
+        ],
+        "deepen": [
+          "Walk the hands a little farther forward.",
+          "Soften the shoulders away from the ears."
+        ],
+        "avoidIf": [
+          "Acute low-back pain",
+          "Pregnancy",
+          "Recent abdominal surgery"
+        ],
+        "commonMistakes": [
+          "Collapsing into the low back.",
+          "Cranking the neck up.",
+          "Locking the elbows."
+        ],
+        "alignmentCues": [
+          "Start in Sphinx.",
+          "Walk the hands forward.",
+          "Open the chest.",
+          "Keep the neck long."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:sphinx"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "prone",
+        "movementPatterns": [
+          "backbend",
+          "spinal_extension",
+          "shoulder_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "bolster"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "middle_back",
+          "glutes"
+        ],
+        "indirectMuscles": [
+          "hamstrings",
+          "chest",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "pregnancy_caution",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "sphinx",
+      "variantNote": "Deeper, straighter-arm Sphinx used as the Seal option in Evening Yin."
+    },
+    "standing-deep-breathing": {
+      "poseId": "standing-deep-breathing",
+      "source": {
+        "name": "Standing Deep Breathing",
+        "sanskrit": "Pranayama (standing)",
+        "altNames": [
+          "Hot 26 Standing Deep Breathing"
+        ],
+        "category": "breath",
+        "description": "Stand with the feet together and interlace the fingers under the chin, elbows lifted. Inhale slowly through the nose, then exhale through the mouth. Keep the breath smooth and the shoulders relaxed.",
+        "goodFor": "The standing breathing exercise that opens the Hot 26 sequence.",
+        "breathCue": "Inhale through the nose; exhale through the mouth.",
+        "props": [
+          "mat"
+        ],
+        "modifications": [
+          "Sit in a chair.",
+          "Lower the elbows.",
+          "Breathe normally if dizzy."
+        ],
+        "deepen": [
+          "Slow the breath without forcing it.",
+          "Let the rib cage expand in all directions."
+        ],
+        "avoidIf": [
+          "Dizziness",
+          "Acute respiratory distress"
+        ],
+        "commonMistakes": [
+          "Lifting the shoulders.",
+          "Forcing the exhale.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Feet together.",
+          "Fingers under the chin.",
+          "Inhale through the nose.",
+          "Exhale through the mouth."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:breath-dirga"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "standing",
+        "movementPatterns": [
+          "breathwork"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "chest"
+        ],
+        "indirectMuscles": [
+          "shoulders",
+          "neck"
+        ],
+        "stabilizers": [
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "breath-dirga",
+      "variantNote": "Standing Hot 26 form; the base record is the seated three-part breath."
+    },
+    "blowing-in-firm": {
+      "poseId": "blowing-in-firm",
+      "source": {
+        "name": "Blowing in Firm",
+        "sanskrit": "Kapalabhati (Vajrasana)",
+        "altNames": [
+          "Hot 26 Blowing in Firm",
+          "Kapalabhati in Vajrasana"
+        ],
+        "category": "breath",
+        "description": "Sit on the heels in Vajrasana. Take a normal inhale, then pump short, sharp exhales through the nose, letting the inhale happen passively. Keep the face and shoulders relaxed. Rest between short rounds.",
+        "goodFor": "The Hot 26 seated skull-shining breath; short rounds with passive inhales.",
+        "breathCue": "Sharp exhales; passive inhales; no retention.",
+        "props": [
+          "mat",
+          "blanket"
+        ],
+        "modifications": [
+          "Fewer pumps per round.",
+          "Slower tempo.",
+          "Return to normal breath."
+        ],
+        "deepen": [
+          "Keep the inhale passive and relaxed.",
+          "Rest fully between short rounds."
+        ],
+        "avoidIf": [
+          "Pregnancy",
+          "Uncontrolled hypertension",
+          "Glaucoma",
+          "Hernia",
+          "Recent abdominal surgery",
+          "Epilepsy",
+          "Dizziness"
+        ],
+        "commonMistakes": [
+          "Continuous long sets without rest.",
+          "Tensing the neck and face.",
+          "Forcing the inhale."
+        ],
+        "alignmentCues": [
+          "Sit on the heels.",
+          "Sharp exhales.",
+          "Passive inhales.",
+          "Rest between rounds."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:breath-kapalabhati"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "kneeling",
+        "movementPatterns": [
+          "breathwork"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "moderate",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "chest"
+        ],
+        "indirectMuscles": [
+          "shoulders",
+          "neck"
+        ],
+        "stabilizers": [
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "pregnancy_caution",
+          "recent_surgery_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "breath-kapalabhati",
+      "variantNote": "Hot 26 seated form; the base record is the generic Kapalabhati entry."
+    },
+    "seated-mindfulness": {
+      "poseId": "seated-mindfulness",
+      "source": {
+        "name": "Seated Mindfulness",
+        "sanskrit": "Sukhasana (mindfulness variation)",
+        "altNames": [
+          "Seated Mindfulness with Ynana Mudra"
+        ],
+        "category": "floor",
+        "description": "Sit comfortably with the spine tall and the hands in a simple mudra. Let the eyes soften or close. Notice the breath without controlling it, and return to the breath whenever the mind wanders.",
+        "goodFor": "A seated mindfulness opening for the Restorative Sleep routine.",
+        "breathCue": "Natural breath; no control needed.",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ],
+        "modifications": [
+          "Sit on a chair.",
+          "Keep the eyes open.",
+          "Use a cushion."
+        ],
+        "deepen": [
+          "Lengthen the exhalation slightly.",
+          "Return gently to the breath without judgment."
+        ],
+        "avoidIf": [
+          "Dizziness",
+          "Discomfort that distracts"
+        ],
+        "commonMistakes": [
+          "Forcing the breath.",
+          "Holding the shoulders up.",
+          "Judging the wandering mind."
+        ],
+        "alignmentCues": [
+          "Sit tall.",
+          "Hands in the lap.",
+          "Soften the eyes.",
+          "Return to the breath."
+        ],
+        "defaultHoldSec": 120,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:easy"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "rest",
+          "breathwork"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "hip_flexors",
+          "glutes"
+        ],
+        "stabilizers": [
+          "neck",
+          "shoulders"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "easy",
+      "variantNote": "Mindfulness opening; the base record is the Easy Seat shape."
+    },
+    "seated-mountain-mat": {
+      "poseId": "seated-mountain-mat",
+      "source": {
+        "name": "Seated Mountain (Mat)",
+        "sanskrit": "Parvatasana (seated)",
+        "altNames": [
+          "Mat Seated Mountain"
+        ],
+        "category": "floor",
+        "description": "Sit cross-legged or on a cushion. Lift the arms overhead and lengthen the spine. Keep the shoulders soft and the breath steady. Lower the arms slowly.",
+        "goodFor": "A mat version of Seated Mountain for the Restorative Sleep opening.",
+        "breathCue": "Inhale to lift; exhale to settle.",
+        "props": [
+          "mat",
+          "blanket"
+        ],
+        "modifications": [
+          "Sit on a chair.",
+          "Keep the arms at shoulder height.",
+          "Use a wall for the back."
+        ],
+        "deepen": [
+          "Reach through the fingertips a little more.",
+          "Lengthen the waist on each inhale."
+        ],
+        "avoidIf": [
+          "Shoulder injury",
+          "Acute low-back pain"
+        ],
+        "commonMistakes": [
+          "Shrugging the shoulders.",
+          "Arching the low back.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Sit tall.",
+          "Lift the arms.",
+          "Lengthen the spine.",
+          "Keep the shoulders soft."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:chair-mountain"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "seated",
+        "movementPatterns": [
+          "spinal_extension",
+          "shoulder_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lower_back",
+          "abdominals",
+          "shoulders"
+        ],
+        "indirectMuscles": [
+          "lats",
+          "traps"
+        ],
+        "stabilizers": [
+          "neck",
+          "hip_flexors"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "chair-mountain",
+      "variantNote": "Mat version of the chair-based Seated Mountain."
+    },
+    "childs-lateral-arm": {
+      "poseId": "childs-lateral-arm",
+      "source": {
+        "name": "Child's Pose, Lateral Arm",
+        "sanskrit": "Balasana (lateral arm variation)",
+        "altNames": [
+          "Child's Pose with Side Reach"
+        ],
+        "category": "floor",
+        "description": "From Child's Pose, walk both hands to the right and let the torso lengthen sideways. Keep the hips on the heels and the forehead supported. Breathe into the left side, then switch.",
+        "goodFor": "A side-body variation of Child's Pose for the Restorative Sleep sequence.",
+        "breathCue": "Breathe into the lengthened side.",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ],
+        "modifications": [
+          "Keep the hands centered.",
+          "Place a bolster under the chest.",
+          "Use a blanket under the knees."
+        ],
+        "deepen": [
+          "Walk the hands a little farther to the side.",
+          "Soften the top ribs on each exhale."
+        ],
+        "avoidIf": [
+          "Knee injury",
+          "Shoulder injury"
+        ],
+        "commonMistakes": [
+          "Lifting the hips.",
+          "Collapsing the bottom shoulder.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Hips on the heels.",
+          "Walk the hands to one side.",
+          "Lengthen the side body.",
+          "Switch sides."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:childs"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "kneeling",
+        "movementPatterns": [
+          "forward_fold",
+          "side_bend",
+          "shoulder_flexion"
+        ],
+        "plane": "multi",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lats",
+          "shoulders",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "abdominals",
+          "glutes"
+        ],
+        "stabilizers": [
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "childs",
+      "variantNote": "Lateral side-body variation of the base Child's Pose."
+    },
+    "childs-shoulder-extension": {
+      "poseId": "childs-shoulder-extension",
+      "source": {
+        "name": "Child's Pose, Shoulder Extension",
+        "sanskrit": "Balasana (shoulder extension variation)",
+        "altNames": [
+          "Child's Pose with Arms Back"
+        ],
+        "category": "floor",
+        "description": "From Child's Pose, stretch the arms back alongside the body with the palms up. Let the shoulders roll open and the chest soften toward the floor. Breathe slowly.",
+        "goodFor": "A shoulder-opening variation of Child's Pose for restorative practice.",
+        "breathCue": "Breathe into the upper back and chest.",
+        "props": [
+          "mat",
+          "blanket"
+        ],
+        "modifications": [
+          "Keep the arms forward.",
+          "Use a blanket under the knees.",
+          "Turn the head to one side."
+        ],
+        "deepen": [
+          "Roll the palms a little more open.",
+          "Soften the chest toward the floor."
+        ],
+        "avoidIf": [
+          "Shoulder injury",
+          "Knee injury"
+        ],
+        "commonMistakes": [
+          "Forcing the shoulders.",
+          "Lifting the hips.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Arms back.",
+          "Palms up.",
+          "Soften the chest.",
+          "Breathe slowly."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:childs"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "kneeling",
+        "movementPatterns": [
+          "forward_fold",
+          "shoulder_extension"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "shoulders",
+          "chest",
+          "lats"
+        ],
+        "indirectMuscles": [
+          "lower_back",
+          "abdominals"
+        ],
+        "stabilizers": [
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "childs",
+      "variantNote": "Shoulder-extension variation of the base Child's Pose."
+    },
+    "childs-extended": {
+      "poseId": "childs-extended",
+      "source": {
+        "name": "Extended Child's Pose",
+        "sanskrit": "Utthita Balasana",
+        "altNames": [
+          "Extended Child's Pose"
+        ],
+        "category": "floor",
+        "description": "Kneel with the knees wide and the hips on the heels. Reach the arms forward and lengthen the spine. Rest the forehead on the floor or a block and breathe.",
+        "goodFor": "A longer, arms-forward Child's Pose for the Restorative Sleep sequence.",
+        "breathCue": "Breathe into the back and ribs.",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster",
+          "block"
+        ],
+        "modifications": [
+          "Use a bolster under the chest.",
+          "Keep the hips slightly lifted.",
+          "Place a blanket under the knees."
+        ],
+        "deepen": [
+          "Reach the arms a little farther forward.",
+          "Let the armpits soften toward the floor."
+        ],
+        "avoidIf": [
+          "Knee injury",
+          "Shoulder injury"
+        ],
+        "commonMistakes": [
+          "Lifting the hips.",
+          "Shrugging the shoulders.",
+          "Holding the breath."
+        ],
+        "alignmentCues": [
+          "Knees wide.",
+          "Hips on the heels.",
+          "Reach the arms forward.",
+          "Forehead down."
+        ],
+        "defaultHoldSec": 120,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:childs"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "kneeling",
+        "movementPatterns": [
+          "forward_fold",
+          "shoulder_flexion",
+          "hip_flexion"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "bolster",
+          "block"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lats",
+          "shoulders",
+          "lower_back"
+        ],
+        "indirectMuscles": [
+          "glutes",
+          "hamstrings"
+        ],
+        "stabilizers": [
+          "abdominals",
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "knee_tracking"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "childs",
+      "variantNote": "Extended arms-forward variation of the base Child's Pose."
+    },
+    "savasana-lateral-extension": {
+      "poseId": "savasana-lateral-extension",
+      "source": {
+        "name": "Savasana with Lateral Extension",
+        "sanskrit": "Savasana (lateral variation)",
+        "altNames": [
+          "Side-Reach Savasana"
+        ],
+        "category": "floor",
+        "description": "Lie on the back and reach one arm overhead, letting the side body lengthen. Keep the legs relaxed and the breath natural. Switch sides or return to center.",
+        "goodFor": "A side-body Savasana variation for the Restorative Sleep sequence.",
+        "breathCue": "Natural breath; no control needed.",
+        "props": [
+          "mat",
+          "blanket",
+          "pillow"
+        ],
+        "modifications": [
+          "Place a blanket under the knees.",
+          "Keep the arm by the side.",
+          "Use a pillow under the head."
+        ],
+        "deepen": [
+          "Reach a little farther through the fingertips.",
+          "Let the side waist soften on each exhale."
+        ],
+        "avoidIf": [
+          "Late pregnancy",
+          "Shoulder injury"
+        ],
+        "commonMistakes": [
+          "Lifting the ribs off the floor.",
+          "Holding the breath.",
+          "Tensing the neck."
+        ],
+        "alignmentCues": [
+          "Lie on the back.",
+          "Reach one arm overhead.",
+          "Let the side body lengthen.",
+          "Breathe naturally."
+        ],
+        "defaultHoldSec": 180,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:corpse"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "supine",
+        "movementPatterns": [
+          "rest",
+          "side_bend"
+        ],
+        "plane": "frontal",
+        "symmetry": "unilateral",
+        "intensity": "gentle",
+        "load": "bodyweight",
+        "props": [
+          "mat",
+          "blanket",
+          "pillow"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "lats",
+          "abdominals"
+        ],
+        "indirectMuscles": [
+          "lower_back",
+          "shoulders"
+        ],
+        "stabilizers": [
+          "neck"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [
+          "pregnancy_caution"
+        ],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "corpse",
+      "variantNote": "Lateral side-body variation of the base Corpse Pose."
+    },
+    "chair-breathing": {
+      "poseId": "chair-breathing",
+      "source": {
+        "name": "Chair Breathing",
+        "sanskrit": "Seated breath awareness",
+        "altNames": [
+          "Seated Breathing in a Chair"
+        ],
+        "category": "chair",
+        "description": "Sit back into a sturdy chair with the feet grounded. Let the hands rest in the lap and soften the eyes. Breathe naturally through the nose, noticing the inhale and exhale without forcing.",
+        "goodFor": "A seated breathing opening for the Chair Yoga routine.",
+        "breathCue": "Natural breath; no control needed.",
+        "props": [
+          "chair"
+        ],
+        "modifications": [
+          "Keep the eyes open.",
+          "Rest the hands on the thighs.",
+          "Use a cushion."
+        ],
+        "deepen": [
+          "Lengthen the exhalation slightly.",
+          "Notice the pause after each exhale."
+        ],
+        "avoidIf": [
+          "Dizziness",
+          "Discomfort that distracts"
+        ],
+        "commonMistakes": [
+          "Forcing the breath.",
+          "Holding the shoulders up.",
+          "Perching on the edge of the chair."
+        ],
+        "alignmentCues": [
+          "Sit back.",
+          "Feet grounded.",
+          "Soften the eyes.",
+          "Breathe naturally."
+        ],
+        "defaultHoldSec": 60,
+        "sourceRefs": [
+          "fydb:authored:2026-12-10",
+          "variant-of:seated-rest"
+        ],
+        "license": "CC-BY-4.0",
+        "provenance": "Original fydb++ description, cues, classification, and provisional annotation authored 2026-12-10; no third-party prose copied."
+      },
+      "classification": {
+        "bodyPosition": "chair",
+        "movementPatterns": [
+          "breathwork",
+          "rest"
+        ],
+        "plane": "sagittal",
+        "symmetry": "bilateral",
+        "intensity": "gentle",
+        "load": "chair_supported",
+        "props": [
+          "chair"
+        ]
+      },
+      "annotation": {
+        "directMuscles": [
+          "abdominals",
+          "chest"
+        ],
+        "indirectMuscles": [
+          "shoulders",
+          "neck"
+        ],
+        "stabilizers": [
+          "lower_back"
+        ],
+        "confidence": "low",
+        "evidenceRefs": [],
+        "safetyFlags": [],
+        "reviewStatus": "provisional"
+      },
+      "media": {
+        "primaryMediaId": null,
+        "mediaIds": [],
+        "status": "no-media",
+        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+      },
+      "localizedNames": {},
+      "localizedInstructions": {},
+      "variantOf": "seated-rest",
+      "variantNote": "Chair-based breathing variation of the base Seated Rest record."
+    }
+  }
+}
