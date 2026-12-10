@@ -56,7 +56,7 @@
       "OYP pose descriptions and cues remain CC BY-SA 4.0.",
       "Movement classification is keyword-derived and provisional.",
       "Muscle annotations are low-confidence mappings of OYP free-text labels, not EMG evidence.",
-      "Media is not populated.",
+      "Media manifest is empty; every pose is no-media.",
       "Translation catalogs are pilot data and are not native-reviewed."
     ]
   },
@@ -1904,7 +1904,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -2098,7 +2098,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -2754,7 +2754,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -4751,7 +4751,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -4839,7 +4839,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -4935,7 +4935,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -5298,7 +5298,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -5467,7 +5467,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -5645,7 +5645,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -6146,7 +6146,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -6244,7 +6244,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -6339,7 +6339,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -10009,7 +10009,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -11074,7 +11074,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -11998,7 +11998,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -12097,7 +12097,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -12380,7 +12380,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -16105,7 +16105,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -18381,7 +18381,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -18862,7 +18862,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -21382,7 +21382,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -21677,7 +21677,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -21956,7 +21956,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -22670,7 +22670,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -22763,7 +22763,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -22857,7 +22857,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -23044,7 +23044,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -23398,7 +23398,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -23498,7 +23498,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -23767,7 +23767,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -24233,7 +24233,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -24610,7 +24610,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -24886,7 +24886,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -24980,7 +24980,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -25067,7 +25067,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {},
@@ -25640,7 +25640,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -25827,7 +25827,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -25924,7 +25924,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -27129,7 +27129,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -27235,7 +27235,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -29176,7 +29176,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -29369,7 +29369,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -29784,7 +29784,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -29887,7 +29887,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -29987,7 +29987,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -30085,7 +30085,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -30181,7 +30181,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -32276,7 +32276,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}
@@ -32376,7 +32376,7 @@
         "primaryMediaId": null,
         "mediaIds": [],
         "status": "no-media",
-        "note": "No approved 2D media yet; queued for Wikimedia Commons or original illustration review in M3."
+        "note": "No approved 2D media yet; queued for Wikimedia/original illustration review."
       },
       "localizedNames": {},
       "localizedInstructions": {}

@@ -53,6 +53,7 @@ The builder reads:
 - `translations/*.json`
 - `translations/instructions/*.json`
 - `translations/routines/*.json`
+- `media/manifest.json`
 
 ## Validate
 
@@ -65,6 +66,7 @@ or directly:
 ```sh
 python3 tools/validate_database.py
 python3 tools/validate_translations.py
+python3 tools/audit_media.py
 python3 tools/validate_schema.py
 ```
 
@@ -72,8 +74,10 @@ python3 tools/validate_schema.py
 classification values, movement patterns, muscle ontology, safety flags, flow
 references, routine references, routine durations, evidence IDs, and the locale
 manifest. `validate_translations.py` checks source catalogs against the merged
-records, review status, source refs, and NFC normalization.
-`validate_schema.py` checks the entire artifact against
+records, review status, source refs, and NFC normalization. `audit_media.py`
+checks approved media licenses, attribution, hashes, model releases, pose
+references, and routine coverage. `validate_schema.py` checks the entire
+artifact against
 `schemas/free-yoga-db-plusplus.schema.json` (requires `jsonschema`).
 
 ## What is provisional

@@ -268,6 +268,8 @@ def main() -> None:
     muscle_map = load(ROOT / "resources/muscle-map.json")["mappings"]
     evidence = load(ROOT / "resources/evidence.json")
     locale_manifest = load(ROOT / "translations/locale-manifest.json")
+    media_manifest = load(ROOT / "media/manifest.json")
+    media = media_manifest["media"]
 
     poses = {p["id"]: oyp_pose(p, muscle_map) for p in oyp}
     for pid, record in authored.items():
@@ -311,6 +313,33 @@ def main() -> None:
         for entries in group.values()
     )
 
+    by_pose: dict[str, list[str]] = {}
+    for media_id, entry in media.items():
+        if entry.get("status") != "approved":
+            raise SystemExit(
+                f"media/{media_id}: only approved entries belong in media/manifest.json"
+            )
+        pose_id = entry.get("poseId")
+        if pose_id not in poses:
+            raise SystemExit(f"media/{media_id}: unknown poseId {pose_id!r}")
+        by_pose.setdefault(pose_id, []).append(media_id)
+    for pose_id, pose in poses.items():
+        media_ids = sorted(by_pose.get(pose_id, []))
+        if media_ids:
+            pose["media"] = {
+                "primaryMediaId": media_ids[0],
+                "mediaIds": media_ids,
+                "status": "approved",
+                "note": "Approved 2D media from media/manifest.json.",
+            }
+        else:
+            pose["media"] = {
+                "primaryMediaId": None,
+                "mediaIds": [],
+                "status": "no-media",
+                "note": "No approved 2D media yet; queued for Wikimedia/original illustration review.",
+            }
+
     database = {
         "metadata": {
             "schemaVersion": "0.1.0",
@@ -328,7 +357,7 @@ def main() -> None:
                 "poses": len(poses),
                 "routines": len(routines),
                 "flows": len(flows),
-                "media": 0,
+                "media": len(media),
                 "evidenceReferences": len(evidence["references"]),
             },
             "licenses": {
@@ -366,7 +395,11 @@ def main() -> None:
                 "OYP pose descriptions and cues remain CC BY-SA 4.0.",
                 "Movement classification is keyword-derived and provisional.",
                 "Muscle annotations are low-confidence mappings of OYP free-text labels, not EMG evidence.",
-                "Media is not populated.",
+                (
+                    "Media manifest is empty; every pose is no-media."
+                    if not media
+                    else f"{len(media)} approved media record(s) embedded."
+                ),
                 "Translation catalogs are pilot data and are not native-reviewed.",
             ],
         },
@@ -376,7 +409,7 @@ def main() -> None:
         "poses": poses,
         "flows": flows,
         "routines": routines,
-        "media": {},
+        "media": media,
         "translations": {
             "manifest": locale_manifest,
             "catalogs": translation_catalogs["names"],
@@ -390,7 +423,7 @@ def main() -> None:
     print(f"wrote {GENERATED}")
     print(
         f"poses={len(poses)} routines={len(routines)} flows={len(flows)} "
-        f"translationEntries={translation_count}"
+        f"media={len(media)} translationEntries={translation_count}"
     )
 
 

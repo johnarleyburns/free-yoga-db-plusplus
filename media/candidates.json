@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "0.1.0",
+  "notes": [
+    "Candidate queue only. Nothing here is approved or bundled.",
+    "Use tools/import_wikimedia.py to add candidates, then review license, attribution, and model release before moving an entry into manifest.json."
+  ],
+  "candidates": {}
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-12-10",
+  "status": "empty",
+  "policy": {
+    "sourcePriority": [
+      "wikimedia-commons",
+      "yoga-for-all",
+      "original",
+      "open-yoga-poses"
+    ],
+    "allowedLicenses": [
+      "Public domain",
+      "CC0-1.0",
+      "CC-BY-2.0",
+      "CC-BY-2.5",
+      "CC-BY-3.0",
+      "CC-BY-4.0",
+      "CC-BY-SA-2.0",
+      "CC-BY-SA-2.5",
+      "CC-BY-SA-3.0",
+      "CC-BY-SA-4.0"
+    ],
+    "rejectedLicenses": ["CC-BY-NC", "CC-BY-ND", "GFDL-only", "fair-use", "unknown"],
+    "notes": [
+      "No approved 2D media yet. Every pose is explicitly no-media until a reviewed asset exists.",
+      "Approved photo records need a model-release status of reviewed or not-applicable.",
+      "Use tools/audit_media.py before release; it checks licenses, attribution, hashes, and routine coverage."
+    ]
+  },
+  "media": {}
+}

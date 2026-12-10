@@ -1,5 +1,24 @@
 # 2D media policy
 
+Status: pipeline implemented, 2026-12-10. No approved media yet; every pose is
+`no-media` until review.
+
+## Implementation
+
+- `media/manifest.json` — approved media only. The build embeds these records
+  and updates each pose's `media` object.
+- `media/candidates.json` — review queue; never bundled.
+- `tools/audit_media.py` — license, attribution, hash, model-release, pose
+  reference, and routine-coverage audit.
+- `make build` — merges the manifest into the generated database.
+- `make validate` — runs the media audit.
+
+Current coverage is printed by the audit:
+
+```sh
+python3 tools/audit_media.py
+```
+
 ## Source priority
 
 1. Wikimedia Commons image with an allowed license.

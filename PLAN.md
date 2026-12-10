@@ -837,10 +837,12 @@ it from fydb++.
 
 ### M3 — media
 
-- Wikimedia import tool and license audit.
-- Media coverage report for the 8 routines.
+- Wikimedia import tool and license audit. **Manifest, audit, and coverage
+  report added 2026-12-10; import tool pending.**
+- Media coverage report for the 8 routines. **Audit prints coverage.**
 - Yoga For All fallback for its 10 poses.
-- Original illustration queue for gaps.
+- Original illustration queue for gaps. **Candidate queue added; no approved
+  media yet.**
 
 ### M4 — packages and Cladiron
 
