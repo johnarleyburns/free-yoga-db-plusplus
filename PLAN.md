@@ -37,8 +37,10 @@ Do **not** reuse its exercise records. It has no yoga data.
 ### 2.2 Open Yoga Poses
 
 Use [Open Yoga Poses](https://github.com/syntithenai/open-yoga-poses) as the
-seed for pose IDs, English/Sanskrit names, categories, teaching fields, and the
-4 short routines. It is CC BY-SA 4.0.
+seed for pose IDs, English/Sanskrit names, categories, and teaching fields. It
+is CC BY-SA 4.0. OYP’s 4 short routines are reference examples, not part of the
+Cladiron catalog; they may be imported later as `source: open-yoga-poses`
+community routines if useful.
 
 Rules:
 

@@ -11,7 +11,8 @@ a stable open data layer, a separate annotation/evidence layer, generated JSON,
 schemas, validation, and app-facing packages. The yoga seed and teaching
 metadata come from [Open Yoga Poses](https://github.com/syntithenai/open-yoga-poses),
 with 2D media sourced from Wikimedia Commons and, only where applicable,
-the Yoga For All dataset.
+the Yoga For All dataset. OYP’s 4 short routines are reference examples; the
+first-party catalog adds the 8 full-length Cladiron routines.
 
 ## Read this first
 
