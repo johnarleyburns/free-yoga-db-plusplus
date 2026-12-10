@@ -1,0 +1,16 @@
+Package: fydbpp
+Type: Package
+Title: Free Yoga DB++ Research Integration
+Version: 0.1.0
+Authors@R: person("Free Yoga DB++", role = c("aut", "cre"), email = "maintainers@example.invalid")
+Author: Free Yoga DB++ [aut, cre]
+Maintainer: Free Yoga DB++ <maintainers@example.invalid>
+Description: Native R loader, search, routine expansion, validation, and
+    data-frame helpers for Free Yoga DB++. Code is MIT; database content is
+    CC BY-SA 4.0 and is not embedded in this package.
+License: MIT
+Encoding: UTF-8
+Imports: jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2

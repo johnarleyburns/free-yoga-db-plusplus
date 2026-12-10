@@ -6,9 +6,9 @@ software.
 Status: **planning, content authoring, preview build, and first package**. The
 repository contains the design plan, the 49 authored pose records, all eight
 routine records, the pinned Open Yoga Poses snapshot, validation tooling, a
-generated preview database, and the Python, TypeScript/JavaScript, and
-Kotlin/JVM reference packages. The release database, translations, media, and
-the Swift and R packages are still pending.
+generated preview database, and the Python, TypeScript/JavaScript, Kotlin/JVM,
+and R reference packages. The release database, translations, media, and the
+Swift package are still pending.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,
@@ -72,7 +72,7 @@ The first-class packages are:
 | Swift | Cladiron and Apple platforms | Planned |
 | Kotlin/JVM | Android and JVM | **Implemented:** [`packages/kotlin/fydbpp`](packages/kotlin/fydbpp) |
 | TypeScript / JavaScript | Web, Node/Deno/Bun, browser demos | **Implemented:** [`packages/typescript`](packages/typescript) |
-| R | Biostatistics and research | Planned |
+| R | Biostatistics and research | **Implemented:** [`packages/r/fydbpp`](packages/r/fydbpp) |
 
 JSON, JSON Schema, CSV, and SQLite are the language-neutral exports for Julia,
 SAS, SPSS, Stata, Excel, and ad-hoc analysis. See
