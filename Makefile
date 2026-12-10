@@ -15,7 +15,7 @@ validate:
 	python3 tools/validate_schema.py
 
 release-candidate: build validate
-	python3 tools/build_release.py --allow-preview
+	python3 tools/build_release.py --allow-preview --force
 
 test:
 	PYTHONPATH=packages/python python3 -m unittest discover -s packages/python/tests -v
