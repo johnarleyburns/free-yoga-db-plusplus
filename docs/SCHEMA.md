@@ -1,6 +1,9 @@
-# Planned schema
+# Schema
 
-This is the v0.1 shape. The JSON Schema will be stricter than these examples.
+This is the v0.1 shape. The normative draft is
+[`schemas/free-yoga-db-plusplus.schema.json`](../schemas/free-yoga-db-plusplus.schema.json);
+it is stricter than these examples and is enforced by
+`tools/validate_schema.py`.
 
 ## Top level
 
@@ -77,9 +80,9 @@ Keyed by `routineId`. Each record has:
 | `steps[].flowId` | string | one of | Must resolve in `flows` |
 | `steps[].holdSec` | integer | yes | 1–3600; per round for flows |
 | `steps[].rounds` | integer | no | Default 1; total = `holdSec × rounds` |
-| `steps[].side` | enum | no | none/right/left |
-| `steps[].section` | string | no | Section heading |
-| `steps[].cue` | string | no | Original fydb++ cue |
+| `steps[].side` | enum | yes | none/right/left |
+| `steps[].section` | string | yes | Section heading |
+| `steps[].cue` | string | yes | Original fydb++ cue |
 | `localizedRoutines` | object | no | BCP-47 keys; `title`, `summary`, `sourceRefs`, `reviewStatus` |
 
 ## `flows`

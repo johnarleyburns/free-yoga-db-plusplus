@@ -58,11 +58,14 @@ or directly:
 
 ```sh
 python3 tools/validate_database.py
+python3 tools/validate_schema.py
 ```
 
-Validation checks counts, IDs, licenses, source references, pose classification
-values, movement patterns, muscle ontology, safety flags, flow references,
-routine references, routine durations, evidence IDs, and the locale manifest.
+`validate_database.py` checks counts, IDs, licenses, source references, pose
+classification values, movement patterns, muscle ontology, safety flags, flow
+references, routine references, routine durations, evidence IDs, and the locale
+manifest. `validate_schema.py` checks the entire artifact against
+`schemas/free-yoga-db-plusplus.schema.json` (requires `jsonschema`).
 
 ## What is provisional
 

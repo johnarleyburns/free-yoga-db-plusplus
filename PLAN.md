@@ -820,7 +820,7 @@ it from fydb++.
 
 ### M1 — schema and import
 
-- JSON Schema.
+- JSON Schema. **Draft added and enforced in `make validate`.**
 - OYP import tool with source hash. **Preview import added.**
 - Pose ID/name/Sanskrit normalization. **Preview mapping added.**
 - Muscle mapping resource. **75-label mapping added.**

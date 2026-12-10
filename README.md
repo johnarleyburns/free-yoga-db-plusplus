@@ -23,7 +23,7 @@ first-party catalog adds the 8 full-length Cladiron routines.
 - [LICENSE-CONTENT.md](LICENSE-CONTENT.md) — the short content-license map.
 - [docs/LICENSING.md](docs/LICENSING.md) — the license split and why the
   database cannot be MIT-only.
-- [docs/SCHEMA.md](docs/SCHEMA.md) — planned JSON shape.
+- [docs/SCHEMA.md](docs/SCHEMA.md) — schema, required fields, and invariants.
 - [docs/MEDIA-POLICY.md](docs/MEDIA-POLICY.md) — Wikimedia/Yoga For All rules.
 - [docs/ROUTINES.md](docs/ROUTINES.md) — the eight full-length routines.
 - [docs/ROUTINE-INDEX.md](docs/ROUTINE-INDEX.md) — generated routine IDs,

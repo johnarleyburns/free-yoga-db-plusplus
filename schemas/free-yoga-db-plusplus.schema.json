@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fydbpp.org/schema/0.1.0/free-yoga-db-plusplus.schema.json",
+  "title": "Free Yoga DB++",
+  "type": "object",
+  "required": ["metadata", "muscleOntology", "movementPatterns", "evidence", "poses", "flows", "routines", "media", "translations"],
+  "properties": {
+    "metadata": { "$ref": "#/$defs/metadata" },
+    "muscleOntology": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/muscleId" },
+      "uniqueItems": true
+    },
+    "movementPatterns": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/movementPattern" },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["references", "claims"],
+      "properties": {
+        "references": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/evidenceReference" }
+        },
+        "claims": { "type": "object" }
+      }
+    },
+    "poses": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/pose" }
+    },
+    "flows": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/flow" }
+    },
+    "routines": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/routine" }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/media" }
+    },
+    "translations": { "type": "object" }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "locale": {
+      "type": "string",
+      "enum": ["en", "es", "de", "zh-Hans", "zh-Hant", "pt-BR", "fr", "ja", "ko", "hi", "ar", "he", "ru", "nl", "it"]
+    },
+    "muscleId": {
+      "type": "string",
+      "enum": ["abdominals", "abductors", "adductors", "biceps", "calves", "chest", "forearms", "glutes", "hamstrings", "lats", "lower_back", "middle_back", "neck", "quadriceps", "shoulders", "traps", "triceps", "tibialis", "rotator_cuff", "hip_flexors"]
+    },
+    "movementPattern": {
+      "type": "string",
+      "enum": ["squat", "lunge", "hip_hinge", "horizontal_push", "vertical_push", "horizontal_pull", "vertical_pull", "shoulder_flexion", "shoulder_extension", "shoulder_abduction", "shoulder_external_rotation", "shoulder_internal_rotation", "elbow_flexion", "elbow_extension", "hip_abduction", "hip_adduction", "hip_extension", "hip_flexion", "hip_external_rotation", "hip_internal_rotation", "knee_extension", "knee_flexion", "ankle_dorsiflexion", "ankle_plantarflexion", "spinal_flexion", "spinal_extension", "spinal_rotation", "lateral_flexion", "forward_fold", "backbend", "twist", "side_bend", "hip_opening", "shoulder_opening", "balance", "inversion", "arm_balance", "breathwork", "rest", "transition", "core", "shoulder_elevation", "shoulder_depression", "neck_flexion", "neck_extension", "neck_rotation", "neck_lateral_flexion"]
+    },
+    "bodyPosition": {
+      "type": "string",
+      "enum": ["standing", "seated", "supine", "prone", "kneeling", "floor", "inverted", "arm_balance", "chair", "transition", "breath"]
+    },
+    "safetyFlag": {
+      "type": "string",
+      "enum": ["wrist_load", "knee_tracking", "neck_extension", "inversion", "heat", "balance_risk", "pregnancy_caution", "osteoporosis_caution", "recent_surgery_caution"]
+    },
+    "reviewStatus": {
+      "type": "string",
+      "enum": ["reviewed", "provisional", "machineTranslated", "unresolved", "unreviewed", "pending"]
+    },
+    "localizedName": {
+      "type": "object",
+      "required": ["preferred", "aliases", "sourceRefs", "reviewStatus"],
+      "properties": {
+        "preferred": { "type": "string", "minLength": 1 },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "sourceRefs": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" }
+      },
+      "additionalProperties": true
+    },
+    "localizedInstructions": {
+      "type": "object",
+      "required": ["description", "alignmentCues", "sourceRefs", "reviewStatus"],
+      "properties": {
+        "description": { "type": "string" },
+        "alignmentCues": { "type": "array", "items": { "type": "string" } },
+        "modifications": { "type": "array", "items": { "type": "string" } },
+        "avoidIf": { "type": "array", "items": { "type": "string" } },
+        "breathCue": { "type": "string" },
+        "sourceRefs": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" }
+      },
+      "additionalProperties": true
+    },
+    "localizedRoutine": {
+      "type": "object",
+      "required": ["title", "summary", "sourceRefs", "reviewStatus"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "sourceRefs": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["schemaVersion", "generatedAt", "upstream", "counts", "licenses", "localization"],
+      "properties": {
+        "schemaVersion": { "type": "string" },
+        "releaseStatus": { "type": "string" },
+        "generatedAt": { "type": "string" },
+        "upstream": { "type": "object" },
+        "counts": {
+          "type": "object",
+          "required": ["poses", "routines", "flows", "media"],
+          "properties": {
+            "poses": { "type": "integer", "minimum": 0 },
+            "routines": { "type": "integer", "minimum": 0 },
+            "flows": { "type": "integer", "minimum": 0 },
+            "media": { "type": "integer", "minimum": 0 },
+            "evidenceReferences": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "licenses": { "type": "object" },
+        "attribution": { "type": "object" },
+        "localization": {
+          "type": "object",
+          "required": ["defaultLocale", "supportedLocales", "fallbackPolicy"],
+          "properties": {
+            "defaultLocale": { "$ref": "#/$defs/locale" },
+            "supportedLocales": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/locale" },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "fallbackPolicy": { "type": "string" },
+            "catalogVersion": { "type": "string" },
+            "status": { "type": "string" }
+          }
+        },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "poseSource": {
+      "type": "object",
+      "required": ["name", "description", "license", "sourceRefs", "defaultHoldSec"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "sanskrit": { "type": "string" },
+        "altNames": { "type": "array", "items": { "type": "string" } },
+        "category": { "type": "string" },
+        "description": { "type": "string", "minLength": 1 },
+        "goodFor": { "type": "string" },
+        "breathCue": { "type": "string" },
+        "props": { "type": "array", "items": { "type": "string" } },
+        "modifications": { "type": "array", "items": { "type": "string" } },
+        "deepen": { "type": "array", "items": { "type": "string" } },
+        "avoidIf": { "type": "array", "items": { "type": "string" } },
+        "commonMistakes": { "type": "array", "items": { "type": "string" } },
+        "alignmentCues": { "type": "array", "items": { "type": "string" } },
+        "defaultHoldSec": { "type": "integer", "minimum": 1 },
+        "sourceRefs": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "license": { "type": "string", "enum": ["CC-BY-4.0", "CC-BY-SA-4.0"] },
+        "provenance": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "poseClassification": {
+      "type": "object",
+      "required": ["bodyPosition", "movementPatterns", "plane", "symmetry", "intensity", "load"],
+      "properties": {
+        "bodyPosition": { "$ref": "#/$defs/bodyPosition" },
+        "movementPatterns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/movementPattern" }
+        },
+        "plane": { "type": "string", "enum": ["sagittal", "frontal", "transverse", "multi"] },
+        "symmetry": { "type": "string", "enum": ["bilateral", "unilateral", "alternating"] },
+        "intensity": { "type": "string", "enum": ["gentle", "moderate", "vigorous"] },
+        "load": { "type": "string", "enum": ["bodyweight", "prop_supported", "chair_supported"] },
+        "props": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string", "enum": ["provisional", "reviewed", "pending"] }
+      },
+      "additionalProperties": true
+    },
+    "poseAnnotation": {
+      "type": "object",
+      "required": ["directMuscles", "indirectMuscles", "stabilizers", "confidence", "safetyFlags", "reviewStatus"],
+      "properties": {
+        "directMuscles": { "type": "array", "items": { "$ref": "#/$defs/muscleId" } },
+        "indirectMuscles": { "type": "array", "items": { "$ref": "#/$defs/muscleId" } },
+        "stabilizers": { "type": "array", "items": { "$ref": "#/$defs/muscleId" } },
+        "confidence": { "type": "string", "enum": ["none", "low", "medium", "high"] },
+        "evidenceRefs": { "type": "array", "items": { "type": "string" } },
+        "safetyFlags": { "type": "array", "items": { "$ref": "#/$defs/safetyFlag" } },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" },
+        "unmappedSourceLabels": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "poseMedia": {
+      "type": "object",
+      "required": ["primaryMediaId", "mediaIds", "status"],
+      "properties": {
+        "primaryMediaId": { "type": ["string", "null"] },
+        "mediaIds": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string", "enum": ["no-media", "queued", "approved"] },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "pose": {
+      "type": "object",
+      "required": ["poseId", "source", "classification", "annotation", "media"],
+      "properties": {
+        "poseId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "source": { "$ref": "#/$defs/poseSource" },
+        "classification": { "$ref": "#/$defs/poseClassification" },
+        "annotation": { "$ref": "#/$defs/poseAnnotation" },
+        "media": { "$ref": "#/$defs/poseMedia" },
+        "localizedNames": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/localizedName" }
+        },
+        "localizedInstructions": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/localizedInstructions" }
+        },
+        "variantOf": { "type": "string" },
+        "variantNote": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "flowStep": {
+      "type": "object",
+      "required": ["poseId", "holdSec", "side", "cue"],
+      "properties": {
+        "poseId": { "type": "string" },
+        "holdSec": { "type": "integer", "minimum": 1 },
+        "side": { "type": "string", "enum": ["none", "right", "left"] },
+        "cue": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": true
+    },
+    "flow": {
+      "type": "object",
+      "required": ["flowId", "title", "estimatedSec", "source", "license", "steps"],
+      "properties": {
+        "flowId": { "type": "string" },
+        "title": { "type": "string", "minLength": 1 },
+        "estimatedSec": { "type": "integer", "minimum": 1 },
+        "source": { "type": "string" },
+        "license": { "type": "string" },
+        "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/flowStep" } }
+      },
+      "additionalProperties": true
+    },
+    "routineStep": {
+      "type": "object",
+      "required": ["section", "holdSec", "side", "cue"],
+      "properties": {
+        "section": { "type": "string", "minLength": 1 },
+        "poseId": { "type": "string" },
+        "flowId": { "type": "string" },
+        "holdSec": { "type": "integer", "minimum": 1 },
+        "rounds": { "type": "integer", "minimum": 1 },
+        "side": { "type": "string", "enum": ["none", "right", "left"] },
+        "cue": { "type": "string", "minLength": 1 }
+      },
+      "oneOf": [
+        { "required": ["poseId"] },
+        { "required": ["flowId"] }
+      ],
+      "additionalProperties": true
+    },
+    "routine": {
+      "type": "object",
+      "required": ["routineId", "title", "minutes", "level", "intent", "provenance", "evidence", "steps"],
+      "properties": {
+        "routineId": { "type": "string" },
+        "title": { "type": "string", "minLength": 1 },
+        "minutes": { "type": "integer", "minimum": 1 },
+        "level": { "type": "string" },
+        "intent": { "type": "array", "items": { "type": "string" } },
+        "provenance": { "type": "object" },
+        "evidence": {
+          "type": "object",
+          "required": ["level", "scienceCitationIDs", "safetyCitationIDs"],
+          "properties": {
+            "level": { "type": "string" },
+            "scienceCitationIDs": { "type": "array", "items": { "type": "string" } },
+            "safetyCitationIDs": { "type": "array", "items": { "type": "string" } },
+            "note": { "type": "string" }
+          }
+        },
+        "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/routineStep" } },
+        "localizedRoutines": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/localizedRoutine" }
+        }
+      },
+      "additionalProperties": true
+    },
+    "media": {
+      "type": "object",
+      "required": ["mediaId", "poseId", "type", "source", "filePageUrl", "sourceUrl", "author", "license", "licenseUrl", "attributionText", "sha256", "width", "height", "mimeType", "altText", "modelReleaseStatus", "reviewStatus", "status"],
+      "properties": {
+        "mediaId": { "type": "string" },
+        "poseId": { "type": "string" },
+        "type": { "type": "string", "enum": ["photo", "illustration", "render"] },
+        "source": { "type": "string", "enum": ["wikimedia-commons", "yoga-for-all", "original", "open-yoga-poses"] },
+        "filePageUrl": { "type": "string" },
+        "sourceUrl": { "type": "string" },
+        "author": { "type": "string" },
+        "license": { "type": "string" },
+        "licenseUrl": { "type": "string" },
+        "attributionText": { "type": "string" },
+        "sha256": { "type": "string" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "mimeType": { "type": "string" },
+        "altText": { "type": "string" },
+        "modelReleaseStatus": { "type": "string", "enum": ["not-applicable", "unknown", "reviewed"] },
+        "reviewStatus": { "type": "string", "enum": ["candidate", "approved", "rejected"] },
+        "status": { "type": "string", "enum": ["no-media", "queued", "approved"] }
+      },
+      "additionalProperties": true
+    },
+    "evidenceReference": {
+      "type": "object",
+      "required": ["id", "title", "year", "type"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string", "minLength": 1 },
+        "authors": { "type": "string" },
+        "year": { "type": "integer" },
+        "journal": { "type": "string" },
+        "doi": { "type": "string" },
+        "pmid": { "type": "string" },
+        "pmcid": { "type": "string" },
+        "url": { "type": "string" },
+        "type": { "type": "string" },
+        "claimScope": { "type": "string" },
+        "license": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  }
+}
