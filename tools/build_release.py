@@ -108,7 +108,8 @@ def release_readme(database: dict[str, Any], version: dict[str, Any]) -> str:
     )
     return f"""# Free Yoga DB++ {version['version']}
 
-Status: **{version['releaseStatus']}**. This is not a v0.1 release.
+Status: **{version['releaseStatus']}**. This is a preview package, not the v1.0
+release.
 
 - Schema version: `{version['schemaVersion']}`
 - Database license: `{database['metadata'].get('licenses', {}).get('database', 'CC-BY-SA-4.0')}`

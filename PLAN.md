@@ -2,7 +2,8 @@
 
 Status: planning and partial implementation. The authored pose records, eight
 routine JSON records, composite flows, OYP snapshot, validation tooling, and a
-generated preview database are in the repository; release packages are not.
+generated preview database are in the repository. The `0.1.0-preview` package is
+published on GitHub Releases; v1.0 is pending schema freeze.
 
 ## 1. Purpose
 
@@ -853,7 +854,8 @@ it from fydb++.
   reference packages added 2026-12-10.**
 - CSV and SQLite exports. **Python exporter added.**
 - 15-locale fallback APIs in every package. **Done.**
-- Pinned release + checksums. **Release-candidate builder added 2026-12-10.**
+- Pinned release + checksums. **`v0.1.0-preview` published 2026-12-11 with
+  `.tar.gz`, `.zip`, and artifact checksums.**
 - Cladiron integration PR.
 - Source/The Science/Attribution sheets.
 

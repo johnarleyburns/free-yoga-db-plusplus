@@ -122,9 +122,10 @@ This runs `build` and `validate`, then writes a checksummed directory under
 - `README.md` and `SHA256SUMS`
 
 The builder refuses a dirty working tree, requires `--allow-preview` for a
-preview database, and runs all four validators first. `dist/` is gitignored;
-publish the directory as a release asset after the schema freeze and package
-release steps close.
+preview database, and runs all four validators first. `dist/` is gitignored.
+The `0.1.0-preview` directory is packaged as `.tar.gz` and `.zip` release
+assets and published on GitHub Releases; rebuild and publish again after the
+schema freeze for v1.0.
 
 ## Why commit a preview
 

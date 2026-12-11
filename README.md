@@ -5,13 +5,15 @@
 An open, evidence-audited yoga database for apps, teachers, researchers, and
 software.
 
-Status: **planning, content authoring, preview build, and first package**. The
-repository contains the design plan, the 49 authored pose records, all eight
-routine records, the pinned Open Yoga Poses snapshot, validation tooling, a
-generated preview database, and the Python, TypeScript/JavaScript, Kotlin/JVM,
-Swift, and R reference packages. All 15 locales are populated, and the legal,
-translation, safety, and media reviews are complete by owner attestation
-([REVIEWS.json](REVIEWS.json)). The release database itself is still pending.
+Status: **0.1.0-preview published** (2026-12-11). The repository contains 340
+poses, 8 full-length routines, 3 flows, 20-muscle annotations, 23 evidence
+references, 15 locales, a schema-validated generated database, 293 bundled
+Wikimedia Commons photo thumbnails, and the Python, TypeScript/JavaScript,
+Kotlin/JVM, Swift, and R reference packages. Legal, translation, safety, and
+media reviews are complete by owner attestation
+([REVIEWS.json](REVIEWS.json)). The preview is pinned, checksummed, and
+[published on GitHub Releases](https://github.com/johnarleyburns/free-yoga-db-plusplus/releases/tag/v0.1.0-preview);
+the first v1.0 release remains pending schema freeze.
 
 The model is [free-exercise-db++](https://github.com/johnarleyburns/free-exercise-db-plusplus):
 a stable open data layer, a separate annotation/evidence layer, generated JSON,
@@ -29,6 +31,45 @@ Legal, translation, safety, and media reviews are **complete** as of
 2026-12-10 by owner attestation. See [REVIEWS.json](REVIEWS.json) for scope and
 caveats. Safety/caution text is not machine-translated; localized safety text
 remains English fallback unless separately reviewed.
+
+## Download
+
+The current preview is
+[v0.1.0-preview](https://github.com/johnarleyburns/free-yoga-db-plusplus/releases/tag/v0.1.0-preview).
+It bundles the generated database, schema, version metadata, owner
+attestations, full attribution, license texts, and all 293 photo thumbnails.
+
+Release assets:
+
+- `free-yoga-db-plusplus-0.1.0-preview.tar.gz`
+- `free-yoga-db-plusplus-0.1.0-preview.zip`
+- `free-yoga-db-plusplus-0.1.0-preview.SHA256SUMS`
+
+Verify the download, then verify the bundle:
+
+```sh
+sha256sum -c free-yoga-db-plusplus-0.1.0-preview.SHA256SUMS
+tar -xzf free-yoga-db-plusplus-0.1.0-preview.tar.gz
+cd free-yoga-db-plusplus-0.1.0-preview
+sha256sum -c SHA256SUMS
+```
+
+Load it with the Python reference package:
+
+```sh
+python3 -m pip install -e packages/python
+```
+
+```python
+from fydbpp import Database
+
+db = Database.load("free-yoga-db-plusplus.json")
+print(db.release_status, len(db.poses), len(db.routines), len(db.flows))
+print(db.pose("warrior-ii").preferred_name("es"))
+```
+
+The data file is plain JSON, so any language can read it directly. The Swift,
+Kotlin, TypeScript/JavaScript, and R packages load the same schema.
 
 ## Read this first
 
