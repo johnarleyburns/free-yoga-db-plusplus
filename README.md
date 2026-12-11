@@ -54,10 +54,12 @@ cd free-yoga-db-plusplus-0.1.0-preview
 sha256sum -c SHA256SUMS
 ```
 
-Load it with the Python reference package:
+Load it with the Python reference package (not on PyPI yet; install it from the
+repository):
 
 ```sh
-python3 -m pip install -e packages/python
+git clone https://github.com/johnarleyburns/free-yoga-db-plusplus
+python3 -m pip install -e free-yoga-db-plusplus/packages/python
 ```
 
 ```python
