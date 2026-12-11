@@ -3127,9 +3127,7 @@
     },
     "table": {
       "preferred": "Postura de mesa",
-      "aliases": [
-        "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-      ],
+      "aliases": [],
       "sourceRefs": [
         "fydb:translation:mt:2026-12-10"
       ],

@@ -155373,7 +155373,7 @@
       "poseId": "table",
       "source": {
         "name": "Table Pose",
-        "sanskrit": "https://pocketyoga.com/assets/images/full/BoxNeutral.png",
+        "sanskrit": "",
         "altNames": [
           "Tabletop Pose",
           "Table Top Pose"
@@ -155461,9 +155461,7 @@
       "localizedNames": {
         "es": {
           "preferred": "Postura de mesa",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155472,9 +155470,7 @@
         },
         "de": {
           "preferred": "Tischhaltung",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155483,9 +155479,7 @@
         },
         "zh-Hans": {
           "preferred": "桌子姿势",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155494,9 +155488,7 @@
         },
         "zh-Hant": {
           "preferred": "桌子姿勢",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155505,9 +155497,7 @@
         },
         "pt-BR": {
           "preferred": "Postura da mesa",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155516,9 +155506,7 @@
         },
         "fr": {
           "preferred": "Pose de table",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155527,9 +155515,7 @@
         },
         "ja": {
           "preferred": "テーブルポーズ",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155538,9 +155524,7 @@
         },
         "ko": {
           "preferred": "테이블 포즈",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155549,9 +155533,7 @@
         },
         "hi": {
           "preferred": "टेबल पोज़",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155560,9 +155542,7 @@
         },
         "ar": {
           "preferred": "وضعية الطاولة",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155571,9 +155551,7 @@
         },
         "he": {
           "preferred": "תנוחת שולחן",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155582,9 +155560,7 @@
         },
         "ru": {
           "preferred": "Поза стола",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155593,9 +155569,7 @@
         },
         "nl": {
           "preferred": "Tafelhouding",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -155604,9 +155578,7 @@
         },
         "it": {
           "preferred": "Posa da tavolo",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -197791,9 +197763,7 @@
         },
         "table": {
           "preferred": "Postura de mesa",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -201477,9 +201447,7 @@
         },
         "table": {
           "preferred": "Tischhaltung",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -205163,9 +205131,7 @@
         },
         "table": {
           "preferred": "桌子姿势",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -208849,9 +208815,7 @@
         },
         "table": {
           "preferred": "桌子姿勢",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -212535,9 +212499,7 @@
         },
         "table": {
           "preferred": "Postura da mesa",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -216221,9 +216183,7 @@
         },
         "table": {
           "preferred": "Pose de table",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -219907,9 +219867,7 @@
         },
         "table": {
           "preferred": "テーブルポーズ",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -223593,9 +223551,7 @@
         },
         "table": {
           "preferred": "테이블 포즈",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -227279,9 +227235,7 @@
         },
         "table": {
           "preferred": "टेबल पोज़",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -230965,9 +230919,7 @@
         },
         "table": {
           "preferred": "وضعية الطاولة",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -234651,9 +234603,7 @@
         },
         "table": {
           "preferred": "תנוחת שולחן",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -238337,9 +238287,7 @@
         },
         "table": {
           "preferred": "Поза стола",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -242023,9 +241971,7 @@
         },
         "table": {
           "preferred": "Tafelhouding",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],
@@ -245709,9 +245655,7 @@
         },
         "table": {
           "preferred": "Posa da tavolo",
-          "aliases": [
-            "https://pocketyoga.com/assets/images/full/BoxNeutral.png"
-          ],
+          "aliases": [],
           "sourceRefs": [
             "fydb:translation:mt:2026-12-10"
           ],

@@ -9,6 +9,7 @@ pose or routine ID exactly once and be marked reviewed.
 from __future__ import annotations
 
 import json
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -97,6 +98,15 @@ def _nfc_ok(value: str) -> bool:
     return unicodedata.normalize("NFC", value) == value
 
 
+ASSET_RE = re.compile(r"^(https?://|www\.)", re.I)
+ASSET_FILE_RE = re.compile(r"\.(png|jpe?g|gif|webp|svg)$", re.I)
+
+
+def _is_asset_reference(value: str) -> bool:
+    text = value.strip()
+    return bool(ASSET_RE.match(text) or ASSET_FILE_RE.search(text))
+
+
 def _check_string_list(prefix: str, entry: dict[str, Any], field: str, errors: list[str]) -> None:
     value = entry.get(field)
     if value is None:
@@ -107,6 +117,8 @@ def _check_string_list(prefix: str, entry: dict[str, Any], field: str, errors: l
     for item in value:
         if not item.strip():
             errors.append(f"{prefix}.{field}: entries must be non-empty")
+        elif _is_asset_reference(item):
+            errors.append(f"{prefix}.{field}: asset URL or filename is not a name")
         elif not _nfc_ok(item):
             errors.append(f"{prefix}.{field}: not Unicode NFC")
 
@@ -212,6 +224,8 @@ def main() -> None:
             preferred = entry.get("preferred")
             if not isinstance(preferred, str) or not preferred.strip():
                 errors.append(f"{prefix}.preferred: must be non-empty")
+            elif _is_asset_reference(preferred):
+                errors.append(f"{prefix}.preferred: asset URL or filename is not a name")
             elif not _nfc_ok(preferred):
                 errors.append(f"{prefix}.preferred: not Unicode NFC")
             aliases = entry.get("aliases")

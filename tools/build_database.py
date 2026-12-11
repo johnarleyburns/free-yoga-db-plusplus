@@ -209,6 +209,18 @@ def safety_flags(pose: dict, patterns: list[str]) -> list[str]:
     return sorted(flags)
 
 
+URL_LIKE = re.compile(r"^(https?://|www\.)", re.I)
+FILE_LIKE = re.compile(r"\.(png|jpe?g|gif|webp|svg)$", re.I)
+
+
+def clean_sanskrit(value: str) -> str:
+    """Drop upstream values that are asset URLs rather than Sanskrit names."""
+    text = (value or "").strip()
+    if URL_LIKE.match(text) or FILE_LIKE.search(text):
+        return ""
+    return text
+
+
 def oyp_pose(pose: dict, muscle_map: dict) -> dict:
     pid = pose["id"]
     patterns = classify_patterns(pose)
@@ -226,7 +238,7 @@ def oyp_pose(pose: dict, muscle_map: dict) -> dict:
     direct = [m for m in MUSCLES if m in set(direct)]
     source = {
         "name": pose.get("name", ""),
-        "sanskrit": pose.get("sanskrit", ""),
+        "sanskrit": clean_sanskrit(pose.get("sanskrit", "")),
         "altNames": pose.get("altNames", []),
         "category": pose.get("category", ""),
         "description": pose.get("description", ""),
