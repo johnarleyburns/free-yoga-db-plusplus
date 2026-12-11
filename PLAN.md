@@ -860,7 +860,7 @@ it from fydb++.
 ### M5 — v1.0
 
 - Full media coverage or explicit no-media states. **All 340 poses covered by
-  Wikimedia Commons photos; 339 flagged with unknown model release and excluded
+  Wikimedia Commons photos; 340 flagged with unknown model release and excluded
   from marketing use.**
 - Full localization catalogs for the 15 locales. **Done; safety text remains
   English fallback by policy.**
