@@ -305,7 +305,7 @@ def authored_doc(poses: list[dict]) -> str:
             f"- **Description:** {src['description']}",
             f"- **Cues:** {'; '.join(src['alignmentCues'])}",
             "- **Media:** attached at build time from `media/manifest.json` "
-            "(Wikimedia photo, Open Yoga Poses render, or labeled representative image).",
+            "(Wikimedia photo, or a labeled representative photo of the closest base pose).",
             "",
         ]
 

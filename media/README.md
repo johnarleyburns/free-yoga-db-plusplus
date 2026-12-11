@@ -9,15 +9,15 @@ This directory holds the 2D media manifest and review queue.
 
 Approved 800 px thumbnails live under `media/thumbs/` and are committed so a
 clean CI run can audit them. Full-resolution files stay under `media/full/` and
-are gitignored. Poses without a suitable Commons image use an original 2D render
-of the Open Yoga Poses 3D data; authored variants with no direct source use a
-labeled representative image. See
+are gitignored. Every pose uses a Wikimedia Commons photo; where Commons has no
+exact photo of the pose, the manifest records a labeled representative photo of
+the closest cataloged base pose. See
 [docs/MEDIA-POLICY.md](../docs/MEDIA-POLICY.md).
 
 ## Add media
 
-1. Find a Wikimedia Commons file (first priority), a Yoga For All image for one
-   of its 10 asanas, an original illustration, or an Open Yoga Poses render.
+1. Find a Wikimedia Commons photo of the exact pose. If none exists, use the
+   closest cataloged base pose and label it as a representative image.
 2. Record the file page, source URL, author, license, license URL, attribution,
    dimensions, MIME type, and alt text.
 3. Download the approved image, resize to an 800 px thumbnail, compute

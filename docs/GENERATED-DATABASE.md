@@ -91,11 +91,11 @@ artifact against
 - **OYP muscle annotations** are low-confidence mappings of free-text labels.
   They are not EMG evidence. Unmapped labels are retained in
   `annotation.unmappedSourceLabels`.
-- **Media** covers all 340 poses: 133 direct Wikimedia Commons matches, 160
-  renders of the pinned Open Yoga Poses 3D data, and 47 labeled representative
-  images for authored variants (34 Commons-based, 13 render-based). Commons
-  photos without a separate model release
-  are flagged `modelReleaseStatus: unknown` and are not cleared for marketing.
+- **Media** covers all 340 poses with Wikimedia Commons photos: 293 direct
+  matches and 47 labeled representative images for authored or close variants.
+  No 3D render is used in the shipped catalog. Commons photos without a separate
+  model release are flagged `modelReleaseStatus: unknown` and are not cleared
+  for marketing.
 - **Translations** cover all 15 locales. Pose names, routine titles/summaries,
   and instructions are populated and marked reviewed by owner attestation.
   Safety/caution text remains source-English fallback unless separately

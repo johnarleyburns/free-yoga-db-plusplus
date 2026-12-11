@@ -1,9 +1,11 @@
 # 2D media policy
 
-Status: populated and audited, 2026-12-10. All 340 poses have approved media:
-Wikimedia Commons where a usable match exists, an original 2D render of the
-CC BY-SA 4.0 Open Yoga Poses 3D data for the rest, and a labeled representative
-image for authored variants with no direct source.
+Status: populated and audited, 2026-12-10. All 340 poses have approved
+Wikimedia Commons photos: direct matches where the exact pose exists, and a
+labeled representative photo of the closest cataloged base pose where Commons
+has no exact image. The shipped catalog no longer uses Open Yoga Poses renders;
+the OYP 3D render pipeline remains available only as an offline fallback for
+future gaps.
 
 ## Implementation
 
@@ -39,11 +41,11 @@ python3 tools/audit_media.py
 
 ## Source priority
 
-1. Wikimedia Commons image with an allowed license.
-2. Yoga For All image, only for its 10 asanas.
+1. Wikimedia Commons photo of the exact asana.
+2. Wikimedia Commons photo of the closest cataloged base asana, recorded as a
+   labeled representative image when no exact photo exists.
 3. Original fydb++ illustration.
-4. Original 3D render from Open Yoga Poses data, marked CC BY-SA 4.0.
-5. No media; text-only pose card.
+4. No media; text-only pose card.
 
 Yoga For All is not a general fallback. It contains only:
 
@@ -71,7 +73,8 @@ For every pose:
 7. Record the file page, source URL, author, license, license URL, attribution,
    dimensions, MIME type, and alt text.
 8. Flag identifiable people as `modelReleaseStatus: unknown`.
-9. Prefer illustrations/diagrams when quality is comparable.
+9. Prefer photographs of the exact asana. Reject historical drawings, statues,
+   collages, diagrams, and group class shots when a single-subject photo exists.
 10. Keep rejected candidates in `reports/media-rejections.json`.
 
 ## Yoga For All import
@@ -83,10 +86,12 @@ For every pose:
 
 ## Original media
 
-If Wikimedia and Yoga For All do not cover a pose:
+The shipped 0.1 catalog uses Commons photos for every pose. If a future pose has
+no Commons photo, the order is:
 
 - create an original line illustration, or
-- render a 2D image from the CC BY-SA 4.0 Open Yoga Poses 3D data, or
+- render a 2D image from the CC BY-SA 4.0 Open Yoga Poses 3D data as an offline
+  fallback, clearly marked as a render, or
 - commission an illustration with a written license.
 
 Do not scrape image search results, Pinterest, Instagram, Yoga Journal, Tummee,
@@ -116,11 +121,11 @@ Open Yoga Poses render:
 A CC license on a photo does not automatically grant model/publicity rights.
 For identifiable people:
 
-- prefer illustrations or photos with a documented release;
-- Commons photos without a separate release are approved with
-  `modelReleaseStatus: "unknown"` and emit a validation warning;
+- prefer photos with a documented release;
+- otherwise use the Commons photo with `modelReleaseStatus: "unknown"`; it is
+  approved for the catalog but emits a validation warning;
 - do not use those photos in marketing until a release is reviewed;
 - keep a takedown path and replace a file on request.
 
-Public-domain artwork, diagrams, and 3D renders use
+Public-domain artwork and renders used as offline fallback carry
 `modelReleaseStatus: "not-applicable"`.

@@ -598,12 +598,11 @@ Rules:
 
 ### 10.1 Source priority
 
-1. Wikimedia Commons image with an allowed license.
-2. Yoga For All image, only for the 10 asanas it covers.
+1. Wikimedia Commons photo of the exact asana.
+2. Wikimedia Commons photo of the closest cataloged base asana, recorded as a
+   labeled representative image when no exact photo exists.
 3. Original fydb++ illustration.
-4. Original 3D render from Open Yoga Poses data, clearly marked as
-   CC BY-SA 4.0.
-5. No media; show a text-only pose card.
+4. No media; show a text-only pose card.
 
 Yoga For All does **not** cover all poses. It is a 10-pose dataset, not a
 general fallback.
@@ -844,8 +843,9 @@ it from fydb++.
 - Media coverage report for the 8 routines. **Audit prints coverage; all 340
   poses and 100% of routine steps are covered.**
 - Yoga For All fallback for its 10 poses.
-- Original illustration queue for gaps. **Commons matches, 2D OYP renders, and
-  labeled representative variants approved 2026-12-10.**
+- Original illustration queue for gaps. **All 340 poses now use Wikimedia
+  Commons photos: 293 direct matches and 47 labeled representative photos of the
+  closest base pose; no OYP renders remain in the shipped catalog.**
 
 ### M4 — packages and Cladiron
 
@@ -859,8 +859,9 @@ it from fydb++.
 
 ### M5 — v1.0
 
-- Full media coverage or explicit no-media states. **All 340 poses covered;
-  166 Commons photos flagged with unknown model release.**
+- Full media coverage or explicit no-media states. **All 340 poses covered by
+  Wikimedia Commons photos; 339 flagged with unknown model release and excluded
+  from marketing use.**
 - Full localization catalogs for the 15 locales. **Done; safety text remains
   English fallback by policy.**
 - Release notes and public announcement.
