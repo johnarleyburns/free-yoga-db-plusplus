@@ -6,6 +6,7 @@ build:
 	python3 tools/build_authored_content.py
 	python3 tools/build_routines.py
 	python3 tools/build_database.py
+	cp generated/free-yoga-db-plusplus.preview.json packages/swift/FreeYogaDBPlusPlus/Sources/FreeYogaDBPlusPlusData/Resources/free-yoga-db-plusplus.preview.json
 
 validate:
 	python3 tools/validate_authored_content.py
@@ -30,7 +31,7 @@ test:
 		echo "Rscript not installed; skipping R tests"; \
 	fi
 	@if [ -n "$(SWIFT)" ]; then \
-		cd packages/swift/FreeYogaDBPlusPlus && "$(SWIFT)" test; \
+		"$(SWIFT)" test; \
 	else \
 		echo "swift not installed; skipping Swift tests"; \
 	fi
