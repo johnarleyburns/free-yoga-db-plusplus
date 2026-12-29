@@ -10,7 +10,7 @@ dependency and link only what you need:
 |---|---|---|
 | `FreeYogaDBPlusPlus` | MIT | loader, search, routine expansion, validation (no data) |
 | `FreeYogaDBPlusPlusData` | CC BY-SA 4.0 | the generated database JSON; `FreeYogaDBPlusPlusData.database()` |
-| `FreeYogaDBPlusPlusMedia` | per file (CC BY, CC BY-SA, CC0, public domain) | 340 approved 800 px Wikimedia Commons photos (about 21 MB) and `YogaMedia.attribution(forPoseId:)` |
+| `FreeYogaDBPlusPlusMedia` | per file (CC BY, CC BY-SA, CC0, public domain) | 354 approved Wikimedia Commons records (346 pose, 8 routine covers), up to 800 px (about 21 MB) and `YogaMedia.attribution(forPoseId:)` |
 
 ```swift
 .package(url: "https://github.com/johnarleyburns/free-yoga-db-plusplus.git", from: "0.2.0")

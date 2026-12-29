@@ -351,17 +351,27 @@ def main() -> None:
     )
 
     by_pose: dict[str, list[str]] = {}
+    by_routine: dict[str, list[str]] = {}
     for media_id, entry in media.items():
         if entry.get("status") != "approved":
             raise SystemExit(
                 f"media/{media_id}: only approved entries belong in media/manifest.json"
             )
+        if "routineId" in entry:
+            routine_id = entry["routineId"]
+            if "poseId" in entry or routine_id not in routines:
+                raise SystemExit(f"media/{media_id}: bad routineId {routine_id!r}")
+            by_routine.setdefault(routine_id, []).append(media_id)
+            continue
         pose_id = entry.get("poseId")
         if pose_id not in poses:
             raise SystemExit(f"media/{media_id}: unknown poseId {pose_id!r}")
         by_pose.setdefault(pose_id, []).append(media_id)
     for pose_id, pose in poses.items():
-        media_ids = sorted(by_pose.get(pose_id, []))
+        # An entry marked "primary" leads; otherwise order by media ID.
+        media_ids = sorted(
+            by_pose.get(pose_id, []), key=lambda m: (not media[m].get("primary"), m)
+        )
         if media_ids:
             pose["media"] = {
                 "primaryMediaId": media_ids[0],
@@ -376,6 +386,15 @@ def main() -> None:
                 "status": "no-media",
                 "note": "No approved 2D media yet; queued for Wikimedia/original illustration review.",
             }
+
+    for routine_id, media_ids in by_routine.items():
+        media_ids.sort(key=lambda m: (not media[m].get("primary"), m))
+        routines[routine_id]["media"] = {
+            "primaryMediaId": media_ids[0],
+            "mediaIds": media_ids,
+            "status": "approved",
+            "note": "Approved 2D media from media/manifest.json.",
+        }
 
     database = {
         "metadata": {
@@ -435,7 +454,8 @@ def main() -> None:
                 (
                     "Media manifest is empty; every pose is no-media."
                     if not media
-                    else f"{len(media)} approved media record(s) embedded."
+                    else f"{len(media)} approved media record(s) embedded "
+                    f"({len(media) - len(by_routine)} pose + {len(by_routine)} routine)."
                 ),
                 "Translation catalogs cover all supported locales and are owner-reviewed; localized safety text remains English fallback.",
             ],

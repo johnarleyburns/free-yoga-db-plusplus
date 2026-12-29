@@ -36,8 +36,18 @@ def license_ok(value: Any) -> bool:
     return normalized.startswith(("CC0", "CC-BY", "PUBLIC DOMAIN", "PD-"))
 
 
-def check_common(prefix: str, entry: dict[str, Any], poses: dict[str, Any], errors: list[str]) -> None:
-    for field in ("poseId", "type", "source"):
+def check_common(
+    prefix: str,
+    entry: dict[str, Any],
+    poses: dict[str, Any],
+    routines: dict[str, Any],
+    errors: list[str],
+) -> None:
+    if bool(entry.get("poseId")) == bool(entry.get("routineId")):
+        errors.append(f"{prefix}: needs exactly one of poseId or routineId")
+    if entry.get("routineId") and entry["routineId"] not in routines:
+        errors.append(f"{prefix}: unknown routineId {entry['routineId']!r}")
+    for field in ("type", "source"):
         if not entry.get(field):
             errors.append(f"{prefix}: missing {field}")
     if entry.get("poseId") and entry["poseId"] not in poses:
@@ -73,7 +83,7 @@ def main() -> None:
         if not isinstance(entry, dict):
             errors.append(f"{prefix}: must be an object")
             continue
-        check_common(prefix, entry, poses, errors)
+        check_common(prefix, entry, poses, routines, errors)
         if entry.get("mediaId") != media_id:
             errors.append(f"{prefix}: mediaId/key mismatch")
         if entry.get("reviewStatus") != "approved":
@@ -118,18 +128,18 @@ def main() -> None:
                 digest = hashlib.sha256(path.read_bytes()).hexdigest()
                 if digest != entry.get("sha256"):
                     errors.append(f"{prefix}: sha256 mismatch")
-        pose = poses.get(entry.get("poseId", ""))
-        if pose:
-            pose_media = pose.get("media", {})
-            if pose_media.get("status") != "approved" or media_id not in pose_media.get("mediaIds", []):
-                errors.append(f"{prefix}: generated pose media does not include this record")
+        owner = poses.get(entry.get("poseId", "")) or routines.get(entry.get("routineId", ""))
+        if owner:
+            owner_media = owner.get("media", {})
+            if owner_media.get("status") != "approved" or media_id not in owner_media.get("mediaIds", []):
+                errors.append(f"{prefix}: generated pose or routine media does not include this record")
 
     for candidate_id, entry in candidates.items():
         prefix = f"candidates/{candidate_id}"
         if not isinstance(entry, dict):
             errors.append(f"{prefix}: must be an object")
             continue
-        check_common(prefix, entry, poses, errors)
+        check_common(prefix, entry, poses, routines, errors)
         if entry.get("reviewStatus") not in REVIEW:
             errors.append(f"{prefix}: invalid reviewStatus")
         if entry.get("modelReleaseStatus") not in MODEL_RELEASE:
@@ -141,6 +151,10 @@ def main() -> None:
     }
     print(f"Media records: {len(media)}; approved poses: {len(covered)}/{len(poses)}")
     print(f"Candidate queue: {len(candidates)}")
+
+    for routine_id, routine in sorted(routines.items()):
+        if routine.get("media", {}).get("status") != "approved":
+            errors.append(f"routines/{routine_id}: no approved cover media")
 
     print("Routine coverage:")
     for routine_id, routine in sorted(routines.items()):

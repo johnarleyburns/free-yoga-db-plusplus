@@ -601,7 +601,13 @@ public struct Database {
                 continue
             }
             if entry.string("mediaId") != mediaId { errors.append("\(prefix): mediaId/key mismatch") }
-            if poses[entry.string("poseId")] == nil {
+            // A record belongs to a pose, or is the cover of a routine.
+            if entry["routineId"] != nil {
+                if entry["poseId"] != nil { errors.append("\(prefix): has both poseId and routineId") }
+                if routines[entry.string("routineId")] == nil {
+                    errors.append("\(prefix): unknown routineId \(entry.string("routineId"))")
+                }
+            } else if poses[entry.string("poseId")] == nil {
                 errors.append("\(prefix): unknown poseId \(entry.string("poseId"))")
             }
             for field in [

@@ -503,7 +503,11 @@ validate_database <- function(db) {
     entry <- media[[media_id]]
     prefix <- paste0("media.", media_id)
     if (!identical(entry$mediaId, media_id)) add(paste0(prefix, ": mediaId/key mismatch"))
-    if (is.null(db$poses[[entry$poseId %||% ""]])) add(paste0(prefix, ": unknown poseId"))
+    # A record belongs to a pose, or is the cover of a routine.
+    if (!is.null(entry$routineId)) {
+      if (!is.null(entry$poseId)) add(paste0(prefix, ": has both poseId and routineId"))
+      if (is.null(db$routines[[entry$routineId]])) add(paste0(prefix, ": unknown routineId"))
+    } else if (is.null(db$poses[[entry$poseId %||% ""]])) add(paste0(prefix, ": unknown poseId"))
     license_name <- toupper(entry$license %||% "")
     if (grepl("NC|ND|GFDL", license_name)) add(paste0(prefix, ": disallowed media license"))
   }

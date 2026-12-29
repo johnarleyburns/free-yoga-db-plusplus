@@ -14,7 +14,7 @@ The preview merges:
 - 3 composite flows
 - 8 full-length routines
 - 23 evidence references
-- 340 approved media records with bundled 800 px thumbnails
+- 354 approved media records (346 pose, 8 routine covers) with bundled 800 px thumbnails
 - the 15-locale manifest
 - complete translation catalogs: 4,760 pose names, 4,760 instruction sets,
   and 112 localized routine title/summary sets plus the English source
@@ -26,7 +26,7 @@ poses: 340 (291 OYP + 49 authored)
 routines: 8
 flows: 3
 evidence references: 23
-media records: 340
+media records: 354
 locales: 15
 translation entries: 4,760 names, 4,760 instruction sets, 112 localized routine sets + 8 English
 ```
