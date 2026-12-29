@@ -3,10 +3,22 @@
 Foundation-only Swift loader, search, routine expansion, and validation for
 [Free Yoga DB++](../../../README.md).
 
-**License split:** this package is MIT code. It does **not** embed the database.
-The database is a separate CC BY-SA 4.0 data artifact. Cladiron should bundle a
-pinned release as the `FreeYogaDBPlusPlusData` resource package; fydb++ release
-tooling will generate that artifact from `generated/`.
+**Three products, three licences.** Use the repository root as a SwiftPM URL
+dependency and link only what you need:
+
+| Product | Licence | Contents |
+|---|---|---|
+| `FreeYogaDBPlusPlus` | MIT | loader, search, routine expansion, validation (no data) |
+| `FreeYogaDBPlusPlusData` | CC BY-SA 4.0 | the generated database JSON; `FreeYogaDBPlusPlusData.database()` |
+| `FreeYogaDBPlusPlusMedia` | per file (CC BY, CC BY-SA, CC0, public domain) | 340 approved 800 px Wikimedia Commons photos (about 21 MB) and `YogaMedia.attribution(forPoseId:)` |
+
+```swift
+.package(url: "https://github.com/johnarleyburns/free-yoga-db-plusplus.git", from: "0.2.0")
+```
+
+Show `YogaMedia.attribution(forPoseId:)` next to each photo, or list
+`YogaMedia.records()` on a credits screen. Photos of identifiable people have no
+separate model release, so they are not cleared for marketing use.
 
 - iOS 15+, macOS 12+, watchOS 8+
 - Swift 6 tools, Swift 5 language mode
@@ -19,6 +31,8 @@ tooling will generate that artifact from `generated/`.
 ```sh
 swift test
 ```
+
+(The root `Package.swift` also builds the Data and Media products and runs their tests.)
 
 From the repository root:
 
