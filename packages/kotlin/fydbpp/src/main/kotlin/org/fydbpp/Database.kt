@@ -321,7 +321,11 @@ class Database private constructor(val document: JsonObject) {
                 continue
             }
             if (entry.stringAt("mediaId") != mediaId) error("$prefix: mediaId/key mismatch")
-            if (entry.stringAt("poseId") !in poses) error("$prefix: unknown poseId ${entry.stringAt("poseId")}")
+            // A record belongs to a pose, or is the cover of a routine.
+            if ("routineId" in entry) {
+                if ("poseId" in entry) error("$prefix: has both poseId and routineId")
+                if (entry.stringAt("routineId") !in routines) error("$prefix: unknown routineId ${entry.stringAt("routineId")}")
+            } else if (entry.stringAt("poseId") !in poses) error("$prefix: unknown poseId ${entry.stringAt("poseId")}")
             for (field in listOf(
                 "type", "source", "filePageUrl", "sourceUrl", "author", "license",
                 "licenseUrl", "attributionText", "sha256", "mimeType", "altText",

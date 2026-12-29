@@ -527,7 +527,11 @@ export class Database {
         return;
       }
       if (entry.mediaId !== mediaId) error(`${prefix}: mediaId/key mismatch`);
-      if (!this.poses.has(entry.poseId)) error(`${prefix}: unknown poseId ${entry.poseId}`);
+      // A record belongs to a pose, or is the cover of a routine.
+      if ("routineId" in entry) {
+        if ("poseId" in entry) error(`${prefix}: has both poseId and routineId`);
+        if (!this.routines.has(entry.routineId)) error(`${prefix}: unknown routineId ${entry.routineId}`);
+      } else if (!this.poses.has(entry.poseId)) error(`${prefix}: unknown poseId ${entry.poseId}`);
       for (const field of [
         "type", "source", "filePageUrl", "sourceUrl", "author", "license",
         "licenseUrl", "attributionText", "sha256", "mimeType", "altText",

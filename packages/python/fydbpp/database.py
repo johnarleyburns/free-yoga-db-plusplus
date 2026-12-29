@@ -812,7 +812,13 @@ class Database:
                 continue
             if entry.get("mediaId") != media_id:
                 error(f"{prefix}: mediaId/key mismatch")
-            if entry.get("poseId") not in self.poses:
+            # A record belongs to a pose, or is the cover of a routine.
+            if "routineId" in entry:
+                if "poseId" in entry:
+                    error(f"{prefix}: has both poseId and routineId")
+                if entry["routineId"] not in self.routines:
+                    error(f"{prefix}: unknown routineId {entry['routineId']!r}")
+            elif entry.get("poseId") not in self.poses:
                 error(f"{prefix}: unknown poseId {entry.get('poseId')!r}")
             for field in (
                 "type", "source", "filePageUrl", "sourceUrl", "author", "license",

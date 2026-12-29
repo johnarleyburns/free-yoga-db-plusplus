@@ -349,6 +349,7 @@
             "note": { "type": "string" }
           }
         },
+        "media": { "$ref": "#/$defs/poseMedia" },
         "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/routineStep" } },
         "localizedRoutines": {
           "type": "object",
@@ -359,10 +360,12 @@
     },
     "media": {
       "type": "object",
-      "required": ["mediaId", "poseId", "type", "source", "filePageUrl", "sourceUrl", "author", "license", "licenseUrl", "attributionText", "sha256", "width", "height", "mimeType", "altText", "modelReleaseStatus", "reviewStatus", "status"],
+      "required": ["mediaId", "type", "source", "filePageUrl", "sourceUrl", "author", "license", "licenseUrl", "attributionText", "sha256", "width", "height", "mimeType", "altText", "modelReleaseStatus", "reviewStatus", "status"],
       "properties": {
         "mediaId": { "type": "string" },
         "poseId": { "type": "string" },
+        "routineId": { "type": "string" },
+        "primary": { "type": "boolean" },
         "type": { "type": "string", "enum": ["photo", "illustration", "render"] },
         "source": { "type": "string", "enum": ["wikimedia-commons", "yoga-for-all", "original", "open-yoga-poses"] },
         "filePageUrl": { "type": "string" },
@@ -380,6 +383,7 @@
         "reviewStatus": { "type": "string", "enum": ["candidate", "approved", "rejected"] },
         "status": { "type": "string", "enum": ["no-media", "queued", "approved"] }
       },
+      "oneOf": [{ "required": ["poseId"] }, { "required": ["routineId"] }],
       "additionalProperties": true
     },
     "evidenceReference": {

@@ -3,7 +3,10 @@ import Foundation
 /// One approved media record from `media/manifest.json`.
 public struct YogaMediaRecord: Sendable, Codable, Hashable, Identifiable {
     public let mediaId: String
+    /// The pose shown, or empty for a routine cover photo.
     public let poseId: String
+    /// The routine this photo is the cover of; nil for pose photos.
+    public let routineId: String?
     /// Path inside the bundle, for example `thumbs/wikimedia-cow.jpg`.
     public let file: String
     public let filePageUrl: String
@@ -15,18 +18,23 @@ public struct YogaMediaRecord: Sendable, Codable, Hashable, Identifiable {
     public let altText: String
     /// True when the photo shows the closest cataloged base pose, not this pose.
     public let representative: Bool
+    /// True when this photo is preferred over the pose's other photos.
+    public let primary: Bool
 
     public var id: String { mediaId }
 
     private enum CodingKeys: String, CodingKey {
-        case mediaId, poseId, file, filePageUrl, author, license, licenseUrl
+        case mediaId, poseId, routineId, primary, file, filePageUrl, author, license, licenseUrl
         case attributionText, altText, representative
     }
 
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         mediaId = try c.decode(String.self, forKey: .mediaId)
-        poseId = try c.decode(String.self, forKey: .poseId)
+        routineId = try c.decodeIfPresent(String.self, forKey: .routineId)
+        // Every record belongs to a pose or a routine.
+        poseId = routineId == nil ? try c.decode(String.self, forKey: .poseId) : ""
+        primary = try c.decodeIfPresent(Bool.self, forKey: .primary) ?? false
         file = try c.decode(String.self, forKey: .file)
         filePageUrl = try c.decodeIfPresent(String.self, forKey: .filePageUrl) ?? ""
         author = try c.decodeIfPresent(String.self, forKey: .author) ?? ""
@@ -54,12 +62,20 @@ public enum YogaMedia {
     }()
 
     private static let byPose: [String: YogaMediaRecord] =
-        Dictionary(all.map { ($0.poseId, $0) }, uniquingKeysWith: { first, _ in first })
+        Dictionary(all.filter { $0.routineId == nil }.map { ($0.poseId, $0) },
+                   uniquingKeysWith: { first, next in next.primary && !first.primary ? next : first })
+
+    private static let byRoutine: [String: YogaMediaRecord] =
+        Dictionary(all.compactMap { r in r.routineId.map { ($0, r) } },
+                   uniquingKeysWith: { first, next in next.primary && !first.primary ? next : first })
 
     /// Every approved record, sorted by `mediaId`.
     public static func records() -> [YogaMediaRecord] { all }
 
     public static func record(forPoseId poseId: String) -> YogaMediaRecord? { byPose[poseId] }
+
+    /// The cover photo of a routine.
+    public static func record(forRoutineId routineId: String) -> YogaMediaRecord? { byRoutine[routineId] }
 
     /// File URL for a database `media.file` value such as `thumbs/wikimedia-cow.jpg`.
     public static func url(forMediaFile file: String) -> URL? {
