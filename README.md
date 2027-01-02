@@ -25,6 +25,11 @@ photo, and, only where applicable, the Yoga For All dataset. OYP’s 4 short
 routines are reference examples; the
 first-party catalog adds the 8 full-length Cladiron routines.
 
+## See it in an app
+
+[Cladiron: Workout Coach](https://apps.apple.com/app/id6776911562) uses these poses and routines. It is free and
+[open source](https://github.com/johnarleyburns/parso-workout-ios-app), for iPhone, iPad and Apple Watch.
+
 ## Review status
 
 Legal, translation, safety, and media reviews are **complete** as of
